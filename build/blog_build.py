@@ -1507,6 +1507,20 @@ POSTS = [
                  ['/blog/vehicle-tax-sale-refund.html', '연납 후 차를 팔았을 때 자동차세 일할 정산과 환급']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '연말정산_안경_구입비_2026',
+     'slug': 'eyeglasses-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': '/income/employment.html',
+     'ctaLabel': '연말정산 계산기',
+     'ctaHeading': '총급여와 공제를 넣어 연말정산 예상액을 확인하세요',
+     'ctaDescription': '총급여와 소득·세액공제를 반영한 예상액입니다. 의료비에 넣을 안경 구입비는 사용자별 한도와 증빙을 확인하세요.',
+     'related': [['/blog/medical-expense-tax-credit-3-percent.html', '총급여 3% 기준과 실손보험금 차감 방식']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

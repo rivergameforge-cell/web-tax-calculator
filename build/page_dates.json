@@ -104,6 +104,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/eyeglasses-tax-credit-2026.html": {
+    "digest": "7cf530b8b0fd056e9307aa0a28ad157717fff962ad121811ba98960ba6e1813a",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
+  },
   "blog/family-loan-promissory-note-gift-tax.html": {
     "digest": "bab551887dc673f7569b1e3cb8b85b07bae1c296afef3e30443741bfaf27e366",
     "modified": "2026-11-15",
@@ -160,7 +165,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "39aa77fc70eb09210ee273de26bd654ec3629a114307b193d5113f5ca63e4c42",
+    "digest": "f6ea29d67402ee897b687d95cdf5d286a3cd14cd49f80d16e9791513c3fc98f5",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -565,7 +570,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "81c41680b9bbff9eea08e0bd1de6d793af9ac75b457d84a87030013c55e21696",
+    "digest": "76c0588809d5fc9d52794852e9459a331613ecf5e2ee731b9ac40b7e6fb916d8",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },

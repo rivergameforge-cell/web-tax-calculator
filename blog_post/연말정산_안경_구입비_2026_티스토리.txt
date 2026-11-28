@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+<!-- 안경값이 연말정산에 안 보인다면? 홈택스에서 찾는 순서 -->
+
+<p data-ke-size="size16">2026년에 안경을 맞췄는데 연말정산 의료비 목록에 금액이 없다면, 홈택스의 안경 구매내역을 한 번 더 확인해 보세요. 거기에도 없으면 안경점에 요청할 영수증이 따로 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/eyeglasses-tax-credit-2026-tistory.webp" alt="안경 영수증이라는 문구 아래 영수증을 들어 보이는 손과 둥근 갈색 안경" width="1080" height="1080" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">의료비 화면에서 안경 구매내역부터 찾으세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">홈택스 연말정산 간소화의 의료비 화면에서 안경 구매내역을 열어보세요. 거래가 나오면 결제일과 금액을 확인하고, 시력보정용 안경이나 렌즈를 실제 사용한 사람에게 반영하면 됩니다. 도수 없는 선글라스처럼 시력보정과 관계없는 구매가 목록에 나타날 수 있으니 같이 선택하지 않도록 확인해 주세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">구매내역에도 안 나오면 안경점에 연말정산용 구입영수증을 요청하세요. 안경사가 확인한 실제 사용자 이름과 시력교정용이라는 내용이 들어가야 합니다. 받은 자료는 회사가 정한 방식으로 제출하세요. 간소화 의료비에 이미 들어간 건은 영수증으로 한 번 더 더할 필요가 없습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">한 카드로 여러 사람의 안경을 결제했다면</h2>
+<p data-ke-size="size16">근로자가 본인 안경과 부양가족의 안경을 한 카드로 결제했다면 1명당 연 50만 원 기준으로 나눠 봅니다. 예를 들어 같은 사람이 안경 42만 원과 시력교정용 렌즈 16만 원을 구입했다면 의료비에 넣는 금액은 최대 50만 원입니다. 자녀의 안경값 19만 원을 같은 카드로 결제했다면, 요건을 충족할 때 자녀 몫으로 19만 원을 따로 반영할 수 있습니다. 카드 내역과 안경점 영수증을 함께 보면 누가 쓴 안경인지 확인하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">안경값 24만 원을 추가하면 공제액이 얼마나 바뀔까요?</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">총급여가 3,000만 원이고 안경을 빼고 계산한 적격 본인 의료비가 85만 원이라고 가정해 볼게요. 총급여의 3%인 90만 원을 넘지 않아 여기까지만 계산하면 공제액은 0원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">시력보정용 안경값 24만 원을 의료비에 추가하면 합계는 109만 원입니다. 90만 원을 넘은 19만 원에 일반 의료비 공제율 15%를 적용하면 소득세 세액공제액은 2만 8,500원입니다. 다른 공제나 이미 낸 세금에 따라 최종 환급액은 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">총급여와 다른 공제까지 넣어 대략적인 연말정산 결과가 궁금하다면 계산기에서 세액을 가늠해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html" style="display:inline-block;padding:12px 18px;background:#1f605b;color:#fff;text-decoration:none;border-radius:6px;font-weight:700">연말정산 예상 세액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">병원비 일부를 실손보험으로 돌려받았다면 의료비를 합산하기 전에 얼마를 빼야 하는지도 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/1030">https://kwonriver.co.kr/1030</a></p>
+
+<!-- 해시태그 -->
+<!-- 연말정산, 안경구입비, 안경영수증, 시력교정용안경, 콘택트렌즈, 의료비세액공제, 홈택스 -->
