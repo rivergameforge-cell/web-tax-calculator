@@ -1521,6 +1521,21 @@ POSTS = [
      'related': [['/blog/medical-expense-tax-credit-3-percent.html', '총급여 3% 기준과 실손보험금 차감 방식']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국가장학금_1차_가구원동의_2027',
+     'slug': 'national-scholarship-first-application-2027',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://www.kosaf.go.kr/ko/scholar.do?hmNavi=JH%2C02%2C00%2C00&pg=scholarship_submain01',
+     'ctaLabel': '한국장학재단 국가장학금 확인',
+     'ctaHeading': '신청현황과 남은 절차를 확인하세요',
+     'ctaDescription': '한국장학재단에서 국가장학금 신청현황, 가구원 동의, 서류제출 안내를 확인할 수 있습니다.',
+     'related': [['/blog/education-tax-credit-university-900.html',
+                  '등록금에서 장학금을 뺀 뒤 교육비 세액공제를 계산하는 방법']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

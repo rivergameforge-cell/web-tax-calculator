@@ -165,7 +165,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f6ea29d67402ee897b687d95cdf5d286a3cd14cd49f80d16e9791513c3fc98f5",
+    "digest": "776fe11c0915193e316b7e0097ed904370c9d3002ae409d2174d4b3e6e1846c0",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -253,6 +253,11 @@
     "digest": "f646c2f080c0e4edf15500c0bb61dfa808833451f4946cdc28a2a23f7de45a7f",
     "modified": "2026-11-17",
     "published": "2026-11-17"
+  },
+  "blog/national-scholarship-first-application-2027.html": {
+    "digest": "fee0e6c92e3731c9b87a0eba946467721b803caebbb0dfbbe42506caae2661ae",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
   },
   "blog/november-health-insurance-after-closure.html": {
     "digest": "1213baa50aad1ea6f42b61a8af7dfdd073aee2f59b98b8a26074fbd7b51d0322",
@@ -570,7 +575,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "76c0588809d5fc9d52794852e9459a331613ecf5e2ee731b9ac40b7e6fb916d8",
+    "digest": "654ca768d85e5b330b647c3e976e7679168923b7feb10cdb200154da351b2789",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },
