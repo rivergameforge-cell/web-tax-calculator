@@ -4,6 +4,11 @@
     "modified": "2026-10-06",
     "published": "2026-04-07"
   },
+  "blog/birth-adoption-tax-credit-2026.html": {
+    "digest": "a944c684faf80017159fc3f1747b8a33325590b3226fcf62198b01ae1909914b",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
+  },
   "blog/cash-receipt-phone-registration.html": {
     "digest": "1f4825112eebf2ed1826c00e68930b60726155f4632377221b6d23cb696bcea9",
     "modified": "2026-11-12",
@@ -170,7 +175,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d1ddec7e91b66e8e83e5abcbeedeeae32d6042ca511924188c38251dc6712bc2",
+    "digest": "8576a0f0fd5025527c1a078a75e8e0eb77fb44b01d8142eaea63adb07fe7cc4d",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -590,7 +595,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "217cfaee0fa531312b08b6f9540a32842152d64eaabadc7f2392ace0102d7c3f",
+    "digest": "6019763b8d1ce2d602b58a1d220365c06e59b8a88cd8f130342e43d0672d0801",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },

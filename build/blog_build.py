@@ -1579,6 +1579,20 @@ POSTS = [
      'related': [['/blog/medical-expense-tax-credit-3-percent.html', '의료비 세액공제 계산 — 총급여 3%와 실손보험금 차감 순서를 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '출산입양_세액공제_둘째_2026',
+     'slug': 'birth-adoption-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득과 예상 세액 확인',
+     'ctaHeading': '부부의 예상 세액을 각각 확인하세요',
+     'ctaDescription': '계산기에서는 예상 세액을 확인하고 출산·입양 공제는 실제 연말정산 신고서에 반영하세요.',
+     'related': [['/blog/dual-income-year-end-deductions.html', '맞벌이 부부 연말정산 공제 배분 — 자녀, 의료비와 카드 공제를 함께 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
