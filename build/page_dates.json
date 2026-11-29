@@ -185,7 +185,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d23c2fb78f081e0cbc48fea5c35bd793d2183c008aa428fcb6ea9c2e2c80526e",
+    "digest": "1a868f560f322c96402e1881b56848bad547a8ee665115d62cc549558963bdc1",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -218,6 +218,11 @@
     "digest": "3cb6b5d75e9d47a53df57b04abdc036290892c46d0a7482093247e05953cd722",
     "modified": "2026-10-22",
     "published": "2026-10-13"
+  },
+  "blog/livelihood-benefit-eligibility-2027.html": {
+    "digest": "8b868e6d78cf0fb5b5beeb146409471e6019b301fdc6ac90b4435f785b431f9a",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
   },
   "blog/loan-withdrawal.html": {
     "digest": "260ccae3930b8b48f76448fa10ea8d02e28f114169bf77f6e269cc33538808c6",
@@ -605,7 +610,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "75cdd5c12dfa1b1bc2cb5c794f65b5c35cb9b2ae64af37575486a4cf2c516a99",
+    "digest": "28849315546b894f12195085be109aa35ad5595f8513ddabe01f9e6940fdc8b6",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },

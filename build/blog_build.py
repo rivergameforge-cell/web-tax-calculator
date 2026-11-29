@@ -1622,6 +1622,20 @@ POSTS = [
      'related': [['/blog/gohyang-donation-tax-credit.html', '고향사랑기부금 계산 — 이월이 안 되는 기부금의 별도 공제율과 답례품을 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '생계급여_2027_1인가구_소득인정액',
+     'slug': 'livelihood-benefit-eligibility-2027',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://www.bokjiro.go.kr/ssis-tbu/',
+     'ctaLabel': '복지로에서 국민기초생활보장 모의계산 찾기',
+     'ctaHeading': '가구원 수와 소득·재산을 확인하세요',
+     'ctaDescription': '복지로 복지서비스 메뉴에서 국민기초생활보장 모의계산을 선택하고 적용 연도를 확인하세요. 실제 지원 여부는 행정복지센터 신청과 조사로 결정합니다.',
+     'related': [['/blog/energy-voucher-2026.html', '에너지바우처 신청과 겨울 난방비 — 별도 세대원 요건과 요금 차감 방법을 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

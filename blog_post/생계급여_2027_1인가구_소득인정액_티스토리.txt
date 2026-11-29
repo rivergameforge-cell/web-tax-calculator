@@ -1,0 +1,35 @@
+<!-- 티스토리 제목 -->
+<!-- 2027년 생계급여, 혼자 살면 월 87만 원을 다 받을까? -->
+
+<p data-ke-size="size16">2027년 1인 가구 생계급여가 월 87만 원을 넘는다는 소식을 보셨나요? 1인 가구의 정확한 기준액은 87만 5,533원입니다. 소득인정액이 월 85만 원이고 나머지 선정 요건을 충족하는 1인 가구라면, 월 생계급여 계산액은 두 금액의 차이인 2만 5,533원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/livelihood-benefit-eligibility-2027-tistory.webp" alt="1인 가구 생계급여 문구 아래에 불 켜진 작은 집 창문, 열쇠와 가계부" width="1080" height="1080" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">올해 기준을 넘었다면 내년 금액으로 다시 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">1인 가구 기준은 2026년 월 82만 556원에서 2027년 87만 5,533원으로 바뀝니다. 소득인정액이 월 85만 원인 예시처럼 올해 기준을 넘었어도 2027년 기준에는 들어올 수 있어요. 해당 금액을 받으려면 가구 조사와 다른 선정 요건도 충족해야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2027년에도 비교하는 비율은 기준 중위소득의 32%입니다. 기준 중위소득 자체가 올라서 생계급여 기준액이 바뀌는 거예요. 2027년 금액은 1월 1일부터 적용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">월급 85만 원과 소득인정액 85만 원은 어떻게 다를까요?</h2>
+<p data-ke-size="size16">월급이 85만 원이라고 해서 바로 87만 5,533원에서 빼면 실제 계산과 달라질 수 있어요. 소득인정액에는 공제 등을 반영한 소득평가액과 재산의 월 소득환산액이 함께 들어갑니다. 전월세 보증금, 예금, 자동차처럼 조사에서 보는 재산이 있다면 함께 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">주민센터에 문의하기 전 정리할 것</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">누구를 같은 가구로 보는지와 최근 소득, 보증금과 예금, 자동차, 부채 내역을 정리해 보세요. 따로 사는 가족이 관련되는 예외나 다른 제도로 생계비를 받고 있는 경우도 상담 때 알려주면 적용 기준을 확인하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">복지로에서 복지서비스 메뉴의 국민기초생활보장 모의계산을 찾아 참고할 수 있습니다. 계산 화면이 적용하는 연도가 2027년인지 먼저 확인하세요. 신청과 최종 선정은 주소지 읍·면·동 행정복지센터에서 안내받을 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://www.bokjiro.go.kr/ssis-tbu/" style="display:inline-block;padding:12px 18px;background:#68364f;color:#fff;text-decoration:none;border-radius:6px;font-weight:700">복지로에서 국민기초생활보장 모의계산 찾기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">겨울 가스비나 난방비가 부담된다면 에너지바우처의 세대원 요건과 사용 기간도 함께 확인해 보세요. 생계급여와는 별도 신청 기준이 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/energyvoucher2026">https://kwonriver.co.kr/entry/energyvoucher2026</a></p>
+
+<!-- 해시태그 -->
+<!-- 2027생계급여, 생계급여, 1인가구생계급여, 기초생활보장, 기준중위소득, 소득인정액, 복지로, 생계급여신청 -->
