@@ -24,6 +24,11 @@
     "modified": "2026-11-10",
     "published": "2026-06-16"
   },
+  "blog/comprehensive-property-tax-deferral-2026.html": {
+    "digest": "be49f86ce7bd098ea7f72be0fb93746d52f715be4e1f0e778beb1d3b37c98b8e",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
+  },
   "blog/comprehensive-property-tax-installment.html": {
     "digest": "e9d20538de175548d8f201b34fb701212020ca6a90763cc31f26b21414178e00",
     "modified": "2026-11-11",
@@ -165,7 +170,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "63775d5d8f8edbe4304d820f1f9746ff20ae3af3c776a6af0babfd2189a6c5bc",
+    "digest": "0c132ca24ecfd9c92a83bf23c3ddb40a9d0d50c541a0f2e81cb77f7d208cf672",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -580,7 +585,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a3bd2385649875646d9ec18c599e38c3b6ae6913e331930f8c2b50b87753db11",
+    "digest": "c61c75fe148a2acce34e0f7333201d550f866f7a3ae4661189a6f55c68f8cf89",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },
@@ -675,8 +680,8 @@
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
-    "digest": "23950c6eb78eb3b0966723faf48ca837bb1bcdbcd05c8d656f690ee842b48f1e",
-    "modified": "2026-11-11",
+    "digest": "f23b073acfa18487933bd3c8c2354c045a7ba6d5f68206b28eaaed2c1e52ebb8",
+    "modified": "2026-11-29",
     "published": "2026-04-18"
   },
   "real-estate/officetel-acquisition.html": {

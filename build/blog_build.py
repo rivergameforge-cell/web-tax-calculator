@@ -1550,6 +1550,21 @@ POSTS = [
      'related': [['/blog/vat-refund-output-input-tax.html', '부가가치세 환급 예상액과 일반·조기 환급 시기']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '종부세_납부유예_1주택_신청_2026',
+     'slug': 'comprehensive-property-tax-deferral-2026',
+     'showThumbnail': True,
+     'category': 'real-estate',
+     'categoryLabel': '부동산 세금',
+     'date': '2026-11-29',
+     'readMin': 5,
+     'ctaHref': 'https://taxcalc.co.kr/#real-estate/comprehensive',
+     'ctaLabel': '주택분 종부세 예상액 계산하기',
+     'ctaHeading': '보유 조건에 따른 예상 종부세를 계산해 보세요',
+     'ctaDescription': '유예 대상과 실제 납부액은 올해 고지서와 세무서의 허가 통지에서 확인하세요.',
+     'related': [['/blog/comprehensive-property-tax-installment.html',
+                  '종부세 분납 기준과 농특세 계산 — 12월에 낼 금액과 분납액을 구분합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
