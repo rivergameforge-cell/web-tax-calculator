@@ -44,6 +44,11 @@
     "modified": "2026-11-16",
     "published": "2026-07-19"
   },
+  "blog/csat-application-fee-tax-credit-2026.html": {
+    "digest": "4cb4831afcacb59f5e503025480894f4eae34207ddfe990a78d23ede3486497d",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
+  },
   "blog/culture-nuri-card-balance-2026.html": {
     "digest": "037e7e62278e47b2de42ca8b299305a495c3e4ed3eab5453cfda5f62facdab4b",
     "modified": "2026-11-29",
@@ -175,7 +180,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8576a0f0fd5025527c1a078a75e8e0eb77fb44b01d8142eaea63adb07fe7cc4d",
+    "digest": "8212ac74f220472fb9c586ed76a0c580cf5218f17a77bdb32b9ada3d890bb692",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -595,7 +600,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6019763b8d1ce2d602b58a1d220365c06e59b8a88cd8f130342e43d0672d0801",
+    "digest": "ba4d85ecf90416663f8fa2c30b00751fd2d332f73b53394d6d64e84294c06ec0",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },

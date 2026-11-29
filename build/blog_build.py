@@ -1593,6 +1593,21 @@ POSTS = [
      'related': [['/blog/dual-income-year-end-deductions.html', '맞벌이 부부 연말정산 공제 배분 — 자녀, 의료비와 카드 공제를 함께 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '수능원서비_대학전형료_연말정산_2026',
+     'slug': 'csat-application-fee-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득과 예상 세액 확인',
+     'ctaHeading': '교육비 공제를 반영한 소득세를 비교하세요',
+     'ctaDescription': '원서비 영수증과 반환 내역으로 확정한 교육비를 입력하고 예상 세액을 확인하세요.',
+     'related': [['/blog/education-tax-credit-university-900.html',
+                  '대학생 자녀 교육비 공제 — 입학 후 등록금의 한도와 장학금 차감 순서를 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
