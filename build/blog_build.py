@@ -1665,6 +1665,22 @@ POSTS = [
                   '국민연금 추납 소득공제 — 과거 기간의 보험료를 납부했을 때 적용되는 연말정산 기준입니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {
+        'file': '배당락일_2026_배당기준일_매수일',
+        'slug': 'dividend-record-date-2026',
+        'showThumbnail': True,
+        'category': 'finance',
+        'categoryLabel': '금융 세금',
+        'date': '2026-11-30',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#stocks/dividend',
+        'ctaLabel': '국내 배당 예상 실수령액 계산',
+        'ctaHeading': '주당 배당액을 확인했다면 세후 금액을 계산하세요',
+        'ctaDescription': '배당 대상 주식 수에 주당 배당액을 곱해 연간 예상 총액을 입력하세요. 일반 과세 배당의 세금 추정치이며 종목별 배당기준일은 공시에서 확인합니다.',
+        'related': [['/blog/dividend-health-insurance-dependent.html', '배당금과 건강보험 피부양자 기준 — 배당소득에 더해 공단이 확인하는 소득·재산 요건을 설명합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

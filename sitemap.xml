@@ -110,6 +110,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/dividend-record-date-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/dividend-tax-saving.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -873,7 +879,7 @@
   <!-- 주식·금융 -->
   <url>
     <loc>https://taxcalc.co.kr/stocks/dividend.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

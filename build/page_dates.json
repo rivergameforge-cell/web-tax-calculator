@@ -69,6 +69,11 @@
     "modified": "2026-10-25",
     "published": "2026-10-25"
   },
+  "blog/dividend-record-date-2026.html": {
+    "digest": "06afb5915bd8f04425a3c93cc52ca28a118dce590765234283d306970b649aba",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/dividend-tax-saving.html": {
     "digest": "750b7bf116bb060fdffde768a1d30dafea4df9bbd8c53577d4ae6e49e231aac1",
     "modified": "2026-10-22",
@@ -185,7 +190,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b6048164c80535d87043327080369d235a34863f930e2435d937dcb0216f0fe8",
+    "digest": "6b4dcad681da3850996114a0db035505de6a2f72c7db0e81e329182435fc5f15",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -620,7 +625,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e97d8c247f30a461eafeaf45e0e82b8d69221c3c5fe99edbe3524ce9198f6ebc",
+    "digest": "8afbc52550f82622e67af8705b7c370418dc4fd639c32bf526d274b2edfee3d3",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },
@@ -750,8 +755,8 @@
     "published": "2026-04-18"
   },
   "stocks/dividend.html": {
-    "digest": "860e36d4c64a72ab48818e291f07351ea7e89bf80098eecc086a51e5e6dcef35",
-    "modified": "2026-10-16",
+    "digest": "b6bfc3ca8e781aaac9eebb8858a7ed3fd2ac41b4f4d3211d2d19ad924e4a1261",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "stocks/domestic.html": {
