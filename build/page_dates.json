@@ -185,8 +185,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1a868f560f322c96402e1881b56848bad547a8ee665115d62cc549558963bdc1",
-    "modified": "2026-11-29",
+    "digest": "c7c256575ff056c13bcccdef91a4c83a7977351178952baba0051e2445a9bf39",
+    "modified": "2026-11-30",
     "published": "2026-05-05"
   },
   "blog/inheritance-tax-guide.html": {
@@ -258,6 +258,11 @@
     "digest": "3550fd3d0a4d03004d26bf4b8f46ee73b9b82f5a92988eb22fc881ec4c0d81c5",
     "modified": "2026-10-22",
     "published": "2026-10-05"
+  },
+  "blog/minimum-wage-monthly-pay-2027.html": {
+    "digest": "9d701c5995c574597c466ecd72d32cc7b82c90ab6aaa0847e4b14a17dfae4230",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
   },
   "blog/monthly-rent-tax-credit-8m-refund.html": {
     "digest": "de3a62575457117edea5ea7ec379aeda62ccea0e445b8f60ccf44715b4d95c37",
@@ -550,8 +555,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "ef0938c37162787634bbda97f8998186ef99bd04bbfb95e6598ab64099dd9206",
-    "modified": "2026-10-16",
+    "digest": "11f44650d539fc65d5cbfa33e10f1cac4213979dd31c11908531a197015fcace",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -610,8 +615,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "28849315546b894f12195085be109aa35ad5595f8513ddabe01f9e6940fdc8b6",
-    "modified": "2026-11-29",
+    "digest": "b075733248526d3e499e902e84a9e2e830bba620644b521c21a892fe05364941",
+    "modified": "2026-11-30",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

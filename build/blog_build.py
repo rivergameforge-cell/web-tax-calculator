@@ -1636,6 +1636,20 @@ POSTS = [
      'related': [['/blog/energy-voucher-2026.html', '에너지바우처 신청과 겨울 난방비 — 별도 세대원 요건과 요금 차감 방법을 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '최저시급_2027_월급_주휴수당',
+     'slug': 'minimum-wage-monthly-pay-2027',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-30',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/hourly-wage',
+     'ctaLabel': '시급을 직접 입력해 근무시간별 급여 계산',
+     'ctaHeading': '시급 10,700원으로 근무시간을 비교하세요',
+     'ctaDescription': '계산기의 기본 최저임금 표시는 2026년 기준입니다. 2027년 예시를 확인하려면 시급 10,700원을 직접 입력하세요.',
+     'related': [['/blog/salary-take-home.html', '급여명세서의 공제 항목 — 세전 월급과 통장 입금액이 다른 이유를 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
