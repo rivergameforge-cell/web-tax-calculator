@@ -1608,6 +1608,20 @@ POSTS = [
                   '대학생 자녀 교육비 공제 — 입학 후 등록금의 한도와 장학금 차감 순서를 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '기부금_이월공제_10년_2026',
+     'slug': 'donation-tax-credit-carryforward-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득세 예상액 확인',
+     'ctaHeading': '올해 근로소득세의 예상액을 확인하세요',
+     'ctaDescription': '간이 계산기는 이월기부금의 연도별 한시 공제율을 구분하지 않습니다. 이월잔액은 회사 연말정산이나 홈택스 명세서에서 확인하세요.',
+     'related': [['/blog/gohyang-donation-tax-credit.html', '고향사랑기부금 계산 — 이월이 안 되는 기부금의 별도 공제율과 답례품을 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

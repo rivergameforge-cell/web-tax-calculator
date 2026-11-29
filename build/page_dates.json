@@ -84,6 +84,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-06"
   },
+  "blog/donation-tax-credit-carryforward-2026.html": {
+    "digest": "93b8a23616057676351056e90971c42c55a550deab0c11430f107fa8d4d80156",
+    "modified": "2026-11-29",
+    "published": "2026-11-29"
+  },
   "blog/dsr-calculation-guide.html": {
     "digest": "9b40781389181f4efb7b39e42801b04f2b10dcde52ac7dce340de81a8f1a64fc",
     "modified": "2026-10-22",
@@ -180,7 +185,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8212ac74f220472fb9c586ed76a0c580cf5218f17a77bdb32b9ada3d890bb692",
+    "digest": "d23c2fb78f081e0cbc48fea5c35bd793d2183c008aa428fcb6ea9c2e2c80526e",
     "modified": "2026-11-29",
     "published": "2026-05-05"
   },
@@ -600,7 +605,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ba4d85ecf90416663f8fa2c30b00751fd2d332f73b53394d6d64e84294c06ec0",
+    "digest": "75cdd5c12dfa1b1bc2cb5c794f65b5c35cb9b2ae64af37575486a4cf2c516a99",
     "modified": "2026-11-29",
     "published": "2026-04-02"
   },

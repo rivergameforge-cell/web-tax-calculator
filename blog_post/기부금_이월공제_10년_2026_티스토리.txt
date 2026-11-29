@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+<!-- 기부금 이월공제, 2016년 후원금은 올해가 마지막일까? -->
+
+<p data-ke-size="size16">2016년에 낸 후원금 중 아직 공제받지 못한 금액이 남아 있다면, 2026년 귀속 연말정산이 마지막 기회일 수 있어요. 특례기부금과 일반기부금은 기부한 다음 해부터 10년 동안 이월할 수 있습니다. 2027년 초에 연말정산을 하더라도 서류의 귀속연도가 2026년인지 먼저 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/donation-tax-credit-carryforward-2026-tistory.webp" alt="기부금 10년 기한 문구 아래 날짜 한 칸에 동그라미를 친 달력과 후원 봉투" width="1080" height="1080" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">2016년 기부금은 남은 금액부터 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">2016년에 공익단체에 일반기부금 30만 원을 냈고 그중 12만 원이 여전히 이월돼 있다고 해볼게요. 2026년 귀속 명세서에서 확인할 금액은 12만 원입니다. 올해 공제 여력이 있어 그 잔액을 모두 쓰면 15% 구간 기준 소득세 세액공제 계산액은 1만 8,000원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2016년 납부분은 2017년부터 2026년까지가 이월 기간이라, 올해도 쓰지 못한 금액은 2027년 귀속으로 넘어가지 않습니다. 2017년에 낸 일반기부금의 마지막 귀속연도는 2027년이고요. 고향사랑기부금·정치자금·우리사주조합 기부금에는 이월 기간이 없습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">올해 후원금도 냈다면 어떤 금액부터 들어갈까요?</h2>
+<p data-ke-size="size16">2018년과 2026년에 같은 유형의 일반기부금을 냈다면 2018년 이월분부터 씁니다. 종교단체에 낸 돈과 그 밖의 단체에 낸 돈을 같이 정산한다면 연도부터 섞어서 정렬하지 말고 종교단체 여부부터 확인하세요. 일반기부금에서는 종교단체 외 기부금을 우선 적용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2021년이나 2022년에 낸 적격 이월기부금은 당시 상향된 공제율을 적용합니다. 1,000만 원 이하 구간이라면 일반적인 15%와 달리 20%입니다. 올해 기부금과 남은 금액을 묶어서 한 가지 비율로 곱하기 전에 기부연도를 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">이직했다면 이전 회사의 명세서를 챙기세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">홈택스에서 이전 연도의 지급명세서를 찾아 기부금명세서를 여세요. 기부연도, 기부금 코드, 이미 공제된 금액, 남은 이월금액을 확인합니다. 종교단체 외 일반기부금은 코드 40, 종교단체 일반기부금은 코드 41입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">전년도에 이월된 금액을 올해 회사에서 공제받으려면 전년도 기부금명세서를 준비하세요. 회사가 그대로라면 재제출을 생략할 수 있습니다. 오래된 영수증은 있는데 명세서에 잔액이 보이지 않는다면 그 금액을 곧바로 입력하기 전에 당시 정산 내역부터 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html" style="display:inline-block;padding:12px 18px;background:#235c47;color:#fff;text-decoration:none;border-radius:6px;font-weight:700">올해 근로소득세 예상액 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">고향사랑기부금은 이월공제가 되지 않고 별도 공제율이 적용됩니다. 20만 원을 냈을 때 세액공제와 답례품을 각각 얼마로 보는지 아래 글에서 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/%EA%B3%A0%ED%96%A5%EC%82%AC%EB%9E%91%EA%B8%B0%EB%B6%80%EA%B8%88-20%EB%A7%8C-%EC%9B%90-%EB%82%B4%EB%A9%B4-%EC%96%BC%EB%A7%88-%ED%99%98%EA%B8%89-%EB%8B%B5%EB%A1%80%ED%92%88-6%EB%A7%8C-%EC%9B%90">https://kwonriver.co.kr/entry/%EA%B3%A0%ED%96%A5%EC%82%AC%EB%9E%91%EA%B8%B0%EB%B6%80%EA%B8%88-20%EB%A7%8C-%EC%9B%90-%EB%82%B4%EB%A9%B4-%EC%96%BC%EB%A7%88-%ED%99%98%EA%B8%89-%EB%8B%B5%EB%A1%80%ED%92%88-6%EB%A7%8C-%EC%9B%90</a></p>
+
+<!-- 해시태그 -->
+<!-- 기부금이월공제, 기부금세액공제, 기부금명세서, 일반기부금, 특례기부금, 홈택스, 2026연말정산, 이직연말정산 -->
