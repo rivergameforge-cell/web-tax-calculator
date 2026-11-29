@@ -1650,6 +1650,21 @@ POSTS = [
      'related': [['/blog/salary-take-home.html', '급여명세서의 공제 항목 — 세전 월급과 통장 입금액이 다른 이유를 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국민연금_보험료율_2027_직장인_지역가입자',
+     'slug': 'national-pension-contribution-rate-2027',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-30',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/insurance',
+     'ctaLabel': '4대보험 계산기에서 2026년 공제액 확인',
+     'ctaHeading': '올해 급여명세서와 이번 인상분을 비교하세요',
+     'ctaDescription': '계산기는 2026년 보험료율을 사용합니다. 2027년 국민연금 예상액은 위의 5% 또는 10%를 해당 기준소득월액에 적용하세요.',
+     'related': [['/blog/national-pension-catchup-tax-deduction.html',
+                  '국민연금 추납 소득공제 — 과거 기간의 보험료를 납부했을 때 적용되는 연말정산 기준입니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

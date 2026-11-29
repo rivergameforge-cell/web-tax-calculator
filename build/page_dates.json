@@ -185,7 +185,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c7c256575ff056c13bcccdef91a4c83a7977351178952baba0051e2445a9bf39",
+    "digest": "b6048164c80535d87043327080369d235a34863f930e2435d937dcb0216f0fe8",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -283,6 +283,11 @@
     "digest": "f646c2f080c0e4edf15500c0bb61dfa808833451f4946cdc28a2a23f7de45a7f",
     "modified": "2026-11-17",
     "published": "2026-11-17"
+  },
+  "blog/national-pension-contribution-rate-2027.html": {
+    "digest": "1cac55daf0b30c2d0a26ff4ee0af24e36ffffed0aecaa8c11f58a0bf1ddca539",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
   },
   "blog/national-scholarship-first-application-2027.html": {
     "digest": "cc6c2fe0133c6d0ab1dfc60cd1537aa2c6a81cad148f5a718f771115b3f63e72",
@@ -560,8 +565,8 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "8cb5a10f58af0e892a7a6cf2489852aec8205d9ee79108aa4ac46ca3652b2317",
-    "modified": "2026-10-16",
+    "digest": "d0e861e1bc03b6af5364f0dc69f55cf1e87a655a5f74958f4000454bccc51f10",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
@@ -615,7 +620,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b075733248526d3e499e902e84a9e2e830bba620644b521c21a892fe05364941",
+    "digest": "e97d8c247f30a461eafeaf45e0e82b8d69221c3c5fe99edbe3524ce9198f6ebc",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

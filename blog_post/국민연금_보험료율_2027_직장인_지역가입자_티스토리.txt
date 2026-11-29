@@ -1,0 +1,35 @@
+<!-- 티스토리 제목 -->
+<!-- 국민연금 보험료 인상, 2027년 직장인은 월 얼마 더 낼까? -->
+
+<p data-ke-size="size16">급여명세서에서 국민연금 10%가 월급에서 전부 빠질까 걱정했다면, 본인이 내는 비율부터 확인해 보세요. 2027년 보험료율은 10%이고 일반적인 직장인의 본인 부담률은 5%입니다. 회사가 나머지 5%를 부담해요. 기준소득월액이 320만 원으로 그대로라면 월 본인 부담은 15만 2,000원에서 16만 원으로, 8,000원 늘어납니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/national-pension-contribution-rate-2027-tistory.webp" alt="직장인 국민연금 5% 문구 아래 노트북, 급여명세서와 사원증 케이스" width="1080" height="1080" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">급여명세서에 나타나는 숫자는 얼마일까요?</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">기준소득월액 320만 원에 2026년 직장인 본인 부담률 4.75%를 곱하면 15만 2,000원입니다. 2027년에는 5%를 곱해 16만 원이 됩니다. 전체 보험료는 32만 원이지만 사업장가입자는 회사와 나눠 내므로 일반적으로 급여에서 공제되는 국민연금은 16만 원이에요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">만약 같은 320만 원을 적용하는 지역가입자라면 기본 보험료는 32만 원입니다. 회사가 분담하는 구조가 없고, 보험료 지원에 해당한다면 실제 납부액은 달라질 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">세전 월급이 올랐는데 계산 기준이 같은 경우</h2>
+<p data-ke-size="size16">예를 들어 1월 세전 월급이 340만 원이어도 공단의 기준소득월액이 320만 원으로 결정돼 있다면, 위 예시의 16만 원을 기준으로 봅니다. 월급 액수에 5%를 바로 곱하기 전에 인사·급여 담당자나 공단을 통해 산정에 쓰인 기준소득월액을 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">지금 보는 상한이 7월에도 같을까요?</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">하한 41만 원과 상한 659만 원은 2027년 6월까지 적용되는 기준입니다. 연중 자신의 기준소득월액이나 7월 상·하한이 달라지면, 보험료가 1월 계산과 같지 않을 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">급여명세서를 받으면 이전 달과 국민연금 항목을 먼저 비교하세요. 차액이 예상과 다를 때는 적용한 기준소득월액, 보험료 지원 여부, 소급 정산이 함께 들어갔는지 차례로 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/insurance.html" style="display:inline-block;padding:12px 18px;background:#703047;color:#fff;text-decoration:none;border-radius:6px;font-weight:700">2026년 급여 공제액을 비교 기준으로 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">지금 내는 월 보험료와 과거 납부예외 기간을 채우는 추납은 별도로 보세요. 추납보험료를 냈다면 연말정산에 어느 해 납부액을 반영하는지 아래 글에서 확인할 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/npscatchuptax2026">https://kwonriver.co.kr/entry/npscatchuptax2026</a></p>
+
+<!-- 해시태그 -->
+<!-- 국민연금보험료, 국민연금보험료율, 2027국민연금, 국민연금인상, 직장인국민연금, 기준소득월액, 지역가입자, 급여명세서 -->
