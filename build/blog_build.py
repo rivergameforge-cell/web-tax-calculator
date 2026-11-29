@@ -1681,6 +1681,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '전세보증금반환보증_보증료_지원_2026',
+        'slug': 'jeonse-guarantee-fee-support-2026',
+        'showThumbnail': True,
+        'category': 'real-estate',
+        'categoryLabel': '부동산',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#real-estate/commission',
+        'ctaLabel': '전세 중개보수 상한 계산',
+        'ctaHeading': '보증료와 별도로 전세 중개보수를 확인하세요',
+        'ctaDescription': '전세 보증금과 주택 유형을 입력하면 중개보수의 법정 상한을 추정할 수 있습니다.',
+        'related': [['/blog/jeonse-loan-principal-interest-deduction.html', '전세대출 원리금 소득공제 — 지자체 보증료 지원과 별개로, 전세대출 상환액을 연말정산에 반영하는 요건입니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

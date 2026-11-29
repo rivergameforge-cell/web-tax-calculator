@@ -190,7 +190,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6b4dcad681da3850996114a0db035505de6a2f72c7db0e81e329182435fc5f15",
+    "digest": "0c13a8d263e358c685a7c0d655791ced07cc19587e2dd927e5a2eeb2e86f170e",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -218,6 +218,11 @@
     "digest": "9e6592762332bf340a7537985e54b0191fb53b01b987227d21d28141b32d77e8",
     "modified": "2026-10-23",
     "published": "2026-10-23"
+  },
+  "blog/jeonse-guarantee-fee-support-2026.html": {
+    "digest": "b4425398d77c434b07da8ccac36210f490cba9e84f824fb2c477a39a9a82ec34",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
   },
   "blog/jeonse-loan-principal-interest-deduction.html": {
     "digest": "3cb6b5d75e9d47a53df57b04abdc036290892c46d0a7482093247e05953cd722",
@@ -625,7 +630,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8afbc52550f82622e67af8705b7c370418dc4fd639c32bf526d274b2edfee3d3",
+    "digest": "595bf729790d6871c9583a9835f097cfb65379af83f0ed466528e1c985fec5ec",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },
@@ -715,8 +720,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "f85ceb2cdca301904e2e1c906f9161bc2f10a1c3badc85bfbfdf678167366916",
-    "modified": "2026-11-18",
+    "digest": "17b033ce74b360c10bba18481c882fbb6b193b7adc7e908464eeaf3b3141ef61",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
