@@ -1565,6 +1565,20 @@ POSTS = [
                   '종부세 분납 기준과 농특세 계산 — 12월에 낼 금액과 분납액을 구분합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '산후조리원비_연말정산_200만원_계산_2026',
+     'slug': 'postpartum-care-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득세와 연말정산 예상액 확인',
+     'ctaHeading': '총급여와 연말정산 예상세액을 확인하세요',
+     'ctaDescription': '계산 결과는 예상액입니다. 최종 공제액은 실제 의료비와 연말정산 자료를 기준으로 확인하세요.',
+     'related': [['/blog/medical-expense-tax-credit-3-percent.html', '의료비 세액공제 계산 — 총급여 3%와 실손보험금 차감 순서를 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
