@@ -1536,6 +1536,20 @@ POSTS = [
                   '등록금에서 장학금을 뺀 뒤 교육비 세액공제를 계산하는 방법']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국세환급금_미수령_상세조회_2026',
+     'slug': 'national-tax-refund-lookup-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-11-29',
+     'readMin': 4,
+     'ctaHref': 'https://www.hometax.go.kr/',
+     'ctaLabel': '홈택스에서 환급 상태 조회',
+     'ctaHeading': '국세청 홈택스에서 실제 지급 내역을 확인하세요',
+     'ctaDescription': '로그인한 뒤 납부·고지·환급 메뉴에서 환급금 상세조회를 선택하세요.',
+     'related': [['/blog/vat-refund-output-input-tax.html', '부가가치세 환급 예상액과 일반·조기 환급 시기']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

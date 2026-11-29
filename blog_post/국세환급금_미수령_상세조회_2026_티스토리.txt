@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+<!-- 환급 안내는 왔는데 입금이 없다면? 홈택스 국세환급금 확인 순서 -->
+
+<p data-ke-size="size16">환급 안내를 받고 통장부터 열었는데 입금이 없을 때가 있습니다. 홈택스에 직접 접속해 안내가 실제로 발송됐는지, 해당 세금이 미수령인지부터 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/national-tax-refund-lookup-2026-tistory.webp" alt="환급금 찾기라는 문구와 봉투가 들어 있는 녹색 우편함, 금색 동전" width="1080" height="1080" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">안내 문자와 홈택스 환급 내역을 대조하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">문자 발신이 의심스러우면 링크 대신 홈택스를 직접 여세요. 나의 홈택스의 ‘나의 알림’에서 메일·문자 발송내역을 확인할 수 있습니다. 돈을 먼저 보내야 환급해 준다는 요구가 있으면 응하지 말고 공식 화면에서 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">로그인한 뒤 ‘납부·고지·환급’의 ‘환급금 상세조회’로 들어가 보세요. 예를 들어 안내에는 부가가치세 18만 원이 적혀 있는데 통장에 같은 입금이 없다면, 상세조회에서 세목과 귀속연도를 맞춘 뒤 미수령인지 이미 지급된 건인지 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">미수령으로 나오면 이번 환급을 받을 방법을 고르세요</h2>
+<p data-ke-size="size16">기존에 신고한 본인 명의 환급계좌가 있는지 확인하세요. 계좌가 없고 미수령 건에 ‘지급신청’ 버튼이 표시되면, 그 건을 받을 본인 명의 계좌를 입력할 수 있습니다. 계속 쓸 계좌를 개설하거나 변경할 때는 홈택스의 환급계좌 신고 메뉴를 이용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예전 계좌를 해지했거나 계좌 지급이 어렵다면 통지서와 신분증을 가지고 우체국에서 현금으로 받는 방법도 있습니다. 통지서가 없으면 홈택스 출력 또는 세무서 재발급을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">오래된 안내문이라면 날짜부터 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">국세환급금을 받을 권리를 행사할 수 있는 때부터 5년 동안 행사하지 않으면 시효가 완성될 수 있습니다. 최근에 비슷한 내용의 안내가 다시 왔더라도, 그 안내만으로 기한이 새로 시작되지는 않습니다. 오래된 건은 최초 지급요구일과 지금 받을 수 있는 상태인지 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아직 종합소득세 신고 전이라 궁금한 금액이 있다면 예상 세액과 원천징수액부터 비교해 보세요. 통장에 이미 들어왔는지 확인할 때는 앞의 홈택스 상세조회를 이용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/freelancer.html" style="display:inline-block;padding:12px 18px;background:#175952;color:#fff;text-decoration:none;border-radius:6px;font-weight:700">프리랜서 원천징수액과 예상 세금 비교</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">거래처에서 3.3%를 떼고 받았다면 종합소득세 신고 결과에 따라 돌려받거나 추가로 납부할 수 있습니다. 예상액을 계산할 때 무엇을 비교하는지 아래 글에서 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/1017">https://kwonriver.co.kr/1017</a></p>
+
+<!-- 해시태그 -->
+<!-- 국세환급금, 홈택스환급금조회, 미수령환급금, 환급금상세조회, 환급계좌, 국세환급금통지서, 손택스 -->
