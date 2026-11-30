@@ -1,0 +1,47 @@
+<!-- 티스토리 제목 -->
+
+<!-- 연말정산 장애인증명서, 등록증 없는 58세 어머니도 공제될까요? -->
+
+<p data-ke-size="size16">58세 어머니가 치료를 받고 계시지만 장애인등록증이 없다면, 자녀 회사의 연말정산에서 공제받을 수 있을까요? 의료기관이 소득세법상 요건을 확인해 장애인증명서를 발급하고 부양가족의 소득·부양 요건까지 맞으면 가능합니다. 이 경우 나이가 60세 미만이어도 기본공제 150만 원과 장애인 추가공제 200만 원을 적용할 수 있습니다.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/year-end-tax-disability-deduction-2026-tistory.webp" alt="연말정산 장애인증명서 등록증 없어도 문구와 병원에서 서류를 든 손" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">60세 미만 어머니를 공제에 올릴 수 있는 조건</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어머니를 실제로 부양하고, 다른 가족은 어머니를 공제하지 않는다고 가정해 볼게요. 어머니의 2026년 소득금액 합계액이 80만 원이고 병원에서 세법상 장애인증명서를 발급했다면, 나이가 58세여도 기본공제 150만 원과 추가공제 200만 원을 검토할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">증명서가 있으면 부모님의 기본공제 나이 제한은 적용하지 않지만 소득은 따로 확인합니다. 연간 소득금액 기준은 100만 원 이하입니다. 근로소득만 있는 경우에 한해 총급여액 500만 원 이하도 포함돼요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">병원에는 어떤 이름의 서류를 요청하나요?</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">치료 중인 병원에 ‘연말정산 소득공제용 장애인증명서’를 발급할 수 있는지 문의하세요. 법령에 해당하는 질병이나 부상으로 주기적인 치료를 계속해야 하고, 의료기관이 일상생활에 지장이 있다고 인정하는 경우가 대상입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일반 진단서를 받아둔 경우에도 세법상 증명서를 발급할 수 있는지 별도로 물어보세요. 발급받았다면 2026년이 증명 기간에 포함되는지 먼저 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">홈택스에 자료가 안 보일 때 회사에 낼 것</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">간소화에서 조회되지 않는다면 의료기관이 발급한 증명서를 회사에 제출하는 소득·세액공제 신고서에 첨부하세요. 작년에 냈다면 증명서에 적힌 기간이 남아 있는지, 올해 이직했는지도 함께 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어머니 한 분을 올려 과세 대상 소득을 줄이는 금액이 350만 원이라는 뜻입니다. 그만큼 현금으로 돌려받는 것은 아니니, 공제와 실제 환급을 구분해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">기본공제부터 연말정산에 어떻게 들어가는지 보세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">총급여와 다른 공제 조건을 고정한 다음 부양가족 수에 따른 차이를 확인할 수 있어요. 아래 계산기는 장애인 추가공제 200만 원을 자동으로 적용하지 않으므로 회사 정산에서는 이 항목이 따로 반영됐는지 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html">연말정산 계산기로 가족 기본공제 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님이 국민연금을 받고 계시면 통장 입금액 대신 어떤 소득금액을 확인해야 하는지도 살펴보세요.</p>
+
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EB%B0%9B%EB%8A%94-%EB%B6%80%EB%AA%A8%EB%8B%98-%EC%9D%B8%EC%A0%81%EA%B3%B5%EC%A0%9C-%ED%86%B5%EC%9E%A5-%EA%B8%88%EC%95%A1">https://kwonriver.co.kr/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EB%B0%9B%EB%8A%94-%EB%B6%80%EB%AA%A8%EB%8B%98-%EC%9D%B8%EC%A0%81%EA%B3%B5%EC%A0%9C-%ED%86%B5%EC%9E%A5-%EA%B8%88%EC%95%A1</a></p>
+
+<!-- 해시태그 -->
+
+<!-- #연말정산, #장애인증명서, #장애인공제, #장애인추가공제, #부양가족공제, #인적공제, #부모님연말정산, #소득공제 -->

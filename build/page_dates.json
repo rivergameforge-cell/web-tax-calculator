@@ -190,7 +190,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "3f40d739cb37ce9a6a31421a7c2f4a5dea5fb94870d97ed97a1315bc4eefe255",
+    "digest": "74865f822e66f710508d08c809d4b8378a914639c1b7994e733ba3d0644f9a69",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -514,6 +514,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/year-end-tax-disability-deduction-2026.html": {
+    "digest": "82f7cdfdcff0726a53a1252626ad3f5305969da21f051c772c009ce0d24134c3",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/yellow-umbrella-income-deduction.html": {
     "digest": "626fd8e6b329a1305ab2f2a5a30ce025c6ea983c26bde1cf2114b808f19fac3d",
     "modified": "2026-10-22",
@@ -640,7 +645,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b1ffeda9474af685375e701ecbeae4c43bbb6935fa65942684431214fbf8723a",
+    "digest": "3d673db48544d223e4aa227fbab5357c4f9742202cf5d65ef3a53f3f0da68e4c",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

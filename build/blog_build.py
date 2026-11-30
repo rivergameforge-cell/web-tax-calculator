@@ -1729,6 +1729,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '연말정산_장애인공제_장애인증명서_200만원_2026',
+        'slug': 'year-end-tax-disability-deduction-2026',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+        'ctaLabel': '근로소득 연말정산과 기본공제 추정',
+        'ctaHeading': '가족 기본공제부터 비교하세요',
+        'ctaDescription': '부양가족에 따른 기본공제 영향을 추정합니다. 장애인 추가공제는 자동 반영하지 않으니 회사의 연말정산 신고에서 별도로 확인하세요.',
+        'related': [['/blog/parent-dependent-deduction-pension.html', '부모님 인적공제와 국민연금 — 연금 수령액과 부양가족 소득금액의 차이를 확인합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
