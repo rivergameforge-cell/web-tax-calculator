@@ -638,6 +638,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/vehicle-tax-annual-prepayment-discount.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/vehicle-tax-overdue.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -817,7 +823,7 @@
   </url>
   <url>
     <loc>https://taxcalc.co.kr/vehicle/vehicle-tax.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

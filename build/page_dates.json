@@ -200,7 +200,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "30e714c45d5ee6d94a4764042a0fa9fd6c6aed962a872d66a13055c34f053575",
+    "digest": "b67d7f1a24cf8c2eb93720b79063d85ee06a5c6c250614c68069f83213bd7a22",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -514,6 +514,11 @@
     "modified": "2026-11-10",
     "published": "2026-05-19"
   },
+  "blog/vehicle-tax-annual-prepayment-discount.html": {
+    "digest": "3e1d8162b471a472993feba179493459a4317ae7863707d190ac64a64035f465",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/vehicle-tax-overdue.html": {
     "digest": "1ae0c84c0d6803a44a3582e440ed341a3610f35aba66731d97b4961661c7bbca",
     "modified": "2026-11-10",
@@ -675,7 +680,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c956c1f12fcb5e2b5a190a1b7505307e1e350b1c25150180d99faec0ef8ddb27",
+    "digest": "9fdd823590e6581a90fe0789ccc4a251812e14d61213aebeb95dca08be2f1346",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },
@@ -850,8 +855,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "0e8f6cf9ea9be6ed69bf9182925a2c1cdbbc737d6423bb40e6c4746315569d67",
-    "modified": "2026-11-29",
+    "digest": "87bacebb86007e3d7529a83470ff8f4f71cc7a7a4ea4cc3a8c07fd970d55a625",
+    "modified": "2026-12-01",
     "published": "2026-04-18"
   }
 }

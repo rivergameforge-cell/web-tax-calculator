@@ -1841,6 +1841,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '자동차세_연납_할인_1월_월별계산_2027',
+        'slug': 'vehicle-tax-annual-prepayment-discount',
+        'showThumbnail': True,
+        'category': 'vehicle',
+        'categoryLabel': '자동차 세금',
+        'date': '2026-12-01',
+        'readMin': 5,
+        'ctaHref': '/vehicle/vehicle-tax.html',
+        'ctaLabel': '자동차세 계산기로 연간 예상액 확인',
+        'ctaHeading': '내 차의 연간 자동차세를 확인하세요',
+        'ctaDescription': '차종과 배기량, 차령으로 계산한 예상액입니다. 실제 연납 공제액과 납부액은 고지서에서 확인하세요.',
+        'related': [['/blog/vehicle-tax-sale-refund.html', '자동차세 연납 후 차를 팔았다면 이전등록일 기준 일할 정산과 환급을 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
