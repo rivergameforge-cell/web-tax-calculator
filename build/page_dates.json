@@ -195,7 +195,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "2a804ec9a8fde27185780e743056a3d1271ebd72a5de6cf0607e7a57e7af8197",
+    "digest": "860f068482475177e3c0011dd9ecc296653c6f215f3b96da3fc9d6d7164d0ac7",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -519,6 +519,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/year-end-tax-dependent-data-consent-2026.html": {
+    "digest": "4d7c53bbdca5c7c44b76393b128b4f29da7ad0d6e46876e3211237d626730f92",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/year-end-tax-disability-deduction-2026.html": {
     "digest": "82f7cdfdcff0726a53a1252626ad3f5305969da21f051c772c009ce0d24134c3",
     "modified": "2026-11-30",
@@ -580,8 +585,8 @@
     "published": "2026-04-18"
   },
   "income/employment.html": {
-    "digest": "43d2457801098bde924e34463ac865f72325ac51d82cbc6689d9f6d3b3b35836",
-    "modified": "2026-11-16",
+    "digest": "794a6bcc6c81c537b0fea7df2539d172e99ba0e985ea33a355305dc1a416339f",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "income/freelancer.html": {
@@ -650,7 +655,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0a26dbec9014cecfa12e3966db3bfc65ef4464456ae1a728084bb9d79297065c",
+    "digest": "a0c5caa3e2c8f678b24b5c3a54cb499d1ab690107455c9f09212c866a0775cde",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

@@ -1761,6 +1761,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '연말정산_부양가족_자료제공동의_성년자녀_2026',
+        'slug': 'year-end-tax-dependent-data-consent-2026',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+        'ctaLabel': '연말정산 공제 영향 비교',
+        'ctaHeading': '기본공제를 반영했을 때 세액을 추정해 보세요',
+        'ctaDescription': '공제 대상 가족 수를 바꿔 계산 결과를 비교할 수 있습니다. 실제 공제는 가족의 요건과 회사 신고 내용을 확인하세요.',
+        'related': [['/blog/dual-income-year-end-deductions.html', '맞벌이 부부 연말정산 공제 배분 — 자녀 공제와 의료비를 어느 쪽에 반영할지 계산합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
