@@ -190,7 +190,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5e588d199962613229cd8d78fa4188a5fe3ad952d4fa61f93806d40c89f7f77e",
+    "digest": "3f40d739cb37ce9a6a31421a7c2f4a5dea5fb94870d97ed97a1315bc4eefe255",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -454,6 +454,11 @@
     "modified": "2026-11-10",
     "published": "2026-05-19"
   },
+  "blog/spouse-childbirth-leave-2026.html": {
+    "digest": "6464e5a3aa4e193b7c6948b795ddb9b04257ba42a05004c6aef4d01a963f2e07",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/stock-dividend-tax-guide.html": {
     "digest": "474bf71129549f576ce11334979ca3f9d119c434fc4dfc51ce2799347bb47326",
     "modified": "2026-11-10",
@@ -635,7 +640,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f6758840dfd120ee9feeef59e61956ab0bac267a4569513f3a6e08425a63d79f",
+    "digest": "b1ffeda9474af685375e701ecbeae4c43bbb6935fa65942684431214fbf8723a",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

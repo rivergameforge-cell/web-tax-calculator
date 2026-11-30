@@ -1,0 +1,47 @@
+<!-- 티스토리 제목 -->
+
+<!-- 배우자 출산휴가, 아기 태어나기 전에 5일 먼저 써도 되나요? -->
+
+<p data-ke-size="size16">배우자 출산예정일이 2026년 12월 21일이고, 그보다 앞서 12월 7일부터 5일을 쉬고 싶다면 가능합니다. 2026년 9월 18일부터 배우자 출산예정일을 기준으로 50일 앞선 날부터 휴가를 쓸 수 있게 됐습니다. 출산 전에 5일을 쓰면, 유급 20일 중 15일이 남습니다.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/spouse-childbirth-leave-2026-tistory.webp" alt="배우자 출산휴가 출산 전에 5일 문구와 책상 위 아기 양말, 휴가 신청서" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">출산 전 5일을 쓰면 다음에 며칠 더 쉴 수 있나요?</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">평소 월요일부터 금요일까지 일한다면 12월 7일 월요일부터 11일 금요일까지 쉬는 일정은 휴가 5일로 계산합니다. 20일에서 5일을 뺀 15일은 출산 후에 쓸 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">출산 후 10일과 5일로 나누면 출산 전까지 합쳐 총 세 구간입니다. 법은 최대 세 번 나누는 방식이어서 네 구간까지 가능합니다. 출산 후 구간은 실제 출산일이 확정되면 120일 이내에 끝나도록 다시 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">팀에 말로 알렸다면 날짜를 문서로 남기세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사에 제출하는 문서나 전자문서에는 배우자의 출산예정일 또는 실제 출산일, 쉴 날짜, 제출일을 적으세요. 출산 전에는 예정일을 기준으로 일정을 잡고, 출산 뒤에는 실제 날짜와 남은 휴가를 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사가 임신이나 출산 사실을 확인하는 서류를 요청할 수 있습니다. 예정일 전에 사용한 휴가에 대해 고용보험 급여를 신청할 때는 예정일을 증명할 의료기관 진단서도 필요합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">마지막 휴가가 끝나면 급여 신청을 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">사용한 휴가 20일은 유급입니다. 우선지원대상기업 직원이 휴가 종료 전까지 고용보험 피보험 단위기간 합산 180일 등 요건을 채웠다면 고용보험 급여를 받을 수 있어요. 정부에서 지급한 금액이 휴가기간의 통상임금보다 적으면 회사가 차액을 부담합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">급여는 원칙적으로 휴가 시작 후 1개월부터 휴가 종료 후 12개월 이내에 신청합니다. 나눠 사용했다면 마지막 구간이 끝났을 때 회사의 휴가 확인서 제출과 고용24 신청을 확인하세요. 2026년과 2027년에 걸쳐 쉰다면 적용되는 급여 상한도 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">출산한 해의 연말정산도 챙겨두세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴가 날짜를 정하고 나면 자녀를 어느 쪽 연말정산에 반영할지도 함께 확인해 보세요. 자녀 정보를 반영한 근로소득 연말정산 결과는 별도로 추정할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html">연말정산 계산기에서 자녀 항목 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">출산한 해에 부모 중 누가 공제받는지, 출생 순서에 따라 공제액이 어떻게 달라지는지 이 글에서 확인할 수 있어요.</p>
+
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/birthadoptioncredit2026">https://kwonriver.co.kr/entry/birthadoptioncredit2026</a></p>
+
+<!-- 해시태그 -->
+
+<!-- #배우자출산휴가, #배우자출산전후휴가, #출산휴가20일, #출산예정일, #배우자출산휴가급여, #출산휴가분할, #고용24, #출산준비 -->

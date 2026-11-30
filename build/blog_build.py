@@ -1713,6 +1713,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '배우자_출산휴가_20일_예정일_50일전_2026',
+        'slug': 'spouse-childbirth-leave-2026',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+        'ctaLabel': '출산한 해 연말정산 추정',
+        'ctaHeading': '출산한 해에는 자녀 세액공제도 확인하세요',
+        'ctaDescription': '계산기는 근로소득 연말정산을 추정합니다. 출산휴가 기간과 고용보험 급여는 회사와 고용24에서 별도로 확인하세요.',
+        'related': [['/blog/birth-adoption-tax-credit-2026.html', '출산·입양 세액공제 — 출산한 해의 공제 금액과 맞벌이 부부의 적용 사례입니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
