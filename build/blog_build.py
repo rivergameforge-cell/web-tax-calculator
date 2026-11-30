@@ -1874,6 +1874,23 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '중고차_소득공제_10퍼센트_현금영수증_2026',
+        'slug': 'used-car-income-deduction',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-12-01',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+        'ctaLabel': '근로소득세·연말정산 계산기로 이동',
+        'ctaHeading': '올해 급여와 기납부세액을 확인하세요',
+        'ctaDescription': '계산기는 입력한 공제로 정산 흐름을 살펴보는 도구입니다. 중고차 구입 사용액과 공제 반영은 홈택스 자료로 확인하세요.',
+        'related': [['/blog/credit-card-deduction-25-percent.html', '일반 카드 공제에서 총급여 25% 기준과 결제 수단별 공제율을 함께 확인할 수 있습니다.'],
+                    ['/blog/cash-receipt-phone-registration.html', '등록된 발급번호와 발급 내역을 대조해 현금영수증 누락 원인을 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

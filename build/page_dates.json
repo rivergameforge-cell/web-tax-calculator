@@ -200,7 +200,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0d6906dfe3a0a7be7f1401e22031a0104f071e89a3a9b1214219c343d5374034",
+    "digest": "9b84bca59961ec94950528822ed2c4ead47189814402a23a644a4f83f265428a",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -494,6 +494,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/used-car-income-deduction.html": {
+    "digest": "fa308ab5c7a1abef2d43f362e010dda5bce692b875b7e0f8ac22522952edef6f",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/vat-refund-output-input-tax.html": {
     "digest": "24b60d6f4a02f4f9c8546e012383b77a4c1245205f97e87ebf1c3a008a859cc8",
     "modified": "2026-10-22",
@@ -685,7 +690,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7ff1cdc679d04cd1612764959cf65d2431d5462fe40bc795a6b5b90b1602c013",
+    "digest": "6dcd1619cbfe3df549e2e649dc2095328d9549f48cce13bcdab7b1ee30f7afeb",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },
