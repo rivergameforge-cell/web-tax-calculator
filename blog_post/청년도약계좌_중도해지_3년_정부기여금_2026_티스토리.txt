@@ -1,0 +1,47 @@
+<!-- 티스토리 제목 -->
+
+<!-- 청년도약계좌 중도해지, 3년까지 일주일 남았다면? -->
+
+<p data-ke-size="size16">2023년 12월 7일에 청년도약계좌를 열었다면 2026년 11월 30일에는 3년까지 일주일이 남습니다. 이때 일반 중도해지를 하면 이자에 세금이 붙고 정부기여금을 받지 못할 수 있습니다. 해지 버튼을 누르기 전에 은행에서 3년이 되는 날짜와 그날의 예상 실수령액을 확인해 보세요.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/youth-leap-account-early-withdrawal-2026-tistory.webp" alt="3년까지 딱 일주일 문구와 빨간 버튼 위에 멈춘 손, 달력과 저금통" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">이번 주 자동이체일보다 계좌개설일을 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가입 신청일이나 첫 자동이체 날짜를 기준으로 계산하면 해지일을 잘못 고를 수 있습니다. 은행 앱의 계좌 상세에서 개설일을 확인하고, 앱이나 상담 창구에서 3년 이상 유지로 처리되는 날짜를 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예시 계좌는 2023년 12월 7일 개설이므로 2026년 12월 7일이 3년 기준일입니다. 11월 30일과 12월 7일을 각각 해지일로 두고, 적용 이율과 세금을 비교하면 날짜 차이가 돈으로 얼마인지 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">은행에서 실수령액을 세 항목으로 받아보세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">은행에 확인할 것은 본인 납입 원금, 세후 은행이자, 받을 정부기여금과 그 이자입니다. 기여금 60%는 계좌에 넣은 돈의 60%가 아니라 본인에게 산정된 기여금 중 받을 비율입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 산정된 기여금이 50만 원이라면 3년 뒤 일반 해지에서 기여금 30만 원을 받는 구조입니다. 입금액 전체를 알려면 실제 중도해지 이율과 기여금 이자까지 은행에 확인해야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">최근 퇴직하거나 혼인했다면 특별해지 여부부터 물어보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">퇴직·폐업·혼인·출산 등 인정되는 사유가 있다면 3년을 채우기 전에도 특별중도해지로 기여금과 비과세를 적용받을 수 있습니다. 이들 사유는 해지일 전 6개월 이내에 발생했는지 확인하고, 은행에 특별해지사유신고서와 증빙을 문의하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">필요한 돈이 납입금 일부라면 본인 계좌가 부분인출 대상인지 확인해 보세요. 계좌를 전부 해지하는 경우와 달리 인출분의 이율과 기여금 처리가 달라질 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">세금 항목만 먼저 가늠해 보세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">은행에서 받은 예상 이자를 가지고 일반 과세라면 세금이 얼마나 붙는지 계산해 볼 수 있습니다. 실제 해지액과 기여금은 은행의 해지 예상 조회로 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/interest-dividend.html">이자소득세 계산기로 일반 과세 시 이자 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">ISA에도 3년 기준이 있지만 무엇을 유지해야 하고 해지할 때 어떤 세금이 붙는지는 다릅니다. ISA도 가지고 있다면 만기·연장·해지의 차이를 따로 확인하세요.</p>
+
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/ISA-3%EB%85%84-%EB%A7%8C%EA%B8%B0-%ED%95%B4%EC%A7%80-%EC%9E%AC%EA%B0%80%EC%9E%85-%EC%97%B0%EC%9E%A5-%ED%99%95%EC%9D%B8%EB%B2%95</p>
+
+<!-- 해시태그
+#청년도약계좌 #청년도약계좌중도해지 #청년도약계좌3년 #정부기여금 #특별중도해지 #적금해지 #이자소득세 #청년도약계좌비과세
+-->

@@ -195,7 +195,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "860f068482475177e3c0011dd9ecc296653c6f215f3b96da3fc9d6d7164d0ac7",
+    "digest": "5210803580e1e0f8922cfd94530ead2bebcf86744b89b80f2ee3fbcb29e3c938",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -534,6 +534,11 @@
     "modified": "2026-10-22",
     "published": "2026-10-17"
   },
+  "blog/youth-leap-account-early-withdrawal-2026.html": {
+    "digest": "20e93d17524550bf062a72da62ac220ba78904ac6c5e9f8c22e0d0943cca5a39",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/youtube-small-income-business-registration.html": {
     "digest": "6921ac216291aa0dbae5b598b1f574f029a0fcce395b8ae9fe1d466a0bc36478",
     "modified": "2026-11-16",
@@ -605,8 +610,8 @@
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
-    "digest": "923f76b92969c608216e70dbceeebdfb809d2a19f63c405b02b3dbef3ec5d37b",
-    "modified": "2026-10-25",
+    "digest": "9d7b150ad5d7ad7ded4b8ee6955f73cfaacc3b7b53cd0fa11b81f04185753d31",
+    "modified": "2026-11-30",
     "published": "2026-04-18"
   },
   "income/other-income.html": {
@@ -655,7 +660,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a0c5caa3e2c8f678b24b5c3a54cb499d1ab690107455c9f09212c866a0775cde",
+    "digest": "434e7b94dd094a137e66b44c977b9c0f5bbdd617b3e14dc9334a6b8e4a25f5fc",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

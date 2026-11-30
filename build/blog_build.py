@@ -1777,6 +1777,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '청년도약계좌_중도해지_3년_정부기여금_2026',
+        'slug': 'youth-leap-account-early-withdrawal-2026',
+        'showThumbnail': True,
+        'category': 'finance',
+        'categoryLabel': '금융·투자',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/interest-dividend',
+        'ctaLabel': '일반 적금의 이자소득세 비교',
+        'ctaHeading': '예상 이자로 일반 과세 시 세후 금액을 계산해 보세요',
+        'ctaDescription': '계산기는 일반 이자 과세를 추정합니다. 청년도약계좌의 비과세 여부와 정부기여금은 가입 은행에 확인하세요.',
+        'related': [['/blog/isa-maturity-renewal-rejoin.html', 'ISA 만기·해지·재가입 비교 — 다른 금융상품의 3년 기준과 해지 시 세금을 비교할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
