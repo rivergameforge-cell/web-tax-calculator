@@ -200,7 +200,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b67d7f1a24cf8c2eb93720b79063d85ee06a5c6c250614c68069f83213bd7a22",
+    "digest": "0d6906dfe3a0a7be7f1401e22031a0104f071e89a3a9b1214219c343d5374034",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -323,6 +323,11 @@
     "digest": "494fc2c81dde7f09a830dce483b571374673034527fa4c486f4eb21d6c74af9b",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/newborn-electricity-bill-discount.html": {
+    "digest": "3a8f69c018fc41e820e9f5d721640e54b0e6550378a40dd29233143aca1d00cc",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
   },
   "blog/november-health-insurance-after-closure.html": {
     "digest": "1213baa50aad1ea6f42b61a8af7dfdd073aee2f59b98b8a26074fbd7b51d0322",
@@ -665,8 +670,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "f1149cf274be5767a7dccdb1dd389e307eefece0d4e878a009f1c8971fdc9a61",
-    "modified": "2026-11-08",
+    "digest": "dceb5a1e864540dc2c487e0e6b01400ac3046feaad9528de394fba34748751be",
+    "modified": "2026-12-01",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -680,7 +685,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9fdd823590e6581a90fe0789ccc4a251812e14d61213aebeb95dca08be2f1346",
+    "digest": "7ff1cdc679d04cd1612764959cf65d2431d5462fe40bc795a6b5b90b1602c013",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },

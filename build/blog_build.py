@@ -1857,6 +1857,23 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '신생아_전기세_감면_30퍼센트_이사_2026',
+        'slug': 'newborn-electricity-bill-discount',
+        'showThumbnail': True,
+        'category': 'other',
+        'categoryLabel': '생활 경제',
+        'date': '2026-12-01',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#income/salary',
+        'ctaLabel': '연봉 실수령액 계산기',
+        'ctaHeading': '출산 후 월 생활비를 계산하고 있다면',
+        'ctaDescription': '전기요금은 할인 적용 후 금액으로 적고, 급여 실수령액은 세금과 4대보험을 반영한 월 예상액으로 비교하세요.',
+        'related': [['/blog/energy-voucher-2026.html', '에너지바우처는 신청 요건을 충족하면 전기나 난방 요금을 차감받을 수 있습니다.'],
+                    ['/blog/birth-adoption-tax-credit-2026.html', '태어난 해 연말정산에서 자녀 순서에 따른 출산·입양 세액공제액을 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
