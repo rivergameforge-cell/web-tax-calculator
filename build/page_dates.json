@@ -200,7 +200,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5dbd7f553c729a8b44283de0f7450578b0e193b6a957149a44f70da99f86bc26",
+    "digest": "039b04b33e8279c5f96ea237bb616fe77fdba563d7a9c654a06e27c1d442634b",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -439,6 +439,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/self-employed-unemployment-benefit-closure-2026.html": {
+    "digest": "fb688800c5c7f031446403c9f2e82cb76f1c7103015771964d887f12a96bf5c9",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/severance-pay-guide.html": {
     "digest": "4ab1a91c8c9fe5f8a4c29ccdbcb95b9ba203fc33aff8c595c6c1c6667b3037c2",
     "modified": "2026-10-22",
@@ -610,7 +615,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "1badc1da0e15eec28af96b77b3ecf5ba18d781089276fadef9bf6216cb714fcc",
+    "digest": "7ff7e2b28479ebd0b4ea29549db735da0bf73673fb398f832e864fd336d3d775",
     "modified": "2026-11-30",
     "published": "2026-04-18"
   },
@@ -665,7 +670,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "65e26031b1fc8f864f58d27b3e02949bc56bd92175a328d4c2b5acf27434467f",
+    "digest": "2773edbccd89e5f4c64f30c692fa6a572cd57c56c4fe1326800103f7a11094ba",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },

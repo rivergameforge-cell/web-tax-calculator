@@ -1,0 +1,47 @@
+<!-- 티스토리 제목 -->
+
+<!-- 자영업자 실업급여, 매출이 19% 줄면 받을 수 없을까? -->
+
+<p data-ke-size="size16">12월에 가게를 닫았고 직전 9~11월 월평균 매출이 810만 원이었다고 해볼게요. 작년 같은 기간 월평균이 1,000만 원이면 감소율은 19%입니다. 작년 전체의 월평균이 1,100만 원이었다면 감소율은 약 26.4%로 달라집니다. 자영업자 실업급여를 알아볼 때 두 비교 기준을 모두 계산해 보세요.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/self-employed-unemployment-benefit-closure-2026-tistory.webp" alt="매출 19% 감소 다시 계산 문구와 가게 앞에서 매출 자료를 계산하는 점주" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">전년 같은 기간과 전년 전체를 각각 비교하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예시의 9~11월 월평균 810만 원은 전년 같은 기간 1,000만 원과 비교하면 19% 감소입니다. 전년 전체의 월평균 1,100만 원을 기준으로 하면 (1,100만 원 − 810만 원) ÷ 1,100만 원 × 100 ≈ 26.4% 감소입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 예시에서는 전년 전체 월평균과의 비교에서 20% 기준에 해당합니다. 실제 인정 여부는 월별 매출 자료와 폐업 사유를 바탕으로 고용센터에서 판단합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">가입한 기간과 실제 낸 기간을 대조하세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">폐업 전 24개월 안에서 자영업자 고용보험료를 실제로 납부한 기간이 합산 1년 이상인지 확인합니다. 사업을 오래 운영했어도 보험료를 납부한 기간이 짧다면 요건을 충족하기 어렵습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">폐업 직전까지 보험관계가 유지됐는지, 체납 때문에 지급에 제한이 생기는지도 확인하세요. 가입일과 납부내역이 다르면 고용센터에 자료를 보여주고 인정되는 기간을 확인하는 편이 정확합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">폐업 증명과 월별 매출 자료를 준비하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">폐업사실증명과 해당 월별 매출 자료를 준비하세요. 숫자가 나온 출처와 기간을 기록하고, 부가세 신고자료만으로 월별 구분이 어렵다면 매출 장부 등 보완 자료가 필요한지 고용센터에 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">고용24에서 구직 등록과 수급자격 교육을 준비하고, 신분증을 갖춰 관할 고용센터에서 본인 확인과 수급자격 심사를 받습니다. 원칙적으로 폐업일 다음 날부터 1년이 지나면 지급일수가 남아도 받을 수 없으니 신청 시점을 챙기세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">재취업하면 급여 공제액도 달라집니다</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">취업을 준비하며 제안받은 월급을 비교하는 경우에는 일반 직장인 기준 4대보험 공제액을 추정할 수 있습니다. 구직급여 예상액과 수급자격은 별도로 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/insurance.html">재취업 후 월급의 4대보험 공제액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">폐업 이후 통장에 카드수수료 환급이 들어왔는지도 확인하고 있다면, 지급 내역과 실제 입금액을 대조하는 방법을 읽어보세요.</p>
+
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/closedmerchantfees2026</p>
+
+<!-- 해시태그
+#자영업자실업급여 #폐업실업급여 #자영업자고용보험 #소상공인폐업 #매출감소 #폐업사실증명 #구직급여 #고용24
+-->

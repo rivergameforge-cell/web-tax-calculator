@@ -1809,6 +1809,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '자영업자_실업급여_폐업_매출감소_2026',
+        'slug': 'self-employed-unemployment-benefit-closure-2026',
+        'showThumbnail': True,
+        'category': 'business',
+        'categoryLabel': '사업 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/insurance',
+        'ctaLabel': '재취업 후 월급의 4대보험 추정',
+        'ctaHeading': '재취업 시 월급의 공제액을 확인하세요',
+        'ctaDescription': '4대보험 계산기는 일반 직장인의 급여 공제액을 추정합니다. 자영업자 구직급여는 고용24 모의계산을 확인하세요.',
+        'related': [['/blog/closed-merchant-card-fee-refund.html', '폐업 후 카드수수료 환급 조건 — 신규 가맹점의 수수료 차액 환급 여부를 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
