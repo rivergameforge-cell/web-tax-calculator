@@ -1697,6 +1697,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '장기요양보험료율_2027_건강보험료_직장인_계산',
+        'slug': 'long-term-care-insurance-rate-2027',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-11-30',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#income/insurance',
+        'ctaLabel': '2026년 4대보험 공제액 계산',
+        'ctaHeading': '올해 급여 공제액을 기준으로 비교하세요',
+        'ctaDescription': '계산기는 2026년 보험료율을 사용합니다. 2027년 장기요양보험료의 경우 건강보험 본인부담액에 13.90%를 적용해 비교하세요.',
+        'related': [['/blog/national-pension-contribution-rate-2027.html', '2027년 국민연금 보험료율 — 같은 급여명세서에서 따로 확인할 국민연금 본인부담 예시입니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

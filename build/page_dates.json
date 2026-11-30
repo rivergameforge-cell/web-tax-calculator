@@ -190,7 +190,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0c13a8d263e358c685a7c0d655791ced07cc19587e2dd927e5a2eeb2e86f170e",
+    "digest": "5e588d199962613229cd8d78fa4188a5fe3ad952d4fa61f93806d40c89f7f77e",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -238,6 +238,11 @@
     "digest": "260ccae3930b8b48f76448fa10ea8d02e28f114169bf77f6e269cc33538808c6",
     "modified": "2026-11-28",
     "published": "2026-10-06"
+  },
+  "blog/long-term-care-insurance-rate-2027.html": {
+    "digest": "b1b88fb1551b9b92007d38f381d47758ef258b125cb8c056fa704597466d305e",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
   },
   "blog/long-term-repair-reserve-refund.html": {
     "digest": "f3bf5a734849e34640be123879a8b6e5808e3cb0ea80385cf3ca25a1cfc8ec5a",
@@ -575,7 +580,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "d0e861e1bc03b6af5364f0dc69f55cf1e87a655a5f74958f4000454bccc51f10",
+    "digest": "bcd30b619e2d5d89904acdc461bd5b1f41ede935675615010a29f332859b9c6b",
     "modified": "2026-11-30",
     "published": "2026-04-18"
   },
@@ -630,7 +635,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "595bf729790d6871c9583a9835f097cfb65379af83f0ed466528e1c985fec5ec",
+    "digest": "f6758840dfd120ee9feeef59e61956ab0bac267a4569513f3a6e08425a63d79f",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },
