@@ -1793,6 +1793,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '현금영수증_의무발행_자진발급_5일_2026',
+        'slug': 'cash-receipt-mandatory-issuance-2026',
+        'showThumbnail': True,
+        'category': 'business',
+        'categoryLabel': '사업 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/vat',
+        'ctaLabel': '부가가치세 계산기 열기',
+        'ctaHeading': '부가세를 포함한 거래금액을 확인하세요',
+        'ctaDescription': '매출세액과 부가세 계산 구조를 확인할 수 있습니다. 의무발급 여부는 실제 거래금액과 업종을 적용해 판단하세요.',
+        'related': [['/blog/cash-receipt-phone-registration.html', '현금영수증 휴대전화번호 등록과 누락 확인 — 소비자가 무기명 발급분을 본인 거래로 등록하는 순서를 확인합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
