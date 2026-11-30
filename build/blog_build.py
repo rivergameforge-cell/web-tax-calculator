@@ -1745,6 +1745,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '퇴사_건강보험_임의계속가입_신청기한_보험료',
+        'slug': 'health-insurance-continuation-after-resignation',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-11-30',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/insurance',
+        'ctaLabel': '2026년 직장인 건강보험료 계산',
+        'ctaHeading': '퇴직 전 보험료 항목부터 대조하세요',
+        'ctaDescription': '4대보험 계산기는 2026년 직장인 기준입니다. 지역가입 및 임의계속가입의 실제 고지액은 국민건강보험공단에서 확인하세요.',
+        'related': [['/blog/dividend-health-insurance-dependent.html', '배당금과 건강보험 피부양자 기준 — 퇴사 후 가족 피부양자를 함께 검토할 때 소득과 재산 요건을 구분합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

@@ -179,6 +179,11 @@
     "modified": "2026-11-16",
     "published": "2026-11-08"
   },
+  "blog/health-insurance-continuation-after-resignation.html": {
+    "digest": "a963cb4601f9b38a650b2e236f962c2a5f2dd90bbe98f4c74d6207643ca97575",
+    "modified": "2026-11-30",
+    "published": "2026-11-30"
+  },
   "blog/housing-subscription-income-deduction.html": {
     "digest": "5222a835d515667ce606718c4c0b9dc3a08f5cd0a4d54cab285bddead1ba6108",
     "modified": "2026-10-22",
@@ -190,7 +195,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "74865f822e66f710508d08c809d4b8378a914639c1b7994e733ba3d0644f9a69",
+    "digest": "2a804ec9a8fde27185780e743056a3d1271ebd72a5de6cf0607e7a57e7af8197",
     "modified": "2026-11-30",
     "published": "2026-05-05"
   },
@@ -590,7 +595,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "bcd30b619e2d5d89904acdc461bd5b1f41ede935675615010a29f332859b9c6b",
+    "digest": "1badc1da0e15eec28af96b77b3ecf5ba18d781089276fadef9bf6216cb714fcc",
     "modified": "2026-11-30",
     "published": "2026-04-18"
   },
@@ -645,7 +650,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3d673db48544d223e4aa227fbab5357c4f9742202cf5d65ef3a53f3f0da68e4c",
+    "digest": "0a26dbec9014cecfa12e3966db3bfc65ef4464456ae1a728084bb9d79297065c",
     "modified": "2026-11-30",
     "published": "2026-04-02"
   },
