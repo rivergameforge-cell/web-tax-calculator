@@ -200,8 +200,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "039b04b33e8279c5f96ea237bb616fe77fdba563d7a9c654a06e27c1d442634b",
-    "modified": "2026-11-30",
+    "digest": "30e714c45d5ee6d94a4764042a0fa9fd6c6aed962a872d66a13055c34f053575",
+    "modified": "2026-12-01",
     "published": "2026-05-05"
   },
   "blog/inheritance-tax-guide.html": {
@@ -444,6 +444,11 @@
     "modified": "2026-11-30",
     "published": "2026-11-30"
   },
+  "blog/severance-interim-payment-jeonse-deposit-2026.html": {
+    "digest": "65da27f0834529f955807c24f99706d22466fc9c5b1b2c69131b5d1d13b27eb4",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/severance-pay-guide.html": {
     "digest": "4ab1a91c8c9fe5f8a4c29ccdbcb95b9ba203fc33aff8c595c6c1c6667b3037c2",
     "modified": "2026-10-22",
@@ -660,8 +665,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "37a2746a981d08e8e5c8fcdf51221da6fc3db3844e355f1797fccdfda00c33f0",
-    "modified": "2026-10-22",
+    "digest": "8e37e16fbbc27c6ff787a8d8e6ff66c68e6b6b54982ddcfe5e824f33e40b25fd",
+    "modified": "2026-12-01",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -670,8 +675,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2773edbccd89e5f4c64f30c692fa6a572cd57c56c4fe1326800103f7a11094ba",
-    "modified": "2026-11-30",
+    "digest": "c956c1f12fcb5e2b5a190a1b7505307e1e350b1c25150180d99faec0ef8ddb27",
+    "modified": "2026-12-01",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

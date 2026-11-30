@@ -1825,6 +1825,22 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '퇴직금_중간정산_전세보증금_신청기한_2026',
+        'slug': 'severance-interim-payment-jeonse-deposit-2026',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-12-01',
+        'readMin': 5,
+        'ctaHref': 'https://taxcalc.co.kr/#income/severance',
+        'ctaLabel': '퇴직금 계산기로 세전 예상액 비교',
+        'ctaHeading': '정산 시점까지의 퇴직금 규모를 확인하세요',
+        'ctaDescription': '평균임금과 산정 기간으로 세전 예상액을 추정합니다. 실제 중간정산 금액과 세후 수령액은 회사에 확인하세요.',
+        'related': [['/blog/severance-pay-guide.html', '퇴직금 계산과 실수령액 — 평균임금 산정과 퇴직소득세에 따라 세후 금액이 어떻게 달라지는지 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
