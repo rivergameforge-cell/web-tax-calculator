@@ -2002,6 +2002,21 @@ POSTS = [
                   '과거의 납부예외 기간을 채우는 국민연금 추납의 기준과 서류를 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '예금자보호_한도_1억원_이자_2026',
+     'slug': 'deposit-insurance-limit-interest-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://www.fsc.go.kr/po020201/84975',
+     'ctaLabel': '금융위원회 예금보호 안내 확인',
+     'ctaHeading': '내 예금의 상품과 금융회사를 확인하세요',
+     'ctaDescription': '금융위원회 문답에서 예·적금, 외화예금과 별도 보호 대상의 적용 기준을 확인하세요.',
+     'related': [['/blog/isa-maturity-renewal-rejoin.html',
+                  'ISA의 만기연장·해지·재가입 시점에 따라 달라지는 조건을 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

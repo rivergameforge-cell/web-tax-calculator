@@ -74,6 +74,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/deposit-insurance-limit-interest-2026.html": {
+    "digest": "0e9232ca076dbb6311a92a48619265fd23de4a468a81aa4fa6aef9a8c5aefa82",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/dividend-health-insurance-dependent.html": {
     "digest": "aa3b1c4487d49af47b6f0dc27c8c32c9f70b0ca0059ccd3ba50089af9228ec27",
     "modified": "2026-10-25",
@@ -215,8 +220,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "75369cf5974ef347ea794980350d1ee232f0301d198471fa0b7dc0808613087c",
-    "modified": "2026-12-01",
+    "digest": "6f1e2bf1e42a643d3bf113400446e2eda2baf1a7b0996dc36c963a5ff2d0fa3f",
+    "modified": "2026-12-02",
     "published": "2026-05-05"
   },
   "blog/inheritance-tax-guide.html": {
@@ -725,8 +730,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "693b60d20688935d5fd0e15566464bd89b65a9ee44cfb1521a07df7d0f3f8c5d",
-    "modified": "2026-12-01",
+    "digest": "92b5df1dfad2f6814d46360454e72a4e207255f65833efc6f253e9a3f1be9519",
+    "modified": "2026-12-02",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
