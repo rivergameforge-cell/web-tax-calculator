@@ -29,6 +29,11 @@
     "modified": "2026-11-06",
     "published": "2026-11-06"
   },
+  "blog/city-gas-cashback-2026.html": {
+    "digest": "fab8aff61959b649251de4f488cfc4ef98ec94a9f7d5af6cc5288f1456a8f964",
+    "modified": "2026-10-06",
+    "published": "2026-10-06"
+  },
   "blog/closed-merchant-card-fee-refund.html": {
     "digest": "c786960ddcab5d82fc5131734d209accad7b36e203bb122e4263fcc4c953fe4d",
     "modified": "2026-11-18",
@@ -220,7 +225,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6f1e2bf1e42a643d3bf113400446e2eda2baf1a7b0996dc36c963a5ff2d0fa3f",
+    "digest": "dbc7946ca007e5273ce2ce0cebe54e2cad372d97abb06db9d20fe137e2fbec3e",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -730,7 +735,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "92b5df1dfad2f6814d46360454e72a4e207255f65833efc6f253e9a3f1be9519",
+    "digest": "e795cd262dbfbafc9531773374856f282d880a5712e6a8b278d59a9594809f9a",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

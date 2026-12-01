@@ -2017,6 +2017,21 @@ POSTS = [
                   'ISA의 만기연장·해지·재가입 시점에 따라 달라지는 조건을 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '도시가스_캐시백_절감률_신청_2026',
+     'slug': 'city-gas-cashback-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://k-gascashback.or.kr/ko/',
+     'ctaLabel': 'K-가스캐시백 신청 정보 확인',
+     'ctaHeading': '고지서에서 고객식별번호를 확인하세요',
+     'ctaDescription': '계정을 확인하기 전에 최근 고지서의 도시가스사와 고객식별번호를 준비하세요.',
+     'related': [['/blog/energy-voucher-2026.html',
+                  '겨울 난방비를 지원하는 에너지바우처의 세대원 조건과 고지서 차감 방법을 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
