@@ -1925,6 +1925,23 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '전기차_자동차세_13만원_경차_비교_2026',
+        'slug': 'electric-car-tax-vs-small-car',
+        'showThumbnail': True,
+        'category': 'vehicle',
+        'categoryLabel': '자동차 세금',
+        'date': '2026-12-01',
+        'readMin': 4,
+        'ctaHref': '/vehicle/vehicle-tax.html',
+        'ctaLabel': '자동차세 계산기로 예상액 비교',
+        'ctaHeading': '배기량과 차령에 따른 자동차세를 확인하세요',
+        'ctaDescription': '전기차 옵션과 기존 차의 예상 연간 총액을 비교하세요. 실제 부과액과 납부 여부는 고지서에서 확인합니다.',
+        'related': [['/blog/vehicle-tax-annual-prepayment-discount.html', '연간 자동차세를 미리 낼 때 신청 월별 공제액을 확인할 수 있습니다.'],
+                    ['/blog/vehicle-tax-sale-refund.html', '연납한 차를 팔았을 때 이전등록일 기준 정산과 환급을 확인합니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

@@ -1,0 +1,46 @@
+<!-- 티스토리 제목 -->
+
+<!-- 전기차 자동차세, 7년 차 경차에서 바꾸면 얼마나 오를까? -->
+
+<p data-ke-size="size16">차령 7년 차인 998cc 경차에서 비영업용 전기 승용차로 바꾼다고 해볼게요. 1년 내내 보유하고 경차의 두 과세기간에 모두 25% 경감이 적용된다면, 자동차세와 지방교육세 합계는 약 7만 8천 원에서 13만 원으로 늘어납니다. 연간 차이는 약 5만 2천 원입니다.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/electric-car-tax-vs-small-car-tistory.webp" alt="7년 차 경차 바꾸면 얼마? 문구와 빨간 경차, 충전기 옆 파란 전기차" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">7년 차 경차는 차령 경감부터 빼고 비교하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">998cc 경차의 경감 전 자동차세 본세는 998 × 80원인 7만 9,840원입니다. 차령 7년으로 산정되는 과세기간의 경감률은 25%입니다. 두 기분 모두 같은 비율을 가정하면 연간 본세는 5만 9,880원, 지방교육세는 1만 7,964원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">합계 7만 7,844원은 납부 고지의 끝자리 처리 전 비교액입니다. 내가 이 차를 산 지 몇 년인지와 세금 계산에 쓰는 차령은 다를 수 있으니 자동차등록증의 차령 기산 기준과 올해 고지서를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">중고 전기 승용차로 바꿔도 기본 연세액은 같아요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">배기량이 없는 비영업용 전기 승용차는 본세 10만 원에 지방교육세 3만 원이 붙습니다. 경차에 적용했던 배기량 기준과 차령 경감은 이 정액 세율 차량에 적용되지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">같은 조건의 전기 승용차라면 연식이 오래됐다는 이유만으로 자동차세 13만 원이 차령에 따라 줄지 않습니다. 영업용으로 등록된 전기차나 전기 화물차의 세액은 등록 차종과 용도에 맞는 별도 기준을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">바꾼 해 고지서는 차량별 과세기간부터 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">차량을 연중 바꾸면 기존 경차와 새 전기차의 보유기간에 따라 그해 세액이 달라집니다. 매매계약서에 서명한 날과 등록이 끝난 날이 다를 수 있으므로, 이전등록일과 두 차량의 고지서에 적힌 과세기간을 비교하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">경차 세금을 이미 연납했다면 남은 기간을 정산한 내역이 있는지 확인해 보세요. 이번 예시의 13만 원은 전기차를 1년 내내 보유하는 경우의 표준세율 합계입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">경차 고지서와 전기차 예상액을 나란히 확인하세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">같은 1년 기준으로 보려면 기존 차의 배기량과 차령을 계산기에 넣고 전기차 옵션의 예상액과 비교하세요. 자동차세 차이를 확인한 뒤 실제 납부액은 차량을 바꾼 해의 고지서로 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/vehicle/vehicle-tax.html">내 차의 예상 자동차세 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">전기차로 바꾼 뒤 다음 해 자동차세를 미리 낼 계획이라면, 1월과 다른 신청 월의 공제액이 달라지는 이유를 함께 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/vehicletaxprepay2027</p>
+
+<!-- 해시태그 -->
+<!-- #전기차자동차세, #경차자동차세, #자동차세계산, #998cc, #전기차세금, #자동차세차령, #지방교육세, #자동차세연납 -->

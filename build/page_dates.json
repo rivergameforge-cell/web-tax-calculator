@@ -129,6 +129,11 @@
     "modified": "2026-11-16",
     "published": "2026-10-08"
   },
+  "blog/electric-car-tax-vs-small-car.html": {
+    "digest": "f307e0a7161d4e895cc2c7272825b920c6b67d04198e693c4b8d8e445cee27cf",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/elementary-arts-academy-tax-credit.html": {
     "digest": "58f8c53e0c47a2ccf6a58dda77b84637de60444016f03b1c63c1d0b3bf78a660",
     "modified": "2026-11-10",
@@ -210,7 +215,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c4b10b3f1040a3f1eccea0b5aa4a509c20cc0a116f6dae86d0f02bdf72bd3aee",
+    "digest": "a1030e74ead9076e0b4a1357f56b16585c2df0b7ec184fb553ab0e40187f0989",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -700,7 +705,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fba2a04f107bb9fd9c2893b2f4697de9574a15758fef5d00b1f05ee4417b7b80",
+    "digest": "5b761f9ea458a08324ae5a0233464b86cbc8f36336d2b41799b0adcba9be874f",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },
@@ -875,7 +880,7 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "87bacebb86007e3d7529a83470ff8f4f71cc7a7a4ea4cc3a8c07fd970d55a625",
+    "digest": "788e03edb174e20e67049985d0ffe79a4a48315019a5c1456688280677ee6935",
     "modified": "2026-12-01",
     "published": "2026-04-18"
   }
