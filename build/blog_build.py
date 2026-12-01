@@ -1891,6 +1891,23 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '보청기_연말정산_부모님_의료비_영수증_2026',
+        'slug': 'hearing-aid-year-end-tax-credit',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-12-01',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+        'ctaLabel': '연말정산 계산기로 예상액 확인',
+        'ctaHeading': '보청기를 포함한 연간 의료비를 다시 확인하세요',
+        'ctaDescription': '총급여와 직접 부담한 의료비를 입력해 예상 정산액을 확인하세요. 보청기 항목과 가족 요건은 실제 증빙으로 대조합니다.',
+        'related': [['/blog/medical-expense-tax-credit-3-percent.html', '의료비 세액공제에서 총급여 3%의 적용 순서와 실손보험금 차감 방식을 확인합니다.'],
+                    ['/blog/eyeglasses-tax-credit-2026.html', '같이 구입한 안경이나 콘택트렌즈의 별도 한도와 조회 방법을 살펴볼 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

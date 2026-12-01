@@ -189,6 +189,11 @@
     "modified": "2026-11-30",
     "published": "2026-11-30"
   },
+  "blog/hearing-aid-year-end-tax-credit.html": {
+    "digest": "adbf90a31f31912e72c2e8e3f09c82635282e09ab255f84d88bda8098fcae1e8",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/housing-subscription-income-deduction.html": {
     "digest": "5222a835d515667ce606718c4c0b9dc3a08f5cd0a4d54cab285bddead1ba6108",
     "modified": "2026-10-22",
@@ -200,7 +205,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9b84bca59961ec94950528822ed2c4ead47189814402a23a644a4f83f265428a",
+    "digest": "97ffae4224d72c1c02b3920bded23dee08062ca25ba1776ca29c60b540cc5329",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -690,7 +695,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6dcd1619cbfe3df549e2e649dc2095328d9549f48cce13bcdab7b1ee30f7afeb",
+    "digest": "37f2ba083fbc8cb45a8465fe02381e90c09711ea0c39655c7001e625acdfbc1f",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },
