@@ -9,6 +9,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/business-closure-vat-deadline-2026.html": {
+    "digest": "e96d83c7704de5522ce0770e68e1bee7d012aa6039a4e0e665c725c192cc0916",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/cash-receipt-mandatory-issuance-2026.html": {
     "digest": "51bc56c9a9280c74ddddd2e0022adb6591794d98a050ce6ab309961f75b1c6a3",
     "modified": "2026-11-30",
@@ -225,7 +230,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a2d405040f6ad9af9a2eebb0e82542cadfd7607915e53acfc456ebb41f6a4825",
+    "digest": "0fe873dc1f1726d6bef00d5827e7f48a3d13365f968580620d976fd8e3c43a0c",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -735,12 +740,12 @@
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "61e59fd4ee189f5ba70ad7cadf6b29daf825edbd15d6e32e80ead1034e2afba8",
-    "modified": "2026-11-30",
+    "digest": "dd31d9c792e916cc6714c6d64642d67bda42c8129cae81b70366df6d3626d9d6",
+    "modified": "2026-12-02",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "95b03187283753a5ef2b12a9334ea78b01001505a285de993cf5a5f54c5ab7e8",
+    "digest": "5f438669adc14aeee83f19b497b6fb907a448e29ec91a9a1fc859360e53a8066",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

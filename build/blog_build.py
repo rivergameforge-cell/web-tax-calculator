@@ -2047,6 +2047,21 @@ POSTS = [
                   '부모의 대학생 자녀 교육비를 계산할 때 장학금과 등록금 대출을 구분하는 방법입니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '폐업_부가세_신고기한_12월_잔존재화_2026',
+     'slug': 'business-closure-vat-deadline-2026',
+     'showThumbnail': True,
+     'category': 'business',
+     'categoryLabel': '사업 세금',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/vat',
+     'ctaLabel': '부가가치세 계산기 열기',
+     'ctaHeading': '마지막 신고의 매출세액과 매입세액을 비교하세요',
+     'ctaDescription': '확인한 과세 매출과 공제 가능한 매입의 공급가액을 넣으세요. 잔존재화의 과세대상과 공급가액은 별도로 확인해야 합니다.',
+     'related': [['/blog/vat-refund-output-input-tax.html',
+                  '공제 가능한 매입세액이 매출세액보다 큰 경우 환급 계산과 확인 순서를 살펴봅니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
