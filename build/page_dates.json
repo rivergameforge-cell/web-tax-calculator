@@ -215,7 +215,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "532065fb7daaacf3b99e7f85ede596a948a4345bf3e90e804067bf8e3d1ca29f",
+    "digest": "54d65ac36a3715203877f890e6ebaef4aa7fb05455dccf5ba9b90fd0e7d3bcd1",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -338,6 +338,11 @@
     "digest": "494fc2c81dde7f09a830dce483b571374673034527fa4c486f4eb21d6c74af9b",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/national-training-card-copay-2026.html": {
+    "digest": "3d5fd38cb41e29e1e730dc310deeecef14fd955dfa8847d493839233db12d918",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
   },
   "blog/newborn-electricity-bill-discount.html": {
     "digest": "3a8f69c018fc41e820e9f5d721640e54b0e6550378a40dd29233143aca1d00cc",
@@ -715,7 +720,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5e5713768c057e66c6c878c5d8cd422dcdd7178fb4c15bee2459f47a29eac1cc",
+    "digest": "6b60dd016a84194f1e489f461137931e2d7f212ad683032fc91596f455cdff92",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },

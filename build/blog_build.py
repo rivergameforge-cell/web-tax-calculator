@@ -1972,6 +1972,21 @@ POSTS = [
                   '총급여 25% 최저사용금액과 카드 종류별 공제 계산을 예시로 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국민내일배움카드_자부담_훈련비_2026',
+     'slug': 'national-training-card-copay-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-01',
+     'readMin': 4,
+     'ctaHref': 'https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do',
+     'ctaLabel': '고용24 훈련과정 검색 열기',
+     'ctaHeading': '들을 과정의 자비부담액을 확인하세요',
+     'ctaDescription': '희망 과정과 회차를 찾은 뒤 자비부담액보기에서 본인 유형을 선택하세요.',
+     'related': [['/blog/sme-employee-income-tax-reduction.html',
+                  '훈련 후 중소기업 취업을 준비한다면 취업자 소득세 감면의 적용 요건을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
