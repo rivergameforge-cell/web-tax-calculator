@@ -2032,6 +2032,21 @@ POSTS = [
                   '겨울 난방비를 지원하는 에너지바우처의 세대원 조건과 고지서 차감 방법을 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '학자금대출_상환_연말정산_세액공제_2026',
+     'slug': 'student-loan-repayment-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득세 계산기 열기',
+     'ctaHeading': '교육비 세액공제 전후를 비교하세요',
+     'ctaDescription': '상환 증명서에 표시된 공제 대상액을 교육비 지출에 넣고 세액 차이를 확인하세요.',
+     'related': [['/blog/education-tax-credit-university-900.html',
+                  '부모의 대학생 자녀 교육비를 계산할 때 장학금과 등록금 대출을 구분하는 방법입니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

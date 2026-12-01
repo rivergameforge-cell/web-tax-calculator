@@ -225,7 +225,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "dbc7946ca007e5273ce2ce0cebe54e2cad372d97abb06db9d20fe137e2fbec3e",
+    "digest": "a2d405040f6ad9af9a2eebb0e82542cadfd7607915e53acfc456ebb41f6a4825",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -534,6 +534,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/student-loan-repayment-tax-credit-2026.html": {
+    "digest": "c581acbc86874e15c9c391a339aa6159fbd137bce220be15dbda957901dba1cb",
+    "modified": "2026-10-06",
+    "published": "2026-10-06"
+  },
   "blog/unemployment-pension-credit-2026.html": {
     "digest": "31c842aca054a3aee0fea076fcbde06728911a811b3a140687f4338051b6b7c4",
     "modified": "2026-12-01",
@@ -735,7 +740,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e795cd262dbfbafc9531773374856f282d880a5712e6a8b278d59a9594809f9a",
+    "digest": "95b03187283753a5ef2b12a9334ea78b01001505a285de993cf5a5f54c5ab7e8",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+<!-- 학자금대출 연말정산, 상환액이 간소화에 안 뜬다면? -->
+
+<p data-ke-size="size16">급여명세서에 학자금 상환액이 찍혔는데 홈택스의 교육비 자료에는 금액이 없나요? 먼저 2026년에 실제로 납부된 금액과 등록금 대출 상환액을 확인해 보세요. 둘 다 맞는데 간소화에 빠졌다면 세액공제용 원리금납입증명서로 회사에 제출할 금액을 확인할 수 있습니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/student-loan-repayment-tax-credit-2026-tistory.webp" alt="노트북 검색창과 서류 위에 학자금 상환 자료가 없다면이라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">급여명세서와 실제 의무상환 내역을 대조하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">취업 후 상환 학자금대출이 급여에서 빠져나갔다면 회사 급여명세서에서 상환 항목과 대상 월을 찾으세요. 국세청 취업 후 학자금 상환 서비스에서 실제 납부내역을 함께 확인하면 공제액과 납부액을 구분하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 귀속 연말정산이라면 홈택스 간소화의 귀속연도도 2026년인지 확인하세요. 재단 계좌로 직접 갚았다면 한국장학재단 대출상환 내역에서 계좌별 납부 내역을 볼 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">증명서 이름에 ‘세액공제용’이 있는지 보세요</h2>
+<p data-ke-size="size16">한국장학재단의 학자금대출 증명서 발급 메뉴에서 <strong>원리금납입증명서(세액공제용)</strong>를 고르세요. 이 서류에는 공제 대상 상환액과 제외 대상 상환액이 표시됩니다. 대출 잔액이 적힌 부채확인서는 다른 서류입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">증명서에 잡히는 공제 금액은 근로자 본인이 부담한 적격 등록금 대출 원금과 약정이자를 기준으로 봅니다. 생활비 대출, 연체이자, 지원·면제받은 금액만 냈다면 교육비로 공제할 금액이 없을 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">공제 대상액이 빠졌다면 발급기관과 회사에 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">증명서에 2026년 공제 대상액이 있는데 간소화에 없다면, 우선 발급기관에 상환 자료가 어떻게 반영됐는지 문의하세요. 정부보증 학자금대출 정상채권의 증명서는 한국주택금융공사에서 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사 연말정산 담당자에게 누락 내용을 알리고, 같은 금액을 간소화 자료와 증명서로 두 번 올리지 않도록 제출 방법을 확인하세요. 원리금납입증명서의 귀속연도와 공제 대상액이 맞는지 확인한 뒤 회사가 안내한 기한에 제출합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">계산기에는 확인한 교육비 공제 대상액을 넣으세요</h2>
+<p data-ke-size="size16">증명서에서 적격 상환액을 확인했다면 다른 입력값을 그대로 둔 채 교육비 지출을 넣기 전과 후를 비교해 보세요. 실제 환급은 남은 세액과 기납부세액에 따라 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#2159a6;color:#fff;padding:12px 18px;border-radius:7px;text-decoration:none;">근로소득세 계산기 열기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">부모가 처음 부담한 대학 등록금의 공제액을 계산할 때는 장학금과 등록금 대출을 어떻게 구분하는지 아래 사례에서 확인할 수 있어요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/%EB%8C%80%ED%95%99%EC%83%9D-%EB%93%B1%EB%A1%9D%EA%B8%88-1%EC%B2%9C%EB%A7%8C%EC%9B%90-%EC%9E%A5%ED%95%99%EA%B8%88%C2%B7%ED%95%99%EC%9E%90%EA%B8%88%EB%8C%80%EC%B6%9C-%EB%B9%BC%EB%A9%B4-%EA%B5%90%EC%9C%A1%EB%B9%84-%EA%B3%B5%EC%A0%9C-%EC%96%BC%EB%A7%88</p>
+
+<!-- 해시태그 -->
+<!-- 학자금대출연말정산, 학자금대출상환, 교육비세액공제, 원리금납입증명서, 연말정산간소화, 취업후학자금상환, 등록금대출, 생활비대출 -->
