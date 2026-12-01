@@ -215,7 +215,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a1030e74ead9076e0b4a1357f56b16585c2df0b7ec184fb553ab0e40187f0989",
+    "digest": "439573b216338d2cb57b8496695f17a96bd9de2981bc9d9e9b84ce5bb6e46dc4",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -453,6 +453,11 @@
     "digest": "cc7128ee931dad72cffc060823435560d164725f17bdbf5f15847425fec1f2e9",
     "modified": "2026-11-10",
     "published": "2026-06-30"
+  },
+  "blog/school-uniform-tax-credit-2026.html": {
+    "digest": "19d022dbf1508522657a17d1cae68978315697f5c8f64278c61212b17119d1d8",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
   },
   "blog/secondhand-trade-income-tax.html": {
     "digest": "8d7f6717d2db62b59fd1213b13f573a80d35cc559abfc81cf1574f534b827258",
@@ -705,7 +710,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5b761f9ea458a08324ae5a0233464b86cbc8f36336d2b41799b0adcba9be874f",
+    "digest": "e4bdeacd1987ba1890a7b35697bc1d883c191c155f5b9ade08ef6154448c6368",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },

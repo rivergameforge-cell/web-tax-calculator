@@ -1,0 +1,35 @@
+<!-- 티스토리 제목 -->
+
+<!-- 교복비 연말정산, 홈택스에 교복값이 일부만 뜬다면? -->
+
+<p data-ke-size="size16">중학생 자녀의 교복을 학교 공동구매로 37만 원에 사고, 교복점에서 18만 원어치를 더 샀다고 해볼게요. 홈택스에 37만 원만 보이면 영수증 18만 원을 그대로 더해도 될까요? 빠진 거래가 맞다면 증빙을 보완할 수 있어요. 다만 학생 한 명의 교복비로 공제 계산에 들어가는 금액은 두 건을 합쳐 최대 50만 원이에요.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/school-uniform-tax-credit-2026-tistory.webp" alt="접어 둔 교복 옆에 영수증 두 장이 놓인 교복비 연말정산 안내 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">37만 원이 어떤 거래인지 먼저 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">교육비 상세 내역을 열어 학교를 통해 냈던 37만 원이 어느 학생의 어느 거래로 잡혀 있는지 확인하세요. 교복점의 18만 원 결제가 그 금액에 이미 포함된 거래라면 한 번만 반영하면 됩니다.</p>
+<p data-ke-size="size16">별도 구매가 맞다면 홈택스 교복구매정보도 확인하세요. 결제 내역은 있고 학생 이름이 연결되지 않았다면 해당 자녀를 선택해 반영할 수 있어요. 자녀의 자료 전체가 안 뜨면 자료제공 동의 여부부터 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">18만 원 중 13만 원이 공제 계산에 더 들어가요</h2>
+<p data-ke-size="size16">두 건이 같은 자녀의 공제 대상 교복비이고 2026년에 실제로 부담한 금액이라면 합계는 55만 원이에요. 교복비는 중·고등학생 한 명당 1년에 50만 원까지 인정되므로, 기존 37만 원에서 <strong>추가로 반영되는 교복비는 13만 원</strong>입니다.</p>
+<p data-ke-size="size16">다른 교육비를 합쳐도 학생의 연 300만 원 한도에 여유가 있다면, 추가 13만 원에 15%를 적용한 소득세 세액공제액은 1만 9,500원이에요. 실제 환급액은 최종 연말정산 결과로 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">내역이 빠져 있다면 판매점에 연락하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">교복구매정보에도 별도 거래가 없으면 교복점에 연말정산용 증빙을 요청하세요. 결제일과 구매 금액을 알려주고 학생 이름과 교복 구입 내용이 확인되는지 살펴보면 회사에 제출할 때 편해요.</p>
+<p data-ke-size="size16">교복점에는 실제로 결제한 18만 원의 증빙을 요청하면 됩니다. 회사에 제출할 때는 37만 원이 간소화에 이미 있고, 18만 원은 별도 구매였다는 점을 함께 알려 주세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">회사에 내기 전에 세 가지만 확인하세요</h2>
+<p data-ke-size="size16">① 간소화에 있는 37만 원과 교복점 18만 원이 서로 다른 결제인가요?</p>
+<p data-ke-size="size16">② 빠진 거래는 판매점에서 증빙을 받았나요?</p>
+<p data-ke-size="size16">③ 같은 학생의 교복비 50만 원과 전체 교육비 300만 원 한도를 확인했나요?</p>
+<p data-ke-size="size16">세 가지가 맞으면 빠진 거래의 증빙을 회사에 제출하세요. 같은 학생의 교복값 55만 원 중 연말정산 교육비로 반영되는 교복비는 최대 50만 원이에요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/csatapplicationcredit2026</p>
+
+<!-- 해시태그 -->
+<!-- #교복비연말정산, #교복구입비, #교육비세액공제, #홈택스연말정산, #교복영수증 -->

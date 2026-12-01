@@ -1942,6 +1942,21 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {'file': '교복비_연말정산_50만원_2026',
+     'slug': 'school-uniform-tax-credit-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-01',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득과 예상 세액 확인',
+     'ctaHeading': '교육비 세액공제를 반영해 보세요',
+     'ctaDescription': '학생별 교복비와 교육비 한도를 적용한 뒤 근로소득 계산기에서 예상 소득세를 확인하세요.',
+     'related': [['/blog/csat-application-fee-tax-credit-2026.html',
+                  '수능 응시료와 대학 입학전형료가 교육비로 인정되는 범위를 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
