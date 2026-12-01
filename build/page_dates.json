@@ -215,7 +215,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "54d65ac36a3715203877f890e6ebaef4aa7fb05455dccf5ba9b90fd0e7d3bcd1",
+    "digest": "75369cf5974ef347ea794980350d1ee232f0301d198471fa0b7dc0808613087c",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -524,6 +524,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/unemployment-pension-credit-2026.html": {
+    "digest": "31c842aca054a3aee0fea076fcbde06728911a811b3a140687f4338051b6b7c4",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/used-car-income-deduction.html": {
     "digest": "fa308ab5c7a1abef2d43f362e010dda5bce692b875b7e0f8ac22522952edef6f",
     "modified": "2026-12-01",
@@ -720,7 +725,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6b60dd016a84194f1e489f461137931e2d7f212ad683032fc91596f455cdff92",
+    "digest": "693b60d20688935d5fd0e15566464bd89b65a9ee44cfb1521a07df7d0f3f8c5d",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },

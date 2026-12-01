@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+
+<!-- 실업크레딧 신청, 구직급여가 끝난 뒤에도 될까? -->
+
+<p data-ke-size="size16">구직급여 수급이 11월 20일에 끝났는데 실업크레딧을 신청하지 않았다면, 12월 15일까지 신청할 수 있어요. 신청기한은 구직급여 종료일이 속하는 달의 다음 달 15일입니다. 마지막 입금일만 기억난다면 통장 대신 구직급여 수급 내역에서 종료일을 먼저 확인해 보세요.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/unemployment-pension-credit-2026-tistory.webp" alt="15일에 표시한 달력과 신청 서류 봉투를 그려 실업크레딧 신청기한을 안내하는 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">1. 마지막 입금일보다 구직급여 종료일을 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">실업크레딧 신청기한을 셀 때는 구직급여가 끝난 달을 먼저 확인하세요. 구직급여 종료일이 11월 20일이면 다음 달인 12월 15일이 신청 마감일입니다. 달 안에서 며칠에 끝났는지보다 어느 달에 끝났는지가 기준이에요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">수급 내역에서 종료일이 확인되지 않거나 지난번에 이미 신청했는지 기억나지 않는다면 고용센터 또는 국민연금공단에 접수 기록을 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">2. 수급이 끝났다면 국민연금공단에 신청하세요</h2>
+<p data-ke-size="size16">아직 수급 중이라면 실업인정 신청을 할 때 고용센터에 실업크레딧을 함께 신청할 수 있어요. 수급이 이미 끝났다면 기한이 남아 있는지 본 뒤 국민연금공단 지사에 신청 방법을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">구직급여를 받았더라도 나이, 국민연금 보험료 납부 이력, 재산과 소득 등 지원 요건을 확인합니다. 국민연금 보험료를 한 달 이상 납부한 이력이 있고 18세 이상 60세 미만인지부터 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">3. 본인부담금을 납부한 뒤 가입기간을 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">신청이 접수되면 본인이 부담할 보험료 고지 내용을 확인하세요. 본인 부담분을 납부하면 나머지 보험료를 지원받아 해당 기간을 국민연금 가입기간에 더할 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 국민연금공단 안내에서 본인 납부액은 월 최대 1만 6,640원이에요. 실제 월별 금액은 인정소득에 따라 달라질 수 있고, 예전에 이용한 실업크레딧 기간도 생애 최대 12개월에 합산합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">11월에 수급이 끝났다면 이 순서로 확인하세요</h2>
+<p data-ke-size="size16">구직급여 종료일이 11월이라면 12월 15일까지 신청할 수 있어요. 오늘 할 일은 <strong>종료일 확인 → 공단에 신청 → 본인부담금과 반영 기간 확인</strong>입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">과거 보험료를 나중에 납부할 수 있는 기간이 궁금하다면, 아래 글에서 국민연금 추납의 납부연도와 확인 서류를 이어서 살펴볼 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/npscatchuptax2026</p>
+
+<!-- 해시태그 -->
+<!-- #실업크레딧, #실업크레딧신청, #실업크레딧신청기한, #국민연금실업크레딧, #구직급여종료일, #국민연금가입기간 -->

@@ -1987,6 +1987,21 @@ POSTS = [
                   '훈련 후 중소기업 취업을 준비한다면 취업자 소득세 감면의 적용 요건을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '실업크레딧_국민연금_본인부담_신청기한_2026',
+     'slug': 'unemployment-pension-credit-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-01',
+     'readMin': 4,
+     'ctaHref': 'https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do',
+     'ctaLabel': '국민연금공단 안내 확인',
+     'ctaHeading': '실업크레딧 신청과 가입기간을 확인하세요',
+     'ctaDescription': '공단 안내에서 수급 종료일 기준 신청 기한과 본인부담금 납부 절차를 확인하세요.',
+     'related': [['/blog/national-pension-catchup-tax-deduction.html',
+                  '과거의 납부예외 기간을 채우는 국민연금 추납의 기준과 서류를 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
