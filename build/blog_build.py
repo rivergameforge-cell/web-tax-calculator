@@ -1957,6 +1957,21 @@ POSTS = [
                   '수능 응시료와 대학 입학전형료가 교육비로 인정되는 범위를 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '온누리상품권_소득공제_충전_결제_2026',
+     'slug': 'onnuri-gift-card-income-deduction-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-01',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '근로소득세 계산기 열기',
+     'ctaHeading': '카드 등 소득공제가 반영된 세금을 비교하세요',
+     'ctaDescription': '카드 등 소득공제액을 연말정산 자료에서 먼저 확인한 뒤 근로소득세 계산기를 참고하세요. 가맹점의 공제 분류는 별도로 확인해야 합니다.',
+     'related': [['/blog/credit-card-deduction-25-percent.html',
+                  '총급여 25% 최저사용금액과 카드 종류별 공제 계산을 예시로 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

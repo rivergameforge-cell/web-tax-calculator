@@ -215,7 +215,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "439573b216338d2cb57b8496695f17a96bd9de2981bc9d9e9b84ce5bb6e46dc4",
+    "digest": "532065fb7daaacf3b99e7f85ede596a948a4345bf3e90e804067bf8e3d1ca29f",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -363,6 +363,11 @@
     "digest": "366b18fbd38d609ff58d503cc161d5828613dca37d9b9a82249f629fc3b1ff06",
     "modified": "2026-10-22",
     "published": "2026-05-05"
+  },
+  "blog/onnuri-gift-card-income-deduction-2026.html": {
+    "digest": "f505d31c5c0e4a1fa7b089e1ecc4f532f1cb7a1f8327e97518f4f9610bdd85f2",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
   },
   "blog/other-income-tax-8-8-guide.html": {
     "digest": "e3cdbabc1c6b49edf616b482703bff6ff230baece0e7420b9f1f67ca26e088ef",
@@ -710,7 +715,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e4bdeacd1987ba1890a7b35697bc1d883c191c155f5b9ade08ef6154448c6368",
+    "digest": "5e5713768c057e66c6c878c5d8cd422dcdd7178fb4c15bee2459f47a29eac1cc",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },

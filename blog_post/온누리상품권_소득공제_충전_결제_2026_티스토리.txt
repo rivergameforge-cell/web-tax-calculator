@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+
+<!-- 온누리상품권 소득공제, 홈택스에 전통시장 사용분이 안 뜬다면? -->
+
+<p data-ke-size="size16">동네 상점에서 디지털 온누리상품권으로 12만 원을 썼는데 홈택스에는 전통시장 사용분이 보이지 않나요? 온누리상품권을 받는 가게라는 표시만으로 40% 소득공제를 판단하기는 어려워요. 앱에서 실제 결제가 됐는지, 홈택스에서 그 거래가 어느 항목에 잡혔는지 순서대로 보면 어디에 확인해야 할지 알 수 있습니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/onnuri-gift-card-income-deduction-2026-tistory.webp" alt="전통시장 과일 가판대 앞에 스마트폰과 결제 영수증을 그린 전통시장 사용분 안내 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">1. 앱에서 12만 원이 실제로 빠져나갔는지 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">먼저 디지털 온누리상품권 앱에서 해당 결제 건을 찾으세요. 같은 날 상품권 잔액을 채운 기록과 가게에서 결제한 기록이 함께 있다면, 가게 이름과 금액이 적힌 결제 내역을 열어 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">카드를 등록해 두었다면 같은 거래가 상품권 잔액에서 차감됐는지도 확인해 보세요. 결제가 취소됐다면 취소 전 금액과 최종 사용액을 구분하고, 결제일과 가게 이름을 같이 적어 두면 홈택스 자료를 대조하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">2. 홈택스에서 전통시장 항목과 다른 사용 항목을 함께 보세요</h2>
+<p data-ke-size="size16">전통시장 사용분에 12만 원이 보이지 않으면 신용카드 등 사용금액의 다른 항목에도 해당 거래가 있는지 살펴보세요. <strong>거래가 다른 항목으로 분류된 경우</strong>와 <strong>사용 내역 자체가 누락된 경우</strong>에는 확인할 내용이 달라요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">전통시장 사용분의 공제율은 40%입니다. 결제 12만 원이 모두 그 범위에 들어가고, 다른 공제 대상 지출로 총급여의 25%를 이미 넘겼으며 한도가 남았다면 소득공제액은 4만 8천 원이에요. 실제 환급 변화는 최종 세금 계산에 따라 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">3. 가게의 공제 분류나 결제 자료를 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">거래가 다른 사용 항목에 있다면, 온누리상품권 가맹점 여부와 세법상 전통시장 공제 대상 여부를 구분해서 확인하세요. 골목에 있는 가게에서도 상품권을 받을 수 있지만, 전통시장 사용분으로 잡히는지는 해당 점포와 결제 분류를 봐야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">결제 자체가 어느 항목에도 없다면 앱 결제일, 가게 이름, 실제 사용액과 취소 여부를 정리해 상품권 운영사나 자료 제공처에 반영 여부를 문의하세요. 확인서를 받았다면 회사 연말정산 담당자에게 제출 방식도 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">회사에 자료를 내기 전에 확인할 것</h2>
+<p data-ke-size="size16">12만 원 영수증 한 장만 보고 40%를 적용하기 어려웠다면, <strong>앱 결제 완료 → 홈택스 분류 → 자료 제공처 확인</strong> 순서로 보세요. 분류만 다른지 결제 자료가 빠졌는지 먼저 확인하면 필요한 증빙만 챙길 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">올해의 카드 등 적격 사용액과 총급여 25% 기준도 함께 확인하세요. 아래 글에서 최저사용금액을 계산하는 예시를 이어서 볼 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/%EC%97%B0%EB%B4%89-5%EC%B2%9C-%EC%B9%B4%EB%93%9C%EA%B0%92-2%EC%B2%9C%EB%A7%8C%EC%9B%90-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C</p>
+
+<!-- 해시태그 -->
+<!-- #온누리상품권소득공제, #디지털온누리상품권, #전통시장사용분, #홈택스연말정산, #카드소득공제, #온누리상품권가맹점 -->
