@@ -1908,6 +1908,23 @@ POSTS = [
         'relatedHeading': '함께 읽으면 좋은 글',
         'customHtml': False,
     },
+    {
+        'file': '자녀세액공제_9세_2017년생_공제액_2026',
+        'slug': 'child-tax-credit-age-2026',
+        'showThumbnail': True,
+        'category': 'labor',
+        'categoryLabel': '근로 세금',
+        'date': '2026-12-01',
+        'readMin': 4,
+        'ctaHref': 'https://taxcalc.co.kr/#income/salary',
+        'ctaLabel': '연봉 실수령액 계산기',
+        'ctaHeading': '올해 급여와 원천징수액도 함께 확인하세요',
+        'ctaDescription': '계산기에서 월 실수령액을 참고하고, 2026년 자녀세액공제 금액은 실제 연말정산 신고서에서 확인하세요.',
+        'related': [['/blog/birth-adoption-tax-credit-2026.html', '2026년에 출산하거나 입양 신고한 자녀의 별도 공제를 확인할 수 있습니다.'],
+                    ['/blog/dual-income-year-end-deductions.html', '맞벌이 가정의 가족 공제 배분과 중복 여부를 확인할 수 있습니다.']],
+        'relatedHeading': '함께 읽으면 좋은 글',
+        'customHtml': False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

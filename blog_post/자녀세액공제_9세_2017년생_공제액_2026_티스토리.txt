@@ -1,0 +1,46 @@
+<!-- 티스토리 제목 -->
+
+<!-- 자녀세액공제 2026, 아홉 살 된 2017년생은 왜 빠질까? -->
+
+<p data-ke-size="size16">2015년생과 2017년생 자녀를 같은 부모가 기본공제에 올린 집이라면, 2026년 귀속 일반 자녀세액공제는 한 명분인 25만 원입니다. 2017년생은 올해 아홉 살이 되어도 경과규정의 9세 기준이 적용되지 않아요. 이전 연말정산 서류를 그대로 가져왔다면 자녀 수에 따른 세액공제 칸부터 확인하세요.</p>
+
+<figure><img src="https://taxcalc.co.kr/thumbnails/child-tax-credit-age-2026-tistory.webp" alt="2017년생 공제될까? 문구와 주황색 책가방, 필통, 서류" width="1080" height="1080" /></figure>
+
+<h2 data-ke-size="size26">지난해 두 명으로 신고했다면 2026년 인원을 다시 세세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">두 자녀 모두 기본공제 요건을 갖췄다고 가정해 보겠습니다. 2015년생은 올해 나이 기준을 충족하지만, 2017년생은 올해 일반 자녀세액공제 대상 인원에서 제외됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 경우 일반 자녀세액공제는 두 명 기준 55만 원보다 30만 원 적은 25만 원입니다. 25만 원은 산출세액에서 차감하는 공제액이고, 실제 환급액은 이미 낸 세금과 다른 공제 항목에 따라 달라져요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">2017년생만 별도 기준을 적용하는 이유</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아동수당 지급 연령과 자녀세액공제 시작 나이가 단계적으로 올라갑니다. 2017년생은 아동수당을 2026년부터 2029년까지 이어서 받을 수 있도록 별도 규정이 생겼습니다. 이 출생연도에는 세액공제 경과규정의 완화된 나이 기준을 적용하지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아동수당 입금이 누락되거나 신청을 아직 하지 않았더라도 세액공제 연령 기준은 동일합니다. 입금이 보이지 않으면 아동수당 지급 상태를 주민센터에 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">기본공제와 일반 자녀세액공제 칸을 따로 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2017년생 자녀가 일반 자녀세액공제에서 빠져도 기본공제 요건을 충족한다면 부양가족 기본공제 명단에 올릴 수 있습니다. 부부가 모두 근로자라면 같은 자녀를 중복 입력하지 않았는지도 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사에 낼 신고서의 부양가족 명단에서 생년월일을 확인한 뒤, 일반 자녀세액공제에 포함된 인원과 금액을 대조하세요. 그해 출산·입양 신고로 검토할 세액공제는 해당 항목에서 별도로 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">올해 급여에서 이미 뗀 세금도 확인해 보세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">공제액이 달라졌다면 먼저 급여명세서나 원천징수영수증에서 이미 낸 세금을 확인하세요. 월 생활비를 다시 짜는 중이라면 연봉과 보험료 등을 반영한 월 실수령액도 가늠해 볼 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/salary.html">연봉으로 월 실수령액 예상하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년에 새로 태어나거나 입양 신고한 자녀가 있다면, 출산·입양 세액공제의 첫째·둘째·셋째 금액과 맞벌이 부부의 확인 순서를 함께 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/birthadoptioncredit2026</p>
+
+<!-- 해시태그 -->
+<!-- #2026자녀세액공제, #자녀세액공제, #2017년생, #연말정산자녀공제, #아동수당, #2026연말정산, #자녀기본공제, #자녀세액공제나이 -->

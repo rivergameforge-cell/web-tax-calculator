@@ -19,6 +19,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/child-tax-credit-age-2026.html": {
+    "digest": "bf7a0e8b06863f600adb0a4d009fda6bd7baab2671a5349da14a19eb8d82a83e",
+    "modified": "2026-12-01",
+    "published": "2026-12-01"
+  },
   "blog/childcare-allowance-tax-exemption.html": {
     "digest": "ec7c97c3b55e912faf795f697992edbe2b2a2c13fc2b000030db3a68e21c0cd8",
     "modified": "2026-11-06",
@@ -205,7 +210,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "97ffae4224d72c1c02b3920bded23dee08062ca25ba1776ca29c60b540cc5329",
+    "digest": "c4b10b3f1040a3f1eccea0b5aa4a509c20cc0a116f6dae86d0f02bdf72bd3aee",
     "modified": "2026-12-01",
     "published": "2026-05-05"
   },
@@ -680,7 +685,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "dceb5a1e864540dc2c487e0e6b01400ac3046feaad9528de394fba34748751be",
+    "digest": "09459b02a8a836fdd0c43653a66ef58b6c8cd93603ba15a4e7b4da6aafec1089",
     "modified": "2026-12-01",
     "published": "2026-04-18"
   },
@@ -695,7 +700,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "37f2ba083fbc8cb45a8465fe02381e90c09711ea0c39655c7001e625acdfbc1f",
+    "digest": "fba2a04f107bb9fd9c2893b2f4697de9574a15758fef5d00b1f05ee4417b7b80",
     "modified": "2026-12-01",
     "published": "2026-04-02"
   },
