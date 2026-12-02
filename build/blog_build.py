@@ -2062,6 +2062,21 @@ POSTS = [
                   '공제 가능한 매입세액이 매출세액보다 큰 경우 환급 계산과 확인 순서를 살펴봅니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '퇴직금_IRP_이전_300만원_55세_2026',
+     'slug': 'severance-irp-payment-exceptions-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/severance',
+     'ctaLabel': '퇴직금 계산기 열기',
+     'ctaHeading': '세전 퇴직금을 먼저 확인하세요',
+     'ctaDescription': '근속기간과 임금을 입력해 세전 퇴직금을 추정하고 회사의 퇴직급여 명세서와 대조하세요.',
+     'related': [['/blog/severance-interim-payment-jeonse-deposit-2026.html',
+                  '퇴직 전 전세보증금으로 퇴직금 중간정산을 신청할 수 있는 요건과 시점을 정리합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -230,7 +230,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0fe873dc1f1726d6bef00d5827e7f48a3d13365f968580620d976fd8e3c43a0c",
+    "digest": "23bcd53159de721d5096040f90a47034be62d6f236c740dad6a4ad187e518ae5",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -499,6 +499,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/severance-irp-payment-exceptions-2026.html": {
+    "digest": "88e4323bf917c004a4500ef6c95745853476a6bf74b1796e00f78a78dee7ab22",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/severance-pay-guide.html": {
     "digest": "4ab1a91c8c9fe5f8a4c29ccdbcb95b9ba203fc33aff8c595c6c1c6667b3037c2",
     "modified": "2026-10-22",
@@ -735,8 +740,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "8e37e16fbbc27c6ff787a8d8e6ff66c68e6b6b54982ddcfe5e824f33e40b25fd",
-    "modified": "2026-12-01",
+    "digest": "b12ce3d4c75ddb6aa90928fc80cb758062bb074ebe800d48966f0292fc12dc1d",
+    "modified": "2026-12-02",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -745,7 +750,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5f438669adc14aeee83f19b497b6fb907a448e29ec91a9a1fc859360e53a8066",
+    "digest": "b44319d1aea7cf63a12d770ee6978be9e66d65fd806804070a5de5bb32409bcb",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },
