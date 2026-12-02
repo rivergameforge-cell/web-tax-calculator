@@ -1,0 +1,43 @@
+<!-- 티스토리 제목 -->
+<!-- 월세 경정청구, 2025년 연말정산에서 빠뜨렸다면? -->
+
+<p data-ke-size="size16">2025년에 월세를 보낸 이체 내역을 이제 찾았는데, 그해 연말정산에 월세 공제가 빠졌나요? 2025년 근로소득 원천징수영수증부터 열어 보세요. 월세액 세액공제가 누락됐고 당시 요건을 충족했다면, 청구 기한 안에 2025년 귀속분으로 다시 신청할 수 있습니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/year-end-tax-correction-2026-tistory.webp" alt="임대차계약서와 열쇠, 이체 내역 옆에 빠진 월세 다시 확인이라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">원천징수영수증에서 월세 공제와 결정세액을 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">2025년 귀속 영수증을 열고 <strong>월세액 세액공제</strong>가 얼마인지 확인하세요. 이미 금액이 표시되어 있다면 신청한 월세가 모두 반영됐는지부터 대조합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이어 <strong>소득세 결정세액</strong>을 보세요. 예를 들어 이전에 낸 소득세를 연말정산에서 이미 전부 돌려받아 결정세액이 0원이었다면, 월세 공제를 추가해도 그해 근로소득의 소득세 환급액은 늘어나지 않습니다. 5월에 별도로 신고한 분은 그 신고서의 결정세액을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">이사했다면 2025년에 살던 집 주소로 서류를 맞추세요</h2>
+<p data-ke-size="size16">2025년 12월 31일 기준 무주택 세대 여부와 2025년 총급여를 확인하세요. 월세 공제는 총급여 8,000만 원 이하 등 소득 요건과 임차주택 요건을 충족해야 합니다. 근로자 본인이 실제 거주했고 임대차계약서와 주민등록표상의 주소가 일치하는지도 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">준비할 자료는 <strong>임대차계약서 사본, 주민등록표등본, 월세를 지급한 증빙</strong>입니다. 이사한 뒤라면 옛 주소가 확인되도록 주소 변동 이력을 포함한 등본을 준비하세요. 이체확인증은 계약서와 비교할 수 있게 지급일·받는 사람·금액이 보이는 자료로 모으세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가령 2025년에 월 55만 원을 여섯 번 보냈다면 이체자료에서 계약서와 일치하는 월세 330만 원을 찾습니다. 공제 검토에는 월세만 넣고 별도 관리비나 보증금은 구분하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">홈택스에서 2025년을 선택해 빠진 금액을 반영하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">근로소득만 있고 2025년 소득을 회사 연말정산으로 마쳤다면, 홈택스 <strong>세금신고 → 종합소득세 신고 → 근로소득 신고 → 경정청구</strong>에서 2025년 귀속분을 선택하세요. 해당 연도에 이미 종합소득세를 신고했다면 기존 신고서를 기준으로 경정청구할 유형을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">기존 자료를 불러온 뒤 월세 내역을 입력하고, 변경된 결정세액을 확인해 청구서를 제출하세요. 계약서·등본·납부 증빙도 첨부합니다. 작성 화면에 귀속연도가 나오지 않거나 지급명세서가 불러와지지 않으면 관할 세무서에 청구 가능 여부와 제출 방법을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">접수증에서 귀속연도와 첨부 내역을 확인하세요</h2>
+<p data-ke-size="size16">제출 뒤에는 접수증에서 2025년 귀속인지, 첨부 서류까지 접수됐는지 확인하세요. 이후에는 홈택스의 신고·민원 처리 내역이나 관할 세무서의 통지로 결과를 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정리하면, 2025년에 실제 낸 월세가 공제에서 빠졌고 당시 요건을 충족했다면 기한 내에 2025년 귀속으로 청구합니다. 이체 내역을 찾은 날과 실제 납부한 해가 다를 때는 공제를 적용할 귀속연도부터 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">올해 월세 공제액도 궁금하다면 계산기에 낸 금액과 총급여를 넣어 보세요. 2025년 경정청구의 최종 세액은 해당 연도 홈택스 신고 화면에서 확인할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/rent-credit.html" style="display:inline-block;padding:12px 18px;border-radius:8px;background:#155e75;color:#fff;font-weight:bold;text-decoration:none" target="_blank" rel="noopener">월세 세액공제 계산기로 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">부부가 일 때문에 두 집의 월세를 냈다면, 각각 어떤 주소와 계약서를 확인해야 하는지 사례로 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/weekendcouplerenttax2026</p>
+
+<!-- 해시태그 -->
+<!-- 월세경정청구, 연말정산경정청구, 월세세액공제, 2025년귀속, 홈택스, 원천징수영수증, 임대차계약서, 월세이체내역 -->

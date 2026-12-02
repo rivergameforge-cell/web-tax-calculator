@@ -230,7 +230,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "71182a56952c4d5014e3a67840589a90b427e4154672a5a8e7a7608b5665a423",
+    "digest": "b369097849eb16730e8ca72ad57195bd524d3d130501dcdd2f212c08663f2140",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -614,6 +614,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/year-end-tax-correction-2026.html": {
+    "digest": "ca1270193fb369fc6490b998247edc672060650fec791dbf3d6a19f376ed3bf6",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/year-end-tax-dependent-data-consent-2026.html": {
     "digest": "4d7c53bbdca5c7c44b76393b128b4f29da7ad0d6e46876e3211237d626730f92",
     "modified": "2026-11-30",
@@ -755,7 +760,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2fd2dca9fef2304f20acd03ce72cdb3c8f257e40063be76ce23f9b8caa600afc",
+    "digest": "39ace98680bb694327833ea3814eccc2ec7d76514d202b34cce1525d52071e7b",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

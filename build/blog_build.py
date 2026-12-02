@@ -2092,6 +2092,21 @@ POSTS = [
                   '통신비와 별개로 홈택스에서 받지 못한 국세환급금을 확인할 수 있습니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {"file": "연말정산_경정청구_5년_홈택스_신청_2026",
+     "slug": "year-end-tax-correction-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 5,
+     "ctaHref": "/income/employment.html",
+     "ctaLabel": "근로소득세·연말정산 계산기 열기",
+     "ctaHeading": "공제 반영 전후 세액을 비교하세요",
+     "ctaDescription": "올해의 예상 세액을 비교하는 도구입니다. 이전 귀속분의 경정청구는 홈택스에서 해당 연도의 세액을 확인하세요.",
+     "related": [["/blog/monthly-rent-tax-credit-8m-refund.html",
+                  "빠진 항목이 월세라면 공제 요건, 한도와 서류부터 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------

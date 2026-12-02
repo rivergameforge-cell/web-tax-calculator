@@ -758,6 +758,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/year-end-tax-correction-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/year-end-tax-dependent-data-consent-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
