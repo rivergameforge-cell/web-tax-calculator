@@ -2248,6 +2248,23 @@ POSTS = [
         "relatedHeading": "함께 읽으면 좋은 글",
         "customHtml": False,
     },
+
+    {
+        "file": "상생임대주택_특례_양도기한_계약체결_2026",
+        "slug": "cooperative-rental-home-sale-deadline-2026",
+        "showThumbnail": True,
+        "category": "real-estate",
+        "categoryLabel": "부동산",
+        "date": "2026-12-03",
+        "readMin": 4,
+        "ctaHref": "https://taxcalc.co.kr/real-estate/capital-gains.html",
+        "ctaLabel": "부동산 양도소득세 계산하기",
+        "ctaHeading": "양도차익과 예상 세액을 확인하세요",
+        "ctaDescription": "매매가와 취득가로 예상 세액을 계산하고, 상생임대주택 특례의 실제 적용 여부는 계약과 세법상 양도일을 대조해 확인하세요.",
+        "related": [["/blog/real-estate-commission.html", "집을 팔 때 세금과 따로 부담하는 중개보수의 상한과 계산 순서를 확인하세요."]],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "customHtml": False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

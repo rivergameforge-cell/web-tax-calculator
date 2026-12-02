@@ -59,6 +59,11 @@
     "modified": "2026-11-11",
     "published": "2026-11-11"
   },
+  "blog/cooperative-rental-home-sale-deadline-2026.html": {
+    "digest": "bee5d355c111a17b1f381ab7542d207f922bd7faf16934e1b98f739d035fb627",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/credit-card-deduction-25-percent.html": {
     "digest": "327491830aa8cdf7c28d6268b0de98adccbac22aca43e503d63756a27bcd5dad",
     "modified": "2026-11-16",
@@ -255,7 +260,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1b3e3801ed1bec59872a9118c833b5929bc47c3ba19fc7444cd322ef5fbaae46",
+    "digest": "fcbf0d8b4c795bb4507744dd4fb5c90479b19690337b95f2efb77cb4735cd571",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -805,7 +810,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d699c78cb740ce72fdc67dd17a726da3d24fe7ab62ce46a0dd33f78a16d0afcb",
+    "digest": "74133684320206946f643a5e8e9f3f1726f863faea22ee7d44831db357b31eb8",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
@@ -890,8 +895,8 @@
     "published": "2026-04-18"
   },
   "real-estate/capital-gains.html": {
-    "digest": "08524e46c0c1f5499f3ae3843ff759d768173f8b8c6bf52b00b27b5a18f4b893",
-    "modified": "2026-10-22",
+    "digest": "27b38cfc669b6aa9cb80ccd57935ede34c105d0d0ad249cb53b0f1f7c50bc2bf",
+    "modified": "2026-12-03",
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
