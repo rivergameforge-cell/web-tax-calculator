@@ -134,6 +134,11 @@
     "modified": "2026-11-17",
     "published": "2026-11-17"
   },
+  "blog/early-reemployment-allowance-2026.html": {
+    "digest": "7051411b8c078e52213e52355c63ae02dc702e05198615533ac3024251d4c11a",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/earned-income-tax-credit-2026-payment.html": {
     "digest": "a734917d8ad6501e805a12c8fff2af7ff77f9f6776400c570026b805fe15a5bd",
     "modified": "2026-10-22",
@@ -230,7 +235,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5f90a432ebc59eb2866f07f90bd7ef7d7628b6b78102080e0b9e57674f31a730",
+    "digest": "7e2a884dafe8b373ec8012937a595801c5e4310fdb9959bb7bd83713dab9a379",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -765,7 +770,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "cf7a5fbbd282bd8f994cc66282e19d9d30029c2754fe626d95a8b59ffadce65f",
+    "digest": "199c8e4198c2cd5df6ba1cef677354b3e40d2be75455d7eb545a9ed5ab89007a",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

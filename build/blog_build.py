@@ -2122,6 +2122,21 @@ POSTS = [
                   "추납할 수 있는 기간이 있다면 언제 낸 보험료를 소득공제로 반영하는지 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "조기재취업수당_조건_남은일수_월급300만원_2026",
+     "slug": "early-reemployment-allowance-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 5,
+     "ctaHref": "https://www.work24.go.kr/cm/main.do?pageIndex=29",
+     "ctaLabel": "고용24에서 취업촉진수당 메뉴 보기",
+     "ctaHeading": "고용24에서 청구 메뉴와 내 지급 내역을 확인하세요",
+     "ctaDescription": "재취업 전날 기준 남은 일수와 구직급여일액을 확인해 수당을 계산하세요.",
+     "related": [["/blog/unemployment-pension-credit-2026.html",
+                  "실업 기간의 국민연금 실업크레딧 신청기한과 본인부담 보험료를 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------
