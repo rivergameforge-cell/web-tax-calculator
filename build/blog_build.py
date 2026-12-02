@@ -2137,6 +2137,21 @@ POSTS = [
                   "실업 기간의 국민연금 실업크레딧 신청기한과 본인부담 보험료를 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "본인부담상한제_병원비_환급액_계산_2026",
+     "slug": "health-insurance-out-of-pocket-cap-2026",
+     "showThumbnail": True,
+     "category": "other",
+     "categoryLabel": "생활 금융",
+     "date": "2026-12-02",
+     "readMin": 4,
+     "ctaHref": "https://www.nhis.or.kr/nhis/minwon/retrieveHwangub.do",
+     "ctaLabel": "국민건강보험 환급금 조회하기",
+     "ctaHeading": "공단에서 진료연도와 지급 내역을 확인하세요",
+     "ctaDescription": "본인 인증 후 본인부담상한액 초과금과 신청 가능한 금액을 확인하세요.",
+     "related": [["/blog/medical-expense-tax-credit-3-percent.html",
+                  "병원비를 연말정산에 넣기 전에 보험금 등으로 보전받은 금액을 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------

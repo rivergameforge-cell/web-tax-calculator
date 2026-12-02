@@ -1,0 +1,38 @@
+<!-- 티스토리 제목 -->
+<!-- 본인부담상한제 환급금 조회, 안내문이 없어도 될까? -->
+
+<p data-ke-size="size16">부모님이 병원비를 많이 냈는데 본인부담상한제 안내문을 못 받으셨나요? 안내문을 갖고 있지 않아도 진료받은 분이 국민건강보험공단 홈페이지에서 환급금을 조회할 수 있어요. 공단이 지급대상자에게 안내를 발송한 뒤 신청이 가능하고, 조회 화면에서 신청할 수 있는 내역이 확인되면 절차를 진행하면 됩니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/health-insurance-out-of-pocket-cap-2026-tistory.webp" alt="스마트폰과 안내문 봉투, 돋보기 옆에 병원비 환급 조회부터라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">공단 첫 화면에서 환급금 조회를 여세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">국민건강보험공단 홈페이지에 직접 접속해 <strong>자주 찾는 서비스 → 환급금 조회/신청</strong>을 선택하고, 진료를 받은 분이 본인 인증을 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">환급금이 여러 종류로 표시될 수 있으니 항목을 먼저 확인하세요. 이 글에서 찾는 이름은 <strong>본인부담상한액 초과금</strong>입니다. 건강보험료를 더 낸 경우의 과오납 환급이나 병원의 과다 수납이 확인된 경우의 본인부담금환급금은 다른 항목입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">신청할 수 있는 금액과 이미 지급된 금액을 구분하세요</h2>
+<p data-ke-size="size16">신청할 수 있는 내역이 보이면 진료연도와 금액을 확인한 뒤 공단 화면의 안내에 따라 지급을 신청하세요. 전에 신청했다면 같은 건을 다시 신청하기 전에 접수 여부와 처리 결과를 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">공단에 유효한 지급동의계좌가 등록되어 있으면 해당 확정 건이 별도 신청 없이 지급될 수 있습니다. 신청 목록에 없더라도 기존에 등록한 계좌로 들어온 내역이 있는지 대조해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">아무것도 안 보이면 진료연도부터 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">예를 들어 2026년 10월에 낸 병원비를 그해 12월에 조회했다면 개인별 상한액이 확정되기 전일 수 있어요. 개인별 기준은 진료받은 다음 해 8월경 확정됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">조회 내역이 없을 때는 공단 고객센터 <strong>1577-1000</strong>이나 지사에 진료연도, 지급대상 확정 여부, 먼저 지급된 내역이 있는지를 확인하세요. 비용이 상한제에 들어가는지도 함께 물어보면 결과를 이해하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">부모님을 대신 도울 때는 위임 방법부터 확인하세요</h2>
+<p data-ke-size="size16">부모님이 직접 인증할 수 있다면 공단 홈페이지를 함께 열고 필요한 항목을 찾아드리세요. 대신 신청하거나 부모님과 다른 사람의 계좌로 받아야 한다면 공단에 위임 가능 여부와 준비할 서류를 먼저 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">안내문을 받지 못했다면 진료받은 분 기준으로 공단 조회부터 해보세요. 신청할 수 있는 내역이 없다면 진료연도와 이미 지급된 내역부터 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">병원비를 연말정산에도 넣으려면, 실제로 부담한 의료비가 얼마인지 확인하는 순서도 참고하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/%EB%B3%91%EC%9B%90%EB%B9%84-200%EB%A7%8C%EC%9B%90-%EC%8D%BC%EB%8A%94%EB%8D%B0-%EA%B3%B5%EC%A0%9C-0%EC%9B%90-%EC%9D%98%EB%A3%8C%EB%B9%84-%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EA%B8%88-%ED%99%95%EC%9D%B8%EB%B2%95</p>
+
+<!-- 해시태그 -->
+<!-- 본인부담상한제, 본인부담상한액초과금, 병원비환급, 환급금조회, 국민건강보험공단, 건강보험, 사후환급, 의료비 -->

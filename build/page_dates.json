@@ -219,6 +219,11 @@
     "modified": "2026-11-30",
     "published": "2026-11-30"
   },
+  "blog/health-insurance-out-of-pocket-cap-2026.html": {
+    "digest": "a785fc5669e9119da71fcdf70be78b5711eca26f37434e686637c3a297efdcbf",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/hearing-aid-year-end-tax-credit.html": {
     "digest": "adbf90a31f31912e72c2e8e3f09c82635282e09ab255f84d88bda8098fcae1e8",
     "modified": "2026-12-01",
@@ -235,7 +240,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7e2a884dafe8b373ec8012937a595801c5e4310fdb9959bb7bd83713dab9a379",
+    "digest": "84cf52074ab9921e36ecaec51887f1b22fc26332834399736880cd5d7fb9c5c4",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -770,7 +775,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "199c8e4198c2cd5df6ba1cef677354b3e40d2be75455d7eb545a9ed5ab89007a",
+    "digest": "a47066afec9344c97273c11332702e96d8a99a4d8c6883a82e7b088fcd93c700",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },
