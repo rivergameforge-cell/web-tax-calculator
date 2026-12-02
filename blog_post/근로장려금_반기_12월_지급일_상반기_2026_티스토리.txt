@@ -1,0 +1,39 @@
+<!-- 티스토리 제목 -->
+<!-- 근로장려금 12월 지급일, 입금이 안 되면 어디를 볼까? -->
+
+<p data-ke-size="size16">2026년 상반기분 근로장려금의 지급 예정일은 12월 17일입니다. 예정일이 지난 뒤에도 입금이 안 보이면 통장보다 손택스의 반기 신청 내역과 심사진행상황을 먼저 확인하세요. 신청이 접수됐는지, 지급이 결정됐는지에 따라 다음에 볼 곳이 달라집니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/eitc-half-year-december-payment-2026-tistory.webp" alt="스마트폰과 돋보기 위에 12월 입금 왜 안 보일까라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">손택스에서 상반기 신청 내역부터 찾으세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">손택스에 로그인하고 <strong>전체메뉴(≡) → 장려금·연말정산·기부금 → 근로장려금 반기신청 → 심사진행상황</strong>으로 들어갑니다. 반기 신청 메뉴에서 조회한 내역이 2026년 귀속 상반기분인지 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">심사가 진행 중이면 결정 안내가 나왔는지 다시 확인합니다. 신청 내역이 없다면 9월에 신청했는지부터 살펴보세요. 상반기분을 신청하지 못한 경우에는 요건에 맞는 2027년 하반기 또는 정기 신청 기간을 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">지급이 결정됐다면 계좌와 현금 수령을 구분하세요</h2>
+<p data-ke-size="size16">지급 안내를 받았다면 신청할 때 선택한 수령 방식을 확인합니다. 계좌 수령을 골랐다면 신청서에 등록된 계좌의 거래 내역을 봅니다. 평소 쓰는 계좌와 다를 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">현금 수령을 골랐다면 개별 통지서의 방법을 따르세요. 과거 반기 지급 안내에서는 국세환급금 통지서와 신분증을 지참해 우체국에서 받는 절차를 안내했습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">지급유보 안내를 받았다면 6월 정산 때 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">국세청은 상반기 지급액이 <strong>15만 원 미만</strong>이거나 나중에 환수가 예상되면 12월 지급을 미룬다고 안내했습니다. 지급유보 안내를 받았다면 2027년 6월에 2026년 전체 소득과 재산, 가구 요건으로 다시 심사한 결과를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지급 대상에서 제외됐다고 안내받았다면 결정통지의 사유부터 보세요. 같은 날 통장에서 돈이 보이지 않는 상황이라도 확인할 내용은 서로 다릅니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">9월에 반기 신청했다면 같은 귀속연도를 다시 신청할까요?</h2>
+<p data-ke-size="size16">9월에 2026년 상반기분 반기 신청이 정상 접수된 근로소득자는 하반기분도 신청한 것으로 봅니다. 2027년 3월 하반기분이나 5월 정기분은 별도 신청 없이 안내에 따라 결과를 확인하세요. 12월 입금이 안 보인다면 새로 신청하기 전에 반기 신청 내역과 결과를 먼저 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">급여 자료를 정리 중이라면 일반 급여와 공제액 계산도 참고할 수 있습니다. 장려금 지급 결정액은 손택스의 심사 결과에서 확인합니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/salary.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">평소 급여와 공제액 계산해 보기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">2026년 8월에 받은 지급 내역이라면 2025년 귀속 정기분일 수 있어요. 지난 정기분의 대상 연도와 심사 결과 확인 방법을 비교해 보세요.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88-8%EC%9B%94-27%EC%9D%BC-%EC%8B%AC%EC%82%AC%EA%B2%B0%EA%B3%BC-%EA%B0%90%EC%95%A1-%EC%82%AC%EC%9C%A0-%ED%99%95%EC%9D%B8">https://kwonriver.co.kr/entry/%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88-8%EC%9B%94-27%EC%9D%BC-%EC%8B%AC%EC%82%AC%EA%B2%B0%EA%B3%BC-%EA%B0%90%EC%95%A1-%EC%82%AC%EC%9C%A0-%ED%99%95%EC%9D%B8</a></p>
+
+<!-- 해시태그
+#근로장려금 #근로장려금반기 #근로장려금12월지급일 #근로장려금지급유보 #2026년상반기 #근로장려금심사 #손택스 #홈택스
+-->

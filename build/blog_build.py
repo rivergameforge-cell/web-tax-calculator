@@ -2182,6 +2182,21 @@ POSTS = [
                   "부양가족의 간소화 자료를 조회하려면 홈택스 자료제공동의 절차를 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "근로장려금_반기_12월_지급일_상반기_2026",
+     "slug": "eitc-half-year-december-payment-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 4,
+     "ctaHref": "https://www.hometax.go.kr/",
+     "ctaLabel": "홈택스에서 반기 심사진행상황 조회하기",
+     "ctaHeading": "12월 입금 여부는 반기 심사에서 확인하세요",
+     "ctaDescription": "장려금·연말정산·기부금에서 근로장려금 반기 신청 메뉴를 열고 귀속연도와 심사 결과를 확인하세요.",
+     "related": [["/blog/earned-income-tax-credit-2026-payment.html",
+                  "2026년 8월에 지급한 2025년 귀속 정기분의 계산과 감액 기준을 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------
