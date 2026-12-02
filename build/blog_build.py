@@ -2265,6 +2265,20 @@ POSTS = [
         "relatedHeading": "함께 읽으면 좋은 글",
         "customHtml": False,
     },
+    {'file': '상속주택_취득세_세율_신고기한_2026',
+     'slug': 'inherited-home-acquisition-tax-2026',
+     'showThumbnail': True,
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/inherit/inheritance.html',
+     'ctaLabel': '별도로 신고하는 상속세 계산하기',
+     'ctaHeading': '상속재산 전체에 대한 세액도 확인하세요',
+     'ctaDescription': '이 계산기는 국세인 상속세 예상액을 계산합니다. 주택에 대한 취득세는 그 집의 시가표준액과 적용 세율로 확인하세요.',
+     'related': [['/blog/inheritance-tax-guide.html', '상속재산 가액, 공제와 상속세 계산 순서를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

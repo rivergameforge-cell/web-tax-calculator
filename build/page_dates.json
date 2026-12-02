@@ -260,7 +260,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "fcbf0d8b4c795bb4507744dd4fb5c90479b19690337b95f2efb77cb4735cd571",
+    "digest": "6e2337b226cf62eae928aaf81761518a8e8b4b10158bc243abc30a9cba8e5455",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -273,6 +273,11 @@
     "digest": "abe446d13988f84b004fdf1ad8ea332afe8c70ae2598bfad142ba853f02153d9",
     "modified": "2026-11-10",
     "published": "2026-06-20"
+  },
+  "blog/inherited-home-acquisition-tax-2026.html": {
+    "digest": "3b6179594fd76797f6022ff24aced6f7f3f38a6517cb94504d061e2a85b07b05",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/insurance-premium-tax-credit-100m.html": {
     "digest": "09b6e7df53489ae781db10a9d5238a22f8f6b2e2d9c13d4c3817b4f681ae5cab",
@@ -810,7 +815,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "74133684320206946f643a5e8e9f3f1726f863faea22ee7d44831db357b31eb8",
+    "digest": "a279d2dca4d65232a1f6b6b12ba6295fd6057c389151bc4dd0c360e86ab81416",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
@@ -820,8 +825,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "ceefcf3fa5c5988b22ae927e20abdc3f7ea735d2a105b94a01a0f67cddf3091e",
-    "modified": "2026-10-22",
+    "digest": "8c70be7cfc8dd3385f843d590b3319f2baf04ba1068f59803c9b9658a1204a78",
+    "modified": "2026-12-03",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
