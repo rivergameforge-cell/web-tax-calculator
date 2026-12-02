@@ -2231,6 +2231,23 @@ POSTS = [
         "relatedHeading": "함께 읽으면 좋은 글",
         "customHtml": False,
     },
+
+    {
+        "file": "난임시술비_연말정산_30퍼센트_영수증_2026",
+        "slug": "fertility-treatment-tax-credit-2026",
+        "showThumbnail": True,
+        "category": "labor",
+        "categoryLabel": "근로 세금",
+        "date": "2026-12-03",
+        "readMin": 4,
+        "ctaHref": "https://taxcalc.co.kr/income/employment.html",
+        "ctaLabel": "연말정산 예상 세액 계산하기",
+        "ctaHeading": "연말정산의 전체 세액도 가늠해 보세요",
+        "ctaDescription": "총급여와 공제를 넣어 전체 예상 세액을 확인하고, 난임시술비의 항목 구분과 30% 적용은 회사 정산 자료에서 확인하세요.",
+        "related": [["/blog/medical-expense-tax-credit-3-percent.html", "일반 의료비와 실손보험금까지 있을 때 총급여 3% 기준을 적용하는 순서를 확인하세요."]],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "customHtml": False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

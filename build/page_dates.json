@@ -184,6 +184,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/fertility-treatment-tax-credit-2026.html": {
+    "digest": "697406310bf821efe8a5cd56762d1b81f28040b02dabed43df3ddb46099191ad",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/financial-income-comprehensive-tax-20m.html": {
     "digest": "2b0d5dfc0c74ad1c8cfafc3806136c4310103ff3566b4d8f233f4145f738bb8e",
     "modified": "2026-10-22",
@@ -250,8 +255,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9fc7229a41a55b291c7fc4299029c1243f475fe1c94680d1ba0fc346a391498f",
-    "modified": "2026-12-02",
+    "digest": "1b3e3801ed1bec59872a9118c833b5929bc47c3ba19fc7444cd322ef5fbaae46",
+    "modified": "2026-12-03",
     "published": "2026-05-05"
   },
   "blog/inheritance-tax-guide.html": {
@@ -800,8 +805,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8d5d761a4e05ba7a4eced707ec85a0b7cf5694a07d0780cbacddc56929d3d1c0",
-    "modified": "2026-12-02",
+    "digest": "d699c78cb740ce72fdc67dd17a726da3d24fe7ab62ce46a0dd33f78a16d0afcb",
+    "modified": "2026-12-03",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
