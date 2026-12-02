@@ -2077,6 +2077,21 @@ POSTS = [
                   '퇴직 전 전세보증금으로 퇴직금 중간정산을 신청할 수 있는 요건과 시점을 정리합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '통신비_미환급금_조회_번호이동_2026',
+     'slug': 'telecom-unclaimed-refund-2026',
+     'showThumbnail': True,
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-02',
+     'readMin': 4,
+     'ctaHref': 'https://www.smartchoice.or.kr/smc/service/refund.do',
+     'ctaLabel': '스마트초이스에서 미환급액 조회',
+     'ctaHeading': '번호이동 전 통신요금 정산 내역을 확인하세요',
+     'ctaDescription': '해지 당시 가입 명의와 통신사 정보를 준비하면 비회원으로 미환급액을 조회할 수 있습니다.',
+     'related': [['/blog/national-tax-refund-lookup-2026.html',
+                  '통신비와 별개로 홈택스에서 받지 못한 국세환급금을 확인할 수 있습니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

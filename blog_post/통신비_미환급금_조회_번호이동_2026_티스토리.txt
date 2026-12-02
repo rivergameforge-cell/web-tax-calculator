@@ -1,0 +1,37 @@
+<!-- 티스토리 제목 -->
+<!-- 통신비 미환급금 0원, 번호이동 전 통신사도 확인했나요? -->
+
+<p data-ke-size="size16">번호이동하고 새 통신사만 골라 조회했더니 미환급금이 0원으로 나왔나요? 옮기기 전 요금에서 돌려받을 금액을 보려면 예전 통신사를 선택하세요. 알뜰폰을 해지했다면 옛 청구서에서 알뜰폰 회사와 당시 이용망을 먼저 확인해 보세요. 이전 회선을 다시 확인해도 돌려받을 금액이 없을 수 있습니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/telecom-unclaimed-refund-2026-tistory.webp" alt="유심 두 개와 청구서가 놓인 스마트폰 옆에 번호이동 뒤 예전 통신사부터라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">바꾸기 전 요금청구서에서 통신사 이름을 찾으세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">번호이동으로 휴대전화 번호가 그대로여도 요금을 청구하는 회사는 바뀝니다. 지난 문자나 이메일에서 마지막 청구서를 찾아 <strong>해지한 회선의 가입 회사와 가입 명의자</strong>를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">최근 가입한 통신사만 조회했다면, 스마트초이스의 통신 미환급액 조회 화면에서 예전에 이용했던 통신사를 선택해 보세요. 두 곳 이상에서 옮긴 적이 있다면 이전 회선별로 청구서를 먼저 확인하면 사업자를 찾기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">알뜰폰이었다면 당시 이용망도 확인하세요</h2>
+<p data-ke-size="size16">옛 청구서에서 알뜰폰 회사 이름을 찾고, 가입 안내나 고객센터에서 당시 SKT망·KT망·LGU+망 중 어떤 망을 썼는지 확인하세요. 스마트초이스는 해당 통신사 망을 선택하면 그 망을 쓰는 알뜰폰 사업자의 정보도 함께 조회한다고 안내합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><strong>해지한 알뜰폰 업체</strong>의 고객센터에 마지막 요금에 어떤 정산이 반영됐는지 문의할 수 있습니다. 스마트초이스에서 결과가 안 보이거나 사업자를 찾지 못했다면 이 경로를 이용하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">마지막 청구금액과 실제로 빠져나간 돈을 대조하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">해지 전 청구서와 최종 청구서의 발행일과 금액부터 확인하세요. 이어서 카드 결제 취소나 계좌 입금이 이미 있었는지 살펴봅니다. 요금과 상계돼 따로 입금될 금액이 남지 않은 경우도 확인할 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">조회액이 있으면 스마트초이스에 가입해 명의자 본인 계좌로 환급을 신청합니다. 입금일이 궁금하면 신청 결과를 조회하고, 상세한 처리 일정은 이전 통신사에 문의하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">차이가 남으면 해지한 통신사에 확인하세요</h2>
+<p data-ke-size="size16">지난 청구서와 결제 내역이 다르면 해지한 회선의 마지막 정산이 끝났는지부터 묻고, ‘환급 또는 요금 상계가 이미 됐는지, 지금 돌려받을 금액이 남았는지’를 순서대로 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">새 통신사만 조회해 0원이 나왔다면 이전 통신사 또는 당시 알뜰폰 이용망에서부터 확인합니다. 최종 정산 내역을 보면 입금됐는지, 요금에서 뺐는지, 받을 금액이 아직 남았는지 구분할 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">통신비 외에 국세 환급 안내를 받은 적이 있다면, 홈택스에서 실제 지급 상태와 계좌를 확인하는 순서도 참고하세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/nationaltaxrefund2026</p>
+
+<!-- 해시태그 -->
+<!-- 통신비미환급금, 통신비미환급금조회, 스마트초이스, 번호이동, 알뜰폰, 통신요금정산, 과오납, 통신사해지 -->

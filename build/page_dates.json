@@ -230,7 +230,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "23bcd53159de721d5096040f90a47034be62d6f236c740dad6a4ad187e518ae5",
+    "digest": "71182a56952c4d5014e3a67840589a90b427e4154672a5a8e7a7608b5665a423",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -549,6 +549,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/telecom-unclaimed-refund-2026.html": {
+    "digest": "56cb10a8d2e1f1844c97a56667809b1d6c44d6ef8b616395c813c314a8962260",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/unemployment-pension-credit-2026.html": {
     "digest": "31c842aca054a3aee0fea076fcbde06728911a811b3a140687f4338051b6b7c4",
     "modified": "2026-12-01",
@@ -750,7 +755,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b44319d1aea7cf63a12d770ee6978be9e66d65fd806804070a5de5bb32409bcb",
+    "digest": "2fd2dca9fef2304f20acd03ce72cdb3c8f257e40063be76ce23f9b8caa600afc",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },
