@@ -2214,6 +2214,23 @@ POSTS = [
         "relatedHeading": "함께 읽으면 좋은 글",
         "customHtml": False,
     },
+
+    {
+        "file": "육아기_근로시간_단축_급여_계산_신청_2026",
+        "slug": "parental-reduced-hours-benefit-2026",
+        "showThumbnail": True,
+        "category": "labor",
+        "categoryLabel": "근로 세금",
+        "date": "2026-12-02",
+        "readMin": 4,
+        "ctaHref": "https://taxcalc.co.kr/income/salary.html",
+        "ctaLabel": "회사 월급 실수령액 계산하기",
+        "ctaHeading": "단축 후 회사 월급의 세후 금액은 얼마일까요?",
+        "ctaDescription": "회사와 합의한 급여만 입력하고, 고용보험 단축급여는 고용24 모의계산에서 따로 확인하세요.",
+        "related": [["/blog/spouse-childbirth-leave-2026.html", "출산을 앞둔 가정이라면 배우자 출산휴가를 출산 전에 쓸 수 있는 시점과 사용 기한도 확인하세요."]],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "customHtml": False,
+    },
 ]
 
 # ---------------------------------------------------------------------------

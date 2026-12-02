@@ -250,7 +250,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8edc9663e3e586ee3a3071162f09f5e9133ba2df80d9023dd043cb2bc5d8aff9",
+    "digest": "9fc7229a41a55b291c7fc4299029c1243f475fe1c94680d1ba0fc346a391498f",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -443,6 +443,11 @@
     "digest": "13741a13e6170d7e81d15e6f0f7d915586440d68831e3522d362f24c6659ac50",
     "modified": "2026-10-28",
     "published": "2026-10-28"
+  },
+  "blog/parental-reduced-hours-benefit-2026.html": {
+    "digest": "1c32bb5129e28a50d3f802da7b7f904c568e58dcff4942a172163ff65bd443d5",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
   },
   "blog/parking-violation-fine.html": {
     "digest": "0e5841d8f28403ce29a3b00bc0b9c657c90ab622558bd0755c41aa88cacde5c3",
@@ -780,8 +785,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "09459b02a8a836fdd0c43653a66ef58b6c8cd93603ba15a4e7b4da6aafec1089",
-    "modified": "2026-12-01",
+    "digest": "6a57b85f69d4b1cc32f8f0020632c5d57de8cf75e959c63b8eec6df2058b678f",
+    "modified": "2026-12-02",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -795,7 +800,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b997952650351e22572d3c21895d542b212b6eb5c34f163c11955df6280718c7",
+    "digest": "8d5d761a4e05ba7a4eced707ec85a0b7cf5694a07d0780cbacddc56929d3d1c0",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },
