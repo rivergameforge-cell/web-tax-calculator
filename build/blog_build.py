@@ -2279,6 +2279,20 @@ POSTS = [
      'related': [['/blog/inheritance-tax-guide.html', '상속재산 가액, 공제와 상속세 계산 순서를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '연말정산_추가납부_분납_10만원_2026',
+     'slug': 'year-end-tax-installment-2026',
+     'showThumbnail': True,
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#income/employment',
+     'ctaLabel': '연말정산 예상 결과 계산하기',
+     'ctaHeading': '공제를 반영한 예상 추가납부액을 확인하세요',
+     'ctaDescription': '총급여와 공제, 기납부세액을 입력하세요. 분납 기준은 회사가 확정한 원천징수영수증의 소득세 열에서 확인하세요.',
+     'related': [['/blog/mid-year-resignation-tax-settlement.html', '연중에 퇴사하거나 이직했다면 근무지별 영수증을 합산하는 순서를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

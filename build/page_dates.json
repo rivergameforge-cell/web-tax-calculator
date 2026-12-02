@@ -260,7 +260,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6e2337b226cf62eae928aaf81761518a8e8b4b10158bc243abc30a9cba8e5455",
+    "digest": "93d311a5fa7cfc2bfcbe5e1f2d5f5b3403b495163dcf499196290facf689bbfd",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -684,6 +684,11 @@
     "modified": "2026-11-30",
     "published": "2026-11-30"
   },
+  "blog/year-end-tax-installment-2026.html": {
+    "digest": "2419af984384d69113600d4cb39a46be64274af83bcf0e2c69a5fcb72f96b08d",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/yellow-umbrella-income-deduction.html": {
     "digest": "626fd8e6b329a1305ab2f2a5a30ce025c6ea983c26bde1cf2114b808f19fac3d",
     "modified": "2026-10-22",
@@ -815,7 +820,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a279d2dca4d65232a1f6b6b12ba6295fd6057c389151bc4dd0c360e86ab81416",
+    "digest": "3ae996fe237fd1d1ed5f5c15bba9d82d49fe40cc480b863fa70bfc7f1f475584",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },

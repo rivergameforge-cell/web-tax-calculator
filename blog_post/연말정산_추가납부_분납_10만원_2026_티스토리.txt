@@ -1,0 +1,35 @@
+<!-- 티스토리 제목 -->
+<!-- 연말정산 분납, 2월 월급에서 36만 원을 한 번에 내야 할까? -->
+
+<p data-ke-size="size16">2026년 귀속 연말정산 결과, 2월분 월급에서 추가 소득세 36만 원이 빠진다고 가정해 볼게요. 소득세가 10만 원을 넘으니 회사에 분납을 신청할 수 있습니다. 신청이 반영돼 3번에 똑같이 나누면 12만 원씩입니다. 급여가 언제 들어오고 정산분이 어느 명세서에 찍히는지 확인하는 게 다음 순서입니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/year-end-tax-installment-2026-tistory.webp" alt="달력 위 급여명세서를 든 손과 연말정산 분납 월급에서 나눠 낼까라는 문구" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">공제신고서에서 분납 신청을 선택하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">회사에 낼 소득·세액 공제신고서에 <strong>분납신청 여부</strong>가 있습니다. 사내 연말정산 시스템을 쓰는 회사라면 같은 항목이 어디에 있는지, 언제까지 선택할 수 있는지 급여 담당자에게 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">결과가 먼저 나왔다면 근로소득 원천징수영수증에서 <strong>차감징수세액의 소득세 열</strong>을 보세요. 이 칸이 정확히 10만 원이면 분납 기준을 충족하지 않고 10만 원을 넘어야 신청 대상입니다. 지방소득세를 더한 금액으로 기준을 판단하지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">입금일보다 2월분부터 4월분까지의 급여를 보세요</h2>
+<p data-ke-size="size16">2026년 귀속 추가 소득세는 분납 신청이 반영되면 <strong>2027년 2~4월분 급여를 지급할 때</strong> 나눠 징수할 수 있습니다. 2월분 급여를 3월에 입금하는 회사라면, 달력의 2월만 보지 말고 회사가 어떤 명세서를 2월분으로 처리하는지 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">앞의 36만 원 사례에서 3회 균등 분납을 가정하면 2월분·3월분·4월분에 각각 12만 원입니다. 세 급여의 연말정산 추가 소득세가 합쳐서 36만 원이고, 매월 급여에 원래 붙는 소득세는 별도로 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">신청을 빠뜨렸다면 급여 담당자에게 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">이미 공제신고서를 제출했다면 급여 담당자에게 신청 항목을 수정할 수 있는지, 이번 정산에 반영할 수 있는지 문의하세요. 연말정산 분할납부를 신청했더라도 급여명세서를 받은 뒤 정산분이 얼마씩 차감됐는지 확인해 두면 분납이 반영됐는지 알 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2월분 급여가 줄어들까 걱정된다면 영수증의 소득세 열부터 보세요. 10만 원을 넘으면 회사에 신청 절차를 확인하고, 접수 후에는 첫 회차가 어느 급여명세서에 나오는지 물어보면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">급여 공제 항목으로 연말정산 예상액 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">맞벌이 부부라면 신고서를 내기 전에 자녀, 신용카드, 의료비 공제가 누구에게 들어가는지도 확인해 보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/dualincomeyearend2026</p>
+
+<!-- 해시태그
+#연말정산분납 #연말정산추가납부 #연말정산분할납부 #분납신청 #차감징수세액 #원천징수영수증 #급여명세서 #2026년귀속연말정산
+-->
