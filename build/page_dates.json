@@ -245,7 +245,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "878dae3ef8588430e7916a5ac5b0eeb0060690f408bf0e687c08e47239807953",
+    "digest": "354dc251d573210da06a45a185963da3d7757dca0f681b6466ba5276a3af9f75",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -634,6 +634,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/women-tax-deduction-income-2026.html": {
+    "digest": "599c0b747d55ff48a1b34adcc182db23e22c4dd782bc358b44f340715279e31e",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
+  },
   "blog/year-end-tax-correction-2026.html": {
     "digest": "ca1270193fb369fc6490b998247edc672060650fec791dbf3d6a19f376ed3bf6",
     "modified": "2026-12-02",
@@ -780,7 +785,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ead35aeb99d28064c60df14a1de3c138a755663a80235363e4f23a95fc9a916c",
+    "digest": "0abd1b84a13ae68fe27b0540216ed621e3dbafcc890f1b89af9b14b6a625a339",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

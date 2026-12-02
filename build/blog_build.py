@@ -2167,6 +2167,21 @@ POSTS = [
                   "국민연금 기본 부담률이 2027년에 어떻게 바뀌는지 월 소득별로 비교하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "부녀자공제_소득조건_한부모공제_2026",
+     "slug": "women-tax-deduction-income-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 4,
+     "ctaHref": "https://taxcalc.co.kr/income/employment.html",
+     "ctaLabel": "연말정산 계산 흐름 보기",
+     "ctaHeading": "원천징수영수증에서 총급여와 근로소득금액을 확인하세요",
+     "ctaDescription": "연말정산 계산기는 일반적인 세액 추정에 참고하고, 부녀자·한부모 추가공제는 신고서에서 따로 확인하세요.",
+     "related": [["/blog/year-end-tax-dependent-data-consent-2026.html",
+                  "부양가족의 간소화 자료를 조회하려면 홈택스 자료제공동의 절차를 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------
