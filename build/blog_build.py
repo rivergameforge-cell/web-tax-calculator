@@ -2107,6 +2107,21 @@ POSTS = [
                   "빠진 항목이 월세라면 공제 요건, 한도와 서류부터 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "국민연금_임의계속가입_60세_120개월_2026",
+     "slug": "national-pension-continued-coverage-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 5,
+     "ctaHref": "https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M5.do?menuId=MN24001069",
+     "ctaLabel": "국민연금공단 임의계속가입 안내 보기",
+     "ctaHeading": "공단에서 가입기간과 신청 방법을 확인하세요",
+     "ctaDescription": "공단 상담을 통해 인정 가입기간, 납부 가능한 기간과 월 보험료를 확인하세요.",
+     "related": [["/blog/national-pension-catchup-tax-deduction.html",
+                  "추납할 수 있는 기간이 있다면 언제 낸 보험료를 소득공제로 반영하는지 확인하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -230,7 +230,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b369097849eb16730e8ca72ad57195bd524d3d130501dcdd2f212c08663f2140",
+    "digest": "5f90a432ebc59eb2866f07f90bd7ef7d7628b6b78102080e0b9e57674f31a730",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -338,6 +338,11 @@
     "digest": "f646c2f080c0e4edf15500c0bb61dfa808833451f4946cdc28a2a23f7de45a7f",
     "modified": "2026-11-17",
     "published": "2026-11-17"
+  },
+  "blog/national-pension-continued-coverage-2026.html": {
+    "digest": "1ece73b3b459b8dc5a165a15fbdc7348f395bac6b8eb87efc94f45245ecf68cb",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
   },
   "blog/national-pension-contribution-rate-2027.html": {
     "digest": "1cac55daf0b30c2d0a26ff4ee0af24e36ffffed0aecaa8c11f58a0bf1ddca539",
@@ -760,7 +765,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "39ace98680bb694327833ea3814eccc2ec7d76514d202b34cce1525d52071e7b",
+    "digest": "cf7a5fbbd282bd8f994cc66282e19d9d30029c2754fe626d95a8b59ffadce65f",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },

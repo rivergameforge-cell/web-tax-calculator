@@ -1,0 +1,38 @@
+<!-- 티스토리 제목 -->
+<!-- 국민연금 반환일시금 신청, 10년까지 8개월 남았다면? -->
+
+<p data-ke-size="size16">60세에 국민연금 반환일시금 안내를 받았는데 가입내역에 112개월이 찍혀 있나요? 매달 받는 노령연금의 최소 가입기간 120개월까지는 8개월이 남았습니다. 일시금을 청구하기 전에 그 8개월을 실제로 채울 수 있는지부터 확인해 보세요. 60세 도달 사유로 일시금을 받아 버리면 임의계속가입이나 일시금 반납으로 되돌릴 수 없습니다.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/national-pension-continued-coverage-2026-tistory.webp" alt="돋보기로 달력과 봉투를 살피는 사람 위에 8개월 남았다면이라고 적은 이미지" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">공단이 인정한 가입기간을 먼저 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">112개월은 가정입니다. 가입 기록을 열면 처음 가입한 날보다 <strong>공단이 인정한 가입기간</strong>을 먼저 보세요. 중간에 납부예외나 미납이 있었다면 달력으로 센 기간과 다를 수 있어요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">조회한 가입기간이 112개월이라면 <strong>120개월 − 112개월 = 8개월</strong>입니다. 다른 기록이 새로 반영되거나 추가 납부할 수 있는 기간이 확인되면 필요한 개월 수가 달라질 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">1355에서 두 경우의 금액과 시점을 함께 물어보세요</h2>
+<p data-ke-size="size16">국민연금공단에 아직 일시금을 받지 않았다고 말한 뒤, <strong>임의계속가입으로 남은 8개월을 채울 수 있는지</strong> 먼저 확인하세요. 가능하다면 월 보험료와 총부담액, 120개월을 채우는 달을 메모해 두면 비교가 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">그다음 지금 청구할 때의 예상 반환일시금과 가입기간을 채웠을 때의 예상 월 노령연금액, 연금 지급개시 연령을 각각 물어보세요. 예를 들어 2026년에 60세가 되는 1966년생의 일반 노령연금 지급개시 연령은 64세입니다. 120개월을 먼저 채워도 연령 요건을 갖춰야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">일시금으로 결정했다면 신청 경로와 서류를 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">가입기간이 10년 미만인 사람의 반환일시금 지급연령은 출생연도에 따라 다릅니다. 해당 연령에 이르기 전이라도 <strong>60세 이후 본인이 희망하면</strong> 청구할 수 있습니다. 60세 도달 사유로 수령하면 반납과 임의계속가입이 모두 불가능하니, 청구서를 제출하기 전에 앞에서 확인한 금액과 시점을 비교하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일시금으로 결정했다면 공단 지사에서 청구할 수 있고, 연령 도달에 따른 청구는 국민연금공단 전자민원에서도 가능합니다. 방문할 때는 반환일시금 지급청구서, 신분증, 수급권자 명의 계좌 정보를 준비하세요. 본인의 지급연령과 청구기한은 공단에서 같이 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">8개월을 채울 수 있는지 확인한 뒤 결정하세요</h2>
+<p data-ke-size="size16">가입기간이 112개월로 확인됐고 추가로 8개월을 낼 수 있다면, 보험료 총액과 월 연금이 시작되는 시점을 받아 적으세요. 지금 받을 수 있는 일시금의 금액까지 확인하면 청구 여부를 결정하는 데 필요한 숫자가 모입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">받은 일시금을 돌려주면 되는지 궁금할 수 있습니다. 연령에 도달해 받은 반환일시금은 반납할 수 없습니다. 국외이주 등 다른 사유로 받은 뒤 가입자 자격을 다시 얻은 경우의 반납 제도는 수령 사유와 재가입 여부를 따로 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">공단 상담에서 추납할 수 있는 과거 기간이 있다고 안내받았다면, 보험료를 어느 해에 냈는지에 따라 소득공제를 확인하는 방법도 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/npscatchuptax2026</p>
+
+<!-- 해시태그 -->
+<!-- 국민연금, 국민연금반환일시금, 반환일시금신청, 국민연금임의계속가입, 국민연금가입기간, 노령연금, 반환일시금반납, 국민연금공단 -->
