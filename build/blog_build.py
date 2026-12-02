@@ -2152,6 +2152,21 @@ POSTS = [
                   "병원비를 연말정산에 넣기 전에 보험금 등으로 보전받은 금액을 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+    {"file": "두루누리_사회보험료_지원조건_계산_2026",
+     "slug": "durunuri-insurance-support-2026",
+     "showThumbnail": True,
+     "category": "labor",
+     "categoryLabel": "근로 세금",
+     "date": "2026-12-02",
+     "readMin": 4,
+     "ctaHref": "https://insurancesupport.or.kr/cal_normal/calc_step1.php",
+     "ctaLabel": "두루누리 공식 근로자 계산기 열기",
+     "ctaHeading": "보험별 산정 기준으로 월 지원액을 확인하세요",
+     "ctaDescription": "근로자 수와 가입 이력부터 확인하고, 신고된 보험료 산정 기준을 적용하세요.",
+     "related": [["/blog/national-pension-contribution-rate-2027.html",
+                  "국민연금 기본 부담률이 2027년에 어떻게 바뀌는지 월 소득별로 비교하세요."]],
+     "relatedHeading": "함께 읽으면 좋은 글",
+     "customHtml": False},
 ]
 
 # ---------------------------------------------------------------------------
