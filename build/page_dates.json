@@ -250,7 +250,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cd6929ec71d7ee9f2c1505142887f7434533b329d2d3ff831e2228ffc366ca89",
+    "digest": "8edc9663e3e586ee3a3071162f09f5e9133ba2df80d9023dd043cb2bc5d8aff9",
     "modified": "2026-12-02",
     "published": "2026-05-05"
   },
@@ -303,6 +303,11 @@
     "digest": "b1b88fb1551b9b92007d38f381d47758ef258b125cb8c056fa704597466d305e",
     "modified": "2026-11-30",
     "published": "2026-11-30"
+  },
+  "blog/long-term-rental-insurance-history-2026.html": {
+    "digest": "5f0d35adf6bcc173693ddb163fc0e4366fd4b4eca4d505fcd9fbc1d0492bee79",
+    "modified": "2026-12-02",
+    "published": "2026-12-02"
   },
   "blog/long-term-repair-reserve-refund.html": {
     "digest": "f3bf5a734849e34640be123879a8b6e5808e3cb0ea80385cf3ca25a1cfc8ec5a",
@@ -790,7 +795,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "14dc3d41f06f50b83ad28bec0732ccc7dc5e7577f8fed036a75ae3f31a6d0b6c",
+    "digest": "b997952650351e22572d3c21895d542b212b6eb5c34f163c11955df6280718c7",
     "modified": "2026-12-02",
     "published": "2026-04-02"
   },
@@ -945,8 +950,8 @@
     "published": "2026-04-18"
   },
   "vehicle/buying.html": {
-    "digest": "5a4b9f6c490f286c930303bf3afa0057a7f30e7231c2857cd6657e6b89d93c41",
-    "modified": "2026-10-16",
+    "digest": "be008f6a8c0cb6ab6bdc591555aab50a3a015c0d232895b62cc2be23d6274dbd",
+    "modified": "2026-12-02",
     "published": "2026-04-18"
   },
   "vehicle/excise.html": {

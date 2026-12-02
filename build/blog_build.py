@@ -2197,6 +2197,23 @@ POSTS = [
                   "2026년 8월에 지급한 2025년 귀속 정기분의 계산과 감액 기준을 확인하세요."]],
      "relatedHeading": "함께 읽으면 좋은 글",
      "customHtml": False},
+
+    {
+        "file": "장기렌터카_자동차보험_경력인정_2026",
+        "slug": "long-term-rental-insurance-history-2026",
+        "showThumbnail": True,
+        "category": "vehicle",
+        "categoryLabel": "자동차",
+        "date": "2026-12-02",
+        "readMin": 4,
+        "ctaHref": "https://taxcalc.co.kr/vehicle/buying.html",
+        "ctaLabel": "자동차 구매 총비용 계산하기",
+        "ctaHeading": "내 차를 살 때 드는 초기 비용",
+        "ctaDescription": "취득세와 공채 등 등록 비용을 계산하고, 자동차보험료는 경력을 반영한 실제 견적을 확인하세요.",
+        "related": [["/blog/used-car-income-deduction.html", "중고차 구입가와 보험료·취득세를 구분해 소득공제에 반영하는 기준을 확인하세요."]],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "customHtml": False,
+    },
 ]
 
 # ---------------------------------------------------------------------------
