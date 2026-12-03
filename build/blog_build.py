@@ -2452,6 +2452,20 @@ POSTS = [
      'related': [('/blog/gohyang-donation-tax-credit.html', '고향사랑기부금 세액공제와 실제 부담액 비교')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '간이대지급금_임금체불_퇴직금_한도_2026',
+     'slug': 'simplified-wage-arrears-payment-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/severance.html',
+     'ctaLabel': '퇴직금 계산기 열기',
+     'ctaHeading': '퇴직급여는 별도로 계산하세요',
+     'ctaDescription': '근속기간과 평균임금을 기준으로 추정한 퇴직금입니다. 간이대지급금의 지급 한도는 체불액과 지급 대상 기간을 기준으로 따로 확인하세요.',
+     'related': [('/blog/severance-pay-guide.html', '퇴직금 평균임금 산식과 퇴직소득세 차이 확인하기')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -280,8 +280,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bfa19dc93b13fe021716a09264d544ff0486ce6e271aabd22543d74e80707a1b",
-    "modified": "2026-12-03",
+    "digest": "7b3aefe41c904fa5a17231a6c83ad7af3c5a4ff4b2719ade8c8e4f7953d9ef4a",
+    "modified": "2026-12-04",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -614,6 +614,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/simplified-wage-arrears-payment-2026.html": {
+    "digest": "bf100b970aaea10f2f7c37e4ae6acd07f8fb7415896b732779b63bf20a3d1b6e",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/sme-employee-income-tax-reduction.html": {
     "digest": "a19f5bf0ed3205b34bab58653a600d66679c792b78cbd1cc241a2fb013100e1d",
     "modified": "2026-11-10",
@@ -875,8 +880,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5ff4066a7544893be1a1cf1c80c7953ae1808b2107713838baaa841b9976a1ee",
-    "modified": "2026-12-03",
+    "digest": "36db2035e7ae70266527792424b001a67f43b48d658a0fae25aa083ae53b010c",
+    "modified": "2026-12-04",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

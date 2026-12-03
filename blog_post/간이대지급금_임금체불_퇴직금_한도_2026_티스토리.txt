@@ -1,0 +1,38 @@
+<!-- 티스토리 제목 -->
+<!-- 간이대지급금 신청, 퇴직 후 1년·확인서 6개월의 기준일 -->
+<p data-ke-size="size16">노동청에서 체불 확인서를 받았다면, 문서의 최초 발급일부터 확인하세요. 근로복지공단에 간이대지급금을 청구할 수 있는 6개월이 그날부터 시작합니다. 서류를 아직 받지 않았다면 퇴직일이 기준입니다. 확인서로 신청하려면 퇴직일 다음 날부터 1년 안에 임금체불 진정 등을 제기해야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/simplified-wage-arrears-payment-2026-tistory.webp" alt="퇴직 후 언제까지? 문구와 날짜를 표시한 탁상 달력, 청구서, 펜" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">퇴직일 다음 날부터 1년 안에 진정을 접수하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">노동포털에서 임금체불 진정을 접수하거나 관할 지방고용노동관서에 제출하세요. 근로계약서, 마지막 급여명세서, 통장 입금 내역을 모아 지급 예정일과 실제 지급액을 맞춰 보면 조사에 필요한 내용을 정리하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">사업장은 일반적으로 본인이 퇴직한 날까지 법 적용 대상 사업을 6개월 이상 운영했어야 합니다. 퇴직일이나 실제 사업주가 서류마다 다르게 적혀 있다면 조사 담당자에게 먼저 알려주세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">체불 확인서에서 용도와 금액을 살펴보세요</h2>
+<p data-ke-size="size16">조사로 체불액이 확인되면 <strong>체불 임금등·사업주 확인서</strong>를 요청하세요. 사본을 받았다면 <strong>대지급금 청구용</strong>인지, 최초 발급일이 언제인지, 임금과 퇴직급여가 각각 얼마로 적혔는지 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">교부받은 날과 최초 발급일이 다를 수 있습니다. 확인서를 재발급해도 청구 기한의 기준은 최초 발급일입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">확인서 최초 발급일부터 6개월 안에 공단에 청구하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">확인서와 지급청구서를 준비해 근로복지공단에 제출하세요. 온라인 청구는 고용·산재보험 토탈서비스에서 확인할 수 있습니다. 본인 명의 계좌 등 필요한 서류는 접수 화면이나 관할 공단에서 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">간이대지급금은 퇴직자의 체불 임금 등과 퇴직급여 각 700만 원, 합계 1,000만 원이 상한입니다. 공단은 지급 대상 기간과 실제 체불액을 심사합니다. 체불액과 지급액은 다를 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">확정판결 등으로 청구할 때는 기한이 다릅니다</h2>
+<p data-ke-size="size16">확정판결 등을 근거로 청구하는 경로는 퇴직일 다음 날부터 2년 안에 관련 소송 등을 제기하고, 판결 등이 확정된 날부터 1년 안에 공단에 청구합니다. 진정과 확인서로 진행하는 경우에는 앞서 살펴본 1년과 6개월을 적용하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아직 진정 전이라면 <strong>퇴직일</strong>, 이미 확인서를 받았다면 <strong>최초 발급일</strong>을 먼저 달력에 표시하세요. 진정과 확인서 문의는 고용노동부 1350, 지급청구 문의는 근로복지공단 1588-0075에서 할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/severance.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">밀린 퇴직금의 계산 기준 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">일부 퇴직금을 받았다면 IRP로 받는 원칙과 일반계좌로 받을 수 있는 예외를 확인해 보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/severanceirpexception2026</p>
+<!-- 해시태그 -->
+<!-- #간이대지급금 #간이대지급금신청 #간이대지급금한도 #퇴직금체불 #임금체불 #체불임금사업주확인서 -->
