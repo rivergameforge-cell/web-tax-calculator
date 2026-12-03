@@ -2424,6 +2424,20 @@ POSTS = [
      'related': [('/blog/minimum-wage-monthly-pay-2027.html', '2027년 최저시급과 주 40시간 기준 월급을 확인하세요.')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '전월세_전환율_법정상한_2026',
+     'slug': 'jeonse-monthly-rent-conversion-rate-2026',
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://adrhome.reb.or.kr/adrhome/reb/transfer/transferCalculatorForm.do',
+     'ctaLabel': '한국부동산원·LH 전월세 전환 계산기',
+     'ctaHeading': '변경 전후 보증금으로 월세 확인하기',
+     'ctaDescription': '계산기에서 변경 후 임대료를 선택하세요. 보증금만 전환한다면 인상률 적용을 해제하고, 전환 시점의 한국은행 기준금리를 확인해 입력합니다.',
+     'related': [('/blog/monthly-rent-tax-credit-8m-refund.html', '월세 세액공제 대상과 환급액 계산 예시')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

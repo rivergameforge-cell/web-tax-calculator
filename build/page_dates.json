@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "481258c24a660ff0e2862bdc93fad93115134d5b1b73f05f21ef004d42db9f01",
+    "digest": "807106a812d847008f1c5e51ccbf62bed6cb8ac26c4a0efa2025e49ba8eb7020",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -328,6 +328,11 @@
     "digest": "3cb6b5d75e9d47a53df57b04abdc036290892c46d0a7482093247e05953cd722",
     "modified": "2026-10-22",
     "published": "2026-10-13"
+  },
+  "blog/jeonse-monthly-rent-conversion-rate-2026.html": {
+    "digest": "9eb78d6e3874238fea522cab33bd99b375889b531ad0cff66c7415171822bc57",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/leasehold-registration-order-2026.html": {
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
@@ -865,7 +870,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b25857f275c747d17fa6236f9a5d89eca58b150a849911a1cc8efd8a8026fc20",
+    "digest": "8cf5f424d0420137bed4c3c6d3bc0a74de9c1862225c80179ced8e95b57be9b7",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
