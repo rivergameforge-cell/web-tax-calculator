@@ -2367,6 +2367,21 @@ POSTS = [
                   '기준소득월액에 적용하는 2026년과 2027년의 보험료율을 비교해 보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '보수외_소득월액보험료_직장가입자_건강보험료_계산_2026',
+     'slug': 'non-payroll-health-insurance-premium-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.nhis.or.kr/nhis/minwon/wbhapa01000m01.do?articleNo=10946867&mode=view',
+     'ctaLabel': '건강보험공단 소득 조정·정산 안내',
+     'ctaHeading': '소득이 달라졌다면 조정·정산 요건을 확인하세요',
+     'ctaDescription': '공단 안내에서 소득 변동 시 신청 대상, 필요한 증빙과 사후 정산 방법을 확인합니다.',
+     'related': [['/blog/long-term-care-insurance-rate-2027.html',
+                  '급여에서 공제되는 건강보험료와 장기요양보험료의 계산 기준을 확인합니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

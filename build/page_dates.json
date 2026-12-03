@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6e08f5c1cca836c4298b13fa668e764be5b68b215b8c5f0e5a2da4d349e461cd",
+    "digest": "4ab9c8de9da8fbbf15655d789f615a129819806c0cc087ee51c56847e965388e",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -428,6 +428,11 @@
     "digest": "3a8f69c018fc41e820e9f5d721640e54b0e6550378a40dd29233143aca1d00cc",
     "modified": "2026-12-01",
     "published": "2026-12-01"
+  },
+  "blog/non-payroll-health-insurance-premium-2026.html": {
+    "digest": "9f5eec1b66884e92e74eea247125bc09bd38e400076eec387f60815c5b9b096e",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/november-health-insurance-after-closure.html": {
     "digest": "1213baa50aad1ea6f42b61a8af7dfdd073aee2f59b98b8a26074fbd7b51d0322",
@@ -845,7 +850,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "44785452884106b6deb09436a480feffe4caa6d4b358ffc83a6a0e70b25e840c",
+    "digest": "ff2917dc070ab3f2d218d4e77427c7c68af4e556089b02d406b5e33770b2c205",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
