@@ -1,0 +1,36 @@
+<!-- 티스토리 제목 -->
+<!-- 2주택 간주임대료, 전세보증금이 딱 12억 원이면? -->
+
+<p data-ke-size="size16">전세를 준 두 집의 기준시가가 각각 12억 원을 넘더라도, 두 집의 보증금 합계가 정확히 12억 원이면 2026년 고가 2주택 간주임대료의 보증금 요건을 충족하지 않습니다. 합계가 12억 5천만 원이라면 판단이 달라집니다. 계약서의 보증금을 더하기 전에 각 집의 기준시가부터 확인하세요.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/housing-deemed-rent-deposit-2026-tistory.webp" alt="임대차계약서 위에 두 집 열쇠를 든 손과 고가주택 2채 전세금 12억 원이라는 문구" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">고가 2주택인지 집별 기준시가를 먼저 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">두 채를 보유한 경우에는 <strong>2026년 기준시가가 두 집 모두 12억 원을 넘는지</strong> 확인합니다. 한 집이 15억 원이고 다른 집이 정확히 12억 원이면, 두 집의 전세보증금이 많더라도 이 2주택 요건을 충족하지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">매매 시세나 두 집의 기준시가 합계를 대입하면 결과가 달라질 수 있습니다. 아파트라면 해당 연도 공동주택가격 등 신고에 쓰는 기준시가를 집별로 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">전세보증금 합계가 12억 원을 넘는지 확인하세요</h2>
+<p data-ke-size="size16">기준시가가 각각 15억 원과 13억 원인 두 집을 같은 조건으로 전세 준다고 가정해 보세요.<br />A와 B의 보증금이 각각 6억 원이면 합계 <strong>12억 원</strong>으로, 보증금 요건을 충족하지 않습니다.<br />한 집 보증금이 6억 5천만 원이면 합계 <strong>12억 5천만 원</strong>으로, 보증금 요건을 충족합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">두 번째 경우에는 보증금을 기준으로 계산한 간주임대료를 주택임대 수입에 반영합니다. 12억 원은 대상이 되는지 보는 문턱이고, 계산할 때 빼는 금액은 3억 원입니다. 월세가 있거나 부부 합산 주택이 세 채 이상이라면 해당 과세 기준을 따로 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">계약을 갱신했다면 보증금이 바뀐 날짜를 적어 두세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">원래 계약서와 갱신계약서에서 금액을 확인하고 실제로 보증금을 받거나 돌려준 날짜를 정리하세요. 보증금이 연중 바뀌면 한 해 모두 같은 돈을 보유한 것으로 계산하지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">보증금이 딱 12억 원이라면 우선 부부 합산 주택 수와 두 집의 2026년 기준시가를 확인하세요. 두 집 모두 기준시가 12억 원 초과이고 해당 보증금 합계까지 12억 원을 넘는다면, 임대 기간과 보증금 변동 내역을 모아 주택임대소득 신고에 반영할 금액을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">종합과세로 신고하는 경우에는 간주임대료를 반영한 임대수입에서 필요경비를 차감한 소득금액과 다른 종합소득을 합산해 예상세액을 확인할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/comprehensive.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">종합과세 예상세액 확인하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">전세를 준 집의 매도도 계획 중이라면, 상생임대 특례를 적용할 때 확인할 계약 체결일과 양도기한을 별도로 살펴보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/cooperativerent2026</p>
+
+<!-- 해시태그
+#간주임대료 #간주임대료계산 #2주택간주임대료 #주택임대소득 #전세보증금 #고가주택 #기준시가 #종합소득세
+-->

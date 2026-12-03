@@ -2307,6 +2307,21 @@ POSTS = [
      'related': [['/blog/december-vehicle-tax-payment-2026.html', '12월분 고지와 납부 조회에서 이미 낸 세금의 기간을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '주택_간주임대료_계산_고가_2주택_2026',
+     'slug': 'housing-deemed-rent-deposit-2026',
+     'showThumbnail': True,
+     'category': 'real-estate',
+     'categoryLabel': '부동산 세금',
+     'date': '2026-12-03',
+     'readMin': 5,
+     'ctaHref': 'https://taxcalc.co.kr/#income/comprehensive',
+     'ctaLabel': '종합과세 예상세액 계산하기',
+     'ctaHeading': '임대소득을 종합과세하는 경우의 세액을 확인하세요',
+     'ctaDescription': '간주임대료는 총수입금액에 더합니다. 임대수입에서 필요경비를 차감한 사업소득금액을 구한 뒤 다른 종합소득과의 합산 결과를 확인하세요.',
+     'related': [['/blog/cooperative-rental-home-sale-deadline-2026.html',
+                  '임대한 주택을 팔 계획이라면 상생임대 특례의 계약 체결일과 양도기한을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
