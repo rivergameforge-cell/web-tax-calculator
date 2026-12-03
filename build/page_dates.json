@@ -280,9 +280,14 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "baf900bec39bc8b9c0ccc0b4b3c327cda60f38fc6219a62f99ebb90a111d6709",
+    "digest": "44dcf0cd99147ab02a2cc4f3c76d86ab96a962e2a679b4ed4341c11660102e61",
     "modified": "2026-12-03",
     "published": "2026-05-05"
+  },
+  "blog/inheritance-asset-lookup-deadline-2026.html": {
+    "digest": "3399322fd276f545d3b81a9b64b20585ff2a795343fc3648d528ff2ed816a91c",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/inheritance-tax-guide.html": {
     "digest": "2ce90510553a1de758903d2410fa8d23ff9e58ab2939c36adfc9c04e7f3da4e5",
@@ -855,7 +860,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1bf1da59aa7e5c2e11ac3126e6aafae9e1cc7aa69ba3d978df1f06e863a510a9",
+    "digest": "6cfcbc5888787579a23f73dfc816aaeb0522dcdf80e226cf5a53fca2890c87c3",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },

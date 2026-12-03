@@ -2396,6 +2396,20 @@ POSTS = [
      'related': [('/blog/jeonse-guarantee-fee-support-2026.html', '전세보증금 반환보증 보증료 지원 2026')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '안심상속_원스톱_신청기한_2026',
+     'slug': 'inheritance-asset-lookup-deadline-2026',
+     'category': 'inherit',
+     'categoryLabel': '상속·증여',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&tp_seq=01',
+     'ctaLabel': '정부24에서 안심상속 신청 안내 보기',
+     'ctaHeading': '조회 대상과 접수 방법 확인하기',
+     'ctaDescription': '정부24에서 온라인과 방문 접수 자격을 확인하고 필요한 서류를 준비하세요.',
+     'related': [('/blog/inherited-home-acquisition-tax-2026.html', '상속주택 취득세율과 신고기한을 확인하세요.')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
