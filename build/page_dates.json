@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4ab9c8de9da8fbbf15655d789f615a129819806c0cc087ee51c56847e965388e",
+    "digest": "baf900bec39bc8b9c0ccc0b4b3c327cda60f38fc6219a62f99ebb90a111d6709",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -323,6 +323,11 @@
     "digest": "3cb6b5d75e9d47a53df57b04abdc036290892c46d0a7482093247e05953cd722",
     "modified": "2026-10-22",
     "published": "2026-10-13"
+  },
+  "blog/leasehold-registration-order-2026.html": {
+    "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/livelihood-benefit-eligibility-2027.html": {
     "digest": "8b868e6d78cf0fb5b5beeb146409471e6019b301fdc6ac90b4435f785b431f9a",
@@ -850,7 +855,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ff2917dc070ab3f2d218d4e77427c7c68af4e556089b02d406b5e33770b2c205",
+    "digest": "1bf1da59aa7e5c2e11ac3126e6aafae9e1cc7aa69ba3d978df1f06e863a510a9",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },

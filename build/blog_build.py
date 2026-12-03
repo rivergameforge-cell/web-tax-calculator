@@ -2382,6 +2382,20 @@ POSTS = [
                   '급여에서 공제되는 건강보험료와 장기요양보험료의 계산 기준을 확인합니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '임차권등기명령_비용_2026',
+     'slug': 'leasehold-registration-order-2026',
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://ecfs.scourt.go.kr/psp/index.on',
+     'ctaLabel': '법원 전자소송 포털 열기',
+     'ctaHeading': '신청할 사건의 납부 금액 확인하기',
+     'ctaDescription': '전자소송 포털의 신청 단계에서 인지액, 송달료, 등기신청수수료를 확인할 수 있습니다.',
+     'related': [('/blog/jeonse-guarantee-fee-support-2026.html', '전세보증금 반환보증 보증료 지원 2026')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
