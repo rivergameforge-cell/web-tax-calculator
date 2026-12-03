@@ -2410,6 +2410,20 @@ POSTS = [
      'related': [('/blog/inherited-home-acquisition-tax-2026.html', '상속주택 취득세율과 신고기한을 확인하세요.')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '휴업수당_평균임금_70퍼센트_2026',
+     'slug': 'shutdown-allowance-average-wage-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://1350.moel.go.kr/home/hp/data/faqView.do?faq_idx=1000000815',
+     'ctaLabel': '고용노동부 휴업수당 안내 보기',
+     'ctaHeading': '일부만 쉬었다면 근무시간도 확인하세요',
+     'ctaDescription': '고용노동부 안내에서 평소 근무시간과 실제 근무시간이 다를 때 휴업수당이 적용되는 경우를 확인할 수 있습니다.',
+     'related': [('/blog/minimum-wage-monthly-pay-2027.html', '2027년 최저시급과 주 40시간 기준 월급을 확인하세요.')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "44dcf0cd99147ab02a2cc4f3c76d86ab96a962e2a679b4ed4341c11660102e61",
+    "digest": "481258c24a660ff0e2862bdc93fad93115134d5b1b73f05f21ef004d42db9f01",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -599,6 +599,11 @@
     "modified": "2026-10-22",
     "published": "2026-05-05"
   },
+  "blog/shutdown-allowance-average-wage-2026.html": {
+    "digest": "38703cf54957673630e286f15d4230b55999c414c79be34198b8888b4c62d14c",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/sme-employee-income-tax-reduction.html": {
     "digest": "a19f5bf0ed3205b34bab58653a600d66679c792b78cbd1cc241a2fb013100e1d",
     "modified": "2026-11-10",
@@ -860,7 +865,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6cfcbc5888787579a23f73dfc816aaeb0522dcdf80e226cf5a53fca2890c87c3",
+    "digest": "b25857f275c747d17fa6236f9a5d89eca58b150a849911a1cc8efd8a8026fc20",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
