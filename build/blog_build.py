@@ -2293,6 +2293,20 @@ POSTS = [
      'related': [['/blog/mid-year-resignation-tax-settlement.html', '연중에 퇴사하거나 이직했다면 근무지별 영수증을 합산하는 순서를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '장애인_자동차세_면제_공동명의_세대분리_2026',
+     'slug': 'disabled-vehicle-tax-exemption-2026',
+     'showThumbnail': True,
+     'category': 'vehicle',
+     'categoryLabel': '자동차 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'ctaHref': 'https://taxcalc.co.kr/#vehicle/vehicle-tax',
+     'ctaLabel': '감면 전 자동차세 계산하기',
+     'ctaHeading': '차량의 표시 배기량으로 일반 세액을 확인하세요',
+     'ctaDescription': '배기량과 최초등록연도를 입력하면 감면 전 일반 자동차세를 추정할 수 있습니다. 감면 적용 기간과 실제 고지액은 관할 세무부서에서 확인하세요.',
+     'related': [['/blog/december-vehicle-tax-payment-2026.html', '12월분 고지와 납부 조회에서 이미 낸 세금의 기간을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

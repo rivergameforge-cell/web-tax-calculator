@@ -94,6 +94,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/disabled-vehicle-tax-exemption-2026.html": {
+    "digest": "05ec724d86140ff6cf5eaed7fb6595ccea51a00e6748caa6d880670c13d1eefc",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/dividend-health-insurance-dependent.html": {
     "digest": "aa3b1c4487d49af47b6f0dc27c8c32c9f70b0ca0059ccd3ba50089af9228ec27",
     "modified": "2026-10-25",
@@ -260,7 +265,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "93d311a5fa7cfc2bfcbe5e1f2d5f5b3403b495163dcf499196290facf689bbfd",
+    "digest": "2cf851bd4d097f98248fd452a95c61dcdd8e1c8cedafbef611501cdc1a86c64f",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -820,7 +825,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3ae996fe237fd1d1ed5f5c15bba9d82d49fe40cc480b863fa70bfc7f1f475584",
+    "digest": "e06d64257e6238d0f8e234fd7af972b41f39d295ec8146c4828e1a0ffa6c3d28",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
@@ -995,8 +1000,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "788e03edb174e20e67049985d0ffe79a4a48315019a5c1456688280677ee6935",
-    "modified": "2026-12-01",
+    "digest": "99cd67d3ee6dc3b3e7e17e02846bb92108366dc1f6ce9a25261e45dbf3e50adc",
+    "modified": "2026-12-03",
     "published": "2026-04-18"
   }
 }
