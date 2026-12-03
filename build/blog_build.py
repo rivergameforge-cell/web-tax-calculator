@@ -2438,6 +2438,20 @@ POSTS = [
      'related': [('/blog/monthly-rent-tax-credit-8m-refund.html', '월세 세액공제 대상과 환급액 계산 예시')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '정치후원금_세액공제_10만원_2026',
+     'slug': 'political-donation-tax-credit-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040',
+     'ctaLabel': '국세청 기부금 세액공제 안내 확인하기',
+     'ctaHeading': '기부금 유형별 공제 요건 확인하기',
+     'ctaDescription': '국세청 안내에서 정치자금기부금의 공제율, 공제 가능한 기부자와 이월 적용 여부를 확인하세요.',
+     'related': [('/blog/gohyang-donation-tax-credit.html', '고향사랑기부금 세액공제와 실제 부담액 비교')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

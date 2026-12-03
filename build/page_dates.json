@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "807106a812d847008f1c5e51ccbf62bed6cb8ac26c4a0efa2025e49ba8eb7020",
+    "digest": "bfa19dc93b13fe021716a09264d544ff0486ce6e271aabd22543d74e80707a1b",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -528,6 +528,11 @@
     "digest": "7ee3d08a0f81ab591e49ddbab7333e4e706b3e29943675c337af9c78de3dc116",
     "modified": "2026-11-18",
     "published": "2026-11-18"
+  },
+  "blog/political-donation-tax-credit-2026.html": {
+    "digest": "f13aeddaef96eb762659ca372e040a0f1d76f13682d61d1b350d9ebe284b28de",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/postpartum-care-tax-credit-2026.html": {
     "digest": "9d5a1b834920e71bcc1230f701fe1836749d6ce09ad03adeae5b168a27793b79",
@@ -870,7 +875,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8cf5f424d0420137bed4c3c6d3bc0a74de9c1862225c80179ced8e95b57be9b7",
+    "digest": "5ff4066a7544893be1a1cf1c80c7953ae1808b2107713838baaa841b9976a1ee",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
