@@ -2337,6 +2337,21 @@ POSTS = [
                   '출국납부금과 별개로, 면세점 물품을 가지고 귀국할 때 확인할 면세 범위와 자진신고를 다룹니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '투잡_연말정산_이중근로소득_합산_5월신고_2026',
+     'slug': 'dual-job-tax-settlement-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-03',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '근로소득세·연말정산 계산기 열기',
+     'ctaHeading': '두 급여를 합친 총급여로 정산액을 추정하세요',
+     'ctaDescription': '비과세를 제외한 합산 총급여와 기납부세액을 입력해 예상 정산액을 확인하세요. 실제 신고는 합산 영수증과 공제 증빙을 기준으로 합니다.',
+     'related': [['/blog/mid-year-resignation-tax-settlement.html',
+                  '같은 해 직장을 옮겼다면 퇴사 때 정산한 세액과 종전 근무지 자료를 확인하는 방법도 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -144,6 +144,11 @@
     "modified": "2026-11-10",
     "published": "2026-10-26"
   },
+  "blog/dual-job-tax-settlement-2026.html": {
+    "digest": "f925070187557f0aaa519f43bce2e697cbbde240f8a89bf7e00f378beb286c92",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/durunuri-insurance-support-2026.html": {
     "digest": "1d6d725daae213a91d6c898e1180d519a0fdf330d9bccb62cc388c810921b194",
     "modified": "2026-12-02",
@@ -275,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "82028941fbe1ccd1dbf1090c7b13566ab0896196fda686ce85d4d5370d24ea9e",
+    "digest": "8962d4c1224f2b90472eabfece49c28a6a23d93aae70e1baa1648afd0bc5ab95",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -835,7 +840,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "21e086c1c4ad706aa50c7b5395c83754ff7e0d0025d9fadc7549099f589d4fe2",
+    "digest": "52e237e88a3e0d7906ab99c0a84a39b26eea240c114d4fb6c3988fe30652ecd9",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
