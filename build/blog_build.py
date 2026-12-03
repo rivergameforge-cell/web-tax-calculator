@@ -2352,6 +2352,21 @@ POSTS = [
                   '같은 해 직장을 옮겼다면 퇴사 때 정산한 세액과 종전 근무지 자료를 확인하는 방법도 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국민연금_지역가입자_보험료_50퍼센트_지원_2026',
+     'slug': 'regional-pension-premium-support-2026',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M5.do?menuId=MN26000006',
+     'ctaLabel': '국민연금공단 지원 신청 안내 확인',
+     'ctaHeading': '공단에서 신청 자격과 적용 시작월을 확인하세요',
+     'ctaDescription': '국민연금 전자민원에서 지역가입자 보험료 지원 서비스를 확인할 수 있습니다. 공단은 신청 내용과 재산·소득 요건을 심사합니다.',
+     'related': [['/blog/national-pension-contribution-rate-2027.html',
+                  '기준소득월액에 적용하는 2026년과 2027년의 보험료율을 비교해 보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

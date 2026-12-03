@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8962d4c1224f2b90472eabfece49c28a6a23d93aae70e1baa1648afd0bc5ab95",
+    "digest": "6e08f5c1cca836c4298b13fa668e764be5b68b215b8c5f0e5a2da4d349e461cd",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -533,6 +533,11 @@
     "digest": "1538fa2010506fd4136e36e8fabb5101474ec3b12b34581aae58157ed0e011bf",
     "modified": "2026-11-12",
     "published": "2026-11-12"
+  },
+  "blog/regional-pension-premium-support-2026.html": {
+    "digest": "a6b2daf79c00a3ce1755ce183dd5074bbc1abcb330f02ee4f82022686f505e0d",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
   },
   "blog/resident-tax-august-guide.html": {
     "digest": "464412066fba56bd0677affc0f8f001a9efb08afc91b99b9c44769cbcb3f4002",
@@ -840,7 +845,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "52e237e88a3e0d7906ab99c0a84a39b26eea240c114d4fb6c3988fe30652ecd9",
+    "digest": "44785452884106b6deb09436a480feffe4caa6d4b358ffc83a6a0e70b25e840c",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },
