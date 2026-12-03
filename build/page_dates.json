@@ -89,6 +89,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/departure-fee-refund-2026.html": {
+    "digest": "a028e56ecee33299fd2925290cb47412cabad798062ee0d44b18b55c56f59dea",
+    "modified": "2026-12-03",
+    "published": "2026-12-03"
+  },
   "blog/deposit-insurance-limit-interest-2026.html": {
     "digest": "0e9232ca076dbb6311a92a48619265fd23de4a468a81aa4fa6aef9a8c5aefa82",
     "modified": "2026-12-02",
@@ -270,7 +275,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c4dc88ac9d715a826f2fbd414a9b9b213f7d82d126da1399ed56f71adc943179",
+    "digest": "82028941fbe1ccd1dbf1090c7b13566ab0896196fda686ce85d4d5370d24ea9e",
     "modified": "2026-12-03",
     "published": "2026-05-05"
   },
@@ -830,7 +835,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f7f3fd16836f151bdcf5b4fe28e7c0a7f8fe8cd35596fa5397229df1ba47cfff",
+    "digest": "21e086c1c4ad706aa50c7b5395c83754ff7e0d0025d9fadc7549099f589d4fe2",
     "modified": "2026-12-03",
     "published": "2026-04-02"
   },

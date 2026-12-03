@@ -2322,6 +2322,21 @@ POSTS = [
                   '임대한 주택을 팔 계획이라면 상생임대 특례의 계약 체결일과 양도기한을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '출국납부금_국제질병퇴치기금_환급_1000원_2026',
+     'slug': 'departure-fee-refund-2026',
+     'category': 'other',
+     'categoryLabel': '기타 세금',
+     'date': '2026-12-03',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://mofa.tour-refund.kr/ko',
+     'ctaLabel': '국제질병퇴치기금 환급 확인하기',
+     'ctaHeading': '두 날짜를 확인했다면 공식 메뉴를 이용하세요',
+     'ctaDescription': '국제질병퇴치기금 메뉴에서 본인인증으로 환급 대상과 신청 이력을 확인할 수 있습니다.',
+     'related': [['/blog/duty-free-bag-arrival-tax.html',
+                  '출국납부금과 별개로, 면세점 물품을 가지고 귀국할 때 확인할 면세 범위와 자진신고를 다룹니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

@@ -1,0 +1,36 @@
+<!-- 티스토리 제목 -->
+<!-- 출국납부금 환급 신청, 3,000원 받았어도 1,000원 더 받을까? -->
+
+<p data-ke-size="size16">2024년 6월에 발권한 항공권으로 2025년 1월에 출국해 관광진흥개발기금 3,000원을 받았다고 가정해 볼게요. 국제질병퇴치기금 1,000원도 냈고 아직 그 금액을 환급받지 않았다면, 날짜와 나이 요건을 확인해 별도로 신청할 수 있습니다. 환급 내역에서 어느 기금의 돈을 받았는지 먼저 확인하세요.</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/departure-fee-refund-2026-tistory.webp" alt="여행가방 옆 항공권을 든 손과 출국납부금 환급 3,000원 받았다면이라는 문구" width="1080" height="1080" /></figure>
+<h2 data-ke-size="size26">3,000원을 돌려받은 메뉴와 1,000원을 조회할 메뉴를 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">‘출국납부금 환급서비스’ 첫 화면에는 <strong>관광진흥개발기금</strong>과 <strong>국제질병퇴치기금</strong>이 나뉘어 있습니다. 만 12세 이상 여객이 관광기금에서 받은 3,000원은 2024년 7월 출국납부금 인하에 따른 차액입니다. 외교부가 환급하는 1,000원은 2025년부터 폐지된 국제질병퇴치기금의 과납분입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 2024년 6월 20일에 발권해 2025년 1월 15일에 실제 출국한 성인이 당시 두 기금을 모두 냈다면 두 날짜 요건을 충족합니다. 반대로 2024년 8월에 발권하고 2025년 1월 15일에 출국했다면 국제질병퇴치기금 쪽 날짜 요건을 확인할 수 있지만, 관광기금의 7월 인하분 과납 사례에는 해당하지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">전자항공권과 실제 출국 기록을 먼저 찾으세요</h2>
+<p data-ke-size="size16">이메일이나 항공사 앱에서 전자항공권의 <strong>발권일</strong>을 확인합니다. 예약만 한 날이나 카드 승인일보다 발권이 완료된 날을 봐야 합니다. 비행 날짜를 바꾼 적이 있다면 항공사 내역이나 출입국 사실증명으로 <strong>실제로 출국한 날</strong>을 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">국제질병퇴치기금은 2025년 1월 1일 전 발권 후 그날부터 출국한 만 2세 이상 여객의 과납금이 대상입니다. 이 메뉴의 신청 기한은 <strong>출국일부터 5년 이내</strong>입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">같은 기금을 이미 신청했는지 조회하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">검색할 때 ‘출국세 환급’으로 찾아도 두 기금이 함께 나올 수 있습니다. 공식 서비스에 들어가 <strong>국제질병퇴치기금 환급</strong>을 선택하고 신청내역을 확인하세요. 해당 항목을 아직 신청하지 않았다면 본인인증을 거쳐 진행하고, 자녀분은 서비스의 미성년 자녀 추가 신청 안내를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">3,000원을 이미 받았다면 그 입금 내역의 기금 이름부터 확인하세요. 관광기금 환급이었다면 전자항공권에서 발권일과 실제 출국일을 대조한 뒤, 국제질병퇴치기금 메뉴에서 1,000원 과납 여부와 접수 상태를 확인하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">별도로 해외에서 주문한 물건을 택배로 받는다면 수입 관세·부가세 예상액도 확인할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/customs.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">해외직구 택배 관세·부가세 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">면세점에서 산 물건을 직접 들고 한국에 들어왔다면, 귀국 때의 면세 범위와 자진신고 계산은 아래 글을 참고하세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/dutyfreebagtax2026</p>
+
+<!-- 해시태그
+#출국납부금환급 #출국납부금환급신청 #국제질병퇴치기금환급 #관광진흥개발기금환급 #출국세환급 #항공권발권일 #해외여행 #출국납부금
+-->
