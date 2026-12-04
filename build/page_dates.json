@@ -280,7 +280,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7b3aefe41c904fa5a17231a6c83ad7af3c5a4ff4b2719ade8c8e4f7953d9ef4a",
+    "digest": "c7e42bd684b0aa035f31cc03d7d234ccc3462f49534d90307e7b3e73a941b9e1",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -393,6 +393,11 @@
     "digest": "9d701c5995c574597c466ecd72d32cc7b82c90ab6aaa0847e4b14a17dfae4230",
     "modified": "2026-11-30",
     "published": "2026-11-30"
+  },
+  "blog/monthly-rent-cash-receipt-deduction-2026.html": {
+    "digest": "e1bc7045c24a267d3aa7ae1bee7be7ec18681429a0b96f35be030972c9e8fa4c",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
   },
   "blog/monthly-rent-tax-credit-8m-refund.html": {
     "digest": "de3a62575457117edea5ea7ec379aeda62ccea0e445b8f60ccf44715b4d95c37",
@@ -880,7 +885,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "36db2035e7ae70266527792424b001a67f43b48d658a0fae25aa083ae53b010c",
+    "digest": "6c3e880f91f0837007d50cbba2f43919df47fecb03ec26d8a81e560d0ab0a335",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

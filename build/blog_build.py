@@ -2466,6 +2466,20 @@ POSTS = [
      'related': [('/blog/severance-pay-guide.html', '퇴직금 평균임금 산식과 퇴직소득세 차이 확인하기')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '월세_현금영수증_소득공제_신청_2026',
+     'slug': 'monthly-rent-cash-receipt-deduction-2026',
+     'category': 'labor',
+     'categoryLabel': '연말정산',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/rent-credit.html',
+     'ctaLabel': '월세 세액공제 계산기 열기',
+     'ctaHeading': '월세 세액공제 대상도 확인하세요',
+     'ctaDescription': '월세 세액공제의 요건과 추정 공제액을 먼저 확인하세요. 같은 월세에 적용할 공제는 한 가지입니다.',
+     'related': [('/blog/credit-card-deduction-25-percent.html', '신용카드 등 소득공제의 25% 계산 기준과 다른 지출 항목 살펴보기')],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
