@@ -285,7 +285,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d6ce0741eaf3be4d98d747deada600d396dae1f5be9eb044160e4bf1125c7ab6",
+    "digest": "fb52618dca388bb78df13df74fdf8f31d921c0b6f03a52c99b16f3cfa2a71edf",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -418,6 +418,11 @@
     "digest": "7a71e2f84204b00d668e21719b3c0e593781437366e0f19665e37d52c1e3b8d8",
     "modified": "2026-10-22",
     "published": "2026-10-11"
+  },
+  "blog/national-health-checkup-extension-2026.html": {
+    "digest": "8c6412df9cceb6d38b21bb379444f1a16cf2f861dca7bf63e59ea9563c60f7b1",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
   },
   "blog/national-pension-catchup-tax-deduction.html": {
     "digest": "f646c2f080c0e4edf15500c0bb61dfa808833451f4946cdc28a2a23f7de45a7f",
@@ -890,7 +895,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0a12f5022d2f4606b29c6bcc9f697164c1032e97fac2931d4e5d1c1d2a2088af",
+    "digest": "36553eb6e434aecc55872fb2626d76289595add98ed6c2f93ab3d39f65073ea0",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

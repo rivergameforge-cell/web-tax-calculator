@@ -2495,6 +2495,21 @@ POSTS = [
                   '한 해 두 곳에서 급여를 받았다면 회사별 원천징수영수증과 근로소득 합산 방법을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국가건강검진_기간_연장_전년도_미수검_2026',
+     'slug': 'national-health-checkup-extension-2026',
+     'category': 'other',
+     'categoryLabel': '생활 정보',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.nhis.or.kr/nhis/healthin/retrieveHealthinCheckUpTargetPerson.do',
+     'ctaLabel': '국민건강보험 건강검진 대상조회',
+     'ctaHeading': '공단 화면에서 내 검진 대상과 항목을 확인하세요',
+     'ctaDescription': '개인 인증 후 일반건강검진 대상 여부를 확인하세요. 전년도 미수검으로 신청했다면 검진기관 예약 전에 대상에 반영됐는지 살펴보세요.',
+     'related': [['/blog/health-insurance-out-of-pocket-cap-2026.html',
+                  '일반검진과 별도로 납부한 진료비는 본인부담상한제에서 환급 대상이 되는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
