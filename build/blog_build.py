@@ -2645,6 +2645,21 @@ POSTS = [
                   '자녀의 대학 학부 등록금은 900만 원 한도와 장학금 차감 기준을 따로 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '종교단체_기부금_세액공제_한도_교회_헌금_영수증_2026',
+     'slug': 'religious-donation-tax-credit-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '공제 대상 기부금으로 예상 세액 계산',
+     'ctaHeading': '한도 안에 들어온 기부금을 넣어 보세요',
+     'ctaDescription': '계산기 기부금 칸에는 종교단체 한도를 적용한 공제 대상 금액을 넣고 예상 소득세를 비교하세요. 유형별 한도는 이 글의 기준으로 먼저 계산합니다.',
+     'related': [['/blog/donation-tax-credit-carryforward-2026.html',
+                  '올해 공제받지 못한 기부금을 이월할 수 있는 기간과 잔액 확인 방법을 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

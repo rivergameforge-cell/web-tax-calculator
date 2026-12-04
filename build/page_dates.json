@@ -310,7 +310,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cc80ddba067e9733a7cc7d8be50d67e434a2bf884fb6cfff3b12acdfad7ecf7b",
+    "digest": "5acd146c75eed603efcdee7d5e9c287dad4c994d7ec577ec5eb429a078fc956b",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -613,6 +613,11 @@
     "digest": "a6b2daf79c00a3ce1755ce183dd5074bbc1abcb330f02ee4f82022686f505e0d",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/religious-donation-tax-credit-2026.html": {
+    "digest": "dd0e0fd700cd9cf195f6dc6f750b28194d09976c872b45cf67ff31bfdb5bfbed",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
   },
   "blog/resident-tax-august-guide.html": {
     "digest": "464412066fba56bd0677affc0f8f001a9efb08afc91b99b9c44769cbcb3f4002",
@@ -940,7 +945,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3cfe327be7339b7769bafa6ea8dce9a4625da1eae451c1e03a20084d8ea14854",
+    "digest": "3f7f4038496d6f336d14f41ce073684ef4fddc69505265261b21327b15c65da4",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
