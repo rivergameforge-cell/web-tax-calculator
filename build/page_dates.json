@@ -300,7 +300,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a4068fa99a418820f1877fc938be2ac89e7427b4381c5b5ef5d7e2b1f88ff4f6",
+    "digest": "5e6b0bb102564ed45d44cf226b4af782c52961a7d94233a0bd9742e4f079a373",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -353,6 +353,11 @@
     "digest": "9eb78d6e3874238fea522cab33bd99b375889b531ad0cff66c7415171822bc57",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/kepco-energy-cashback-december-2026.html": {
+    "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
   },
   "blog/leasehold-registration-order-2026.html": {
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
@@ -915,7 +920,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "06212b85f3347ac45ac2c82a040097735c496f501cf657586637ab9c06653015",
+    "digest": "ed90784239a23cf6da7d489445e2a36a55932de5fe77e5950f42323ec19435da",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

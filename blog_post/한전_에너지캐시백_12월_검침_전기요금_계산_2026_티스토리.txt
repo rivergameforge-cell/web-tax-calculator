@@ -1,0 +1,35 @@
+<!-- 티스토리 제목 -->
+<!-- 한전 에너지캐시백, 12월 전기를 2% 줄여도 받을까? -->
+<p data-ke-size="size16">평소처럼 전기요금 고지서를 보다가 12월 사용량이 2% 줄었다는 걸 확인했다면 받을 수 있을까요? 한전 에너지캐시백에 가입한 가구가 직전 2년간 12월 검침분 평균보다 2% 줄였다면, 2026년 12월 검침분의 한시 기준을 충족합니다. 예를 들어 평균 250kWh에서 245kWh로 줄인 경우, 절감량 5kWh에 30원을 곱한 150원이 다음 달 전기요금에서 빠집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/kepco-energy-cashback-december-2026-tistory.webp" alt="전기 2% 절약, 받을 수 있을까 문구와 집 안 조명 스위치를 끄는 손" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">고지서에 적힌 12월 사용기간부터 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">고지서의 <b>사용기간</b>을 먼저 찾으세요. 매월 15일이 검침일인 집을 예로 들면, 12월 검침분에는 11월 15일부터 12월 14일까지 쓴 전기가 들어갑니다. 12월 15일 이후 사용량은 다음 검침분을 확인하면 됩니다.</p>
+<p data-ke-size="size16">지난달보다 덜 썼는지도 참고할 수 있지만, 캐시백 계산에 쓰는 비교값은 <b>직전 2년의 12월 검침분 평균 사용량</b>입니다. 고지서의 청구액보다 사용량(kWh)을 보세요. 이번 겨울에 전기장판을 쓰기 시작했거나 난방 방식이 바뀐 경우에도 같은 기준으로 비교합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">이미 신청한 집과 아직 신청하지 않은 집</h2>
+<p data-ke-size="size16">현재 주소로 이미 참여 중이라면 한시 지원을 다시 신청할 필요가 없습니다. 지금까지 전기를 줄였지만 참여 신청이 처음이라면, 한전ON에서 주택용 에너지캐시백을 찾아 해당 주소의 참여 여부와 최초 적용 검침분을 확인하세요.</p>
+<p data-ke-size="size16">신청일이 속한 요금월분부터 캐시백을 산정합니다. 예를 들어 매월 15일 검침하는 집에서 12월 14일에 신청하면 신청일이 12월 검침분 사용기간에 들어갑니다. 12월 15일에 신청하면 다음 검침분을 확인하세요.</p>
+<p data-ke-size="size16">전기세를 관리비로 내는 아파트라면 관리비 명세서에서 사용기간과 세대 사용량을 찾을 수 있습니다. 단지에서 세대별 사용량을 한전에 제공하는지 바로 확인하기 어렵다면 관리사무소에 문의해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">150원은 어느 고지서에 표시될까요?</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예시처럼 12월 검침분에서 평균 250kWh보다 5kWh를 줄이면 절감률은 2%입니다. 2026년 하반기 한시 단가에서 이 구간은 kWh당 30원이므로 150원이 산정됩니다. 실제 캐시백은 <b>다음 달 전기요금에서 차감</b>됩니다.</p>
+<p data-ke-size="size16">2% 절약한 우리 집도 받을 수 있는지 확인하려면 12월 검침분이 맞는지, 해당 주소가 참여 중인지부터 보세요. 두 조건이 맞으면 다음 청구서에서 차감 내역을 확인하면 됩니다. 가입이 처음이거나 이사했다면 한전ON에서 현재 주소의 적용 시작 시점부터 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가입 내역은 한전ON의 주택용 에너지캐시백 메뉴에서 확인할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">가스비도 줄였다면 도시가스 캐시백의 신청 방법과 이사 전후 계산 기준을 확인해 보세요.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/citygascashback2026">https://kwonriver.co.kr/entry/citygascashback2026</a></p>
+
+<!-- 티스토리 태그 -->
+<!-- 한전 에너지캐시백, 에너지캐시백 신청, 전기요금 캐시백, 12월 전기요금, 전기 검침일, 한전 전기요금 -->

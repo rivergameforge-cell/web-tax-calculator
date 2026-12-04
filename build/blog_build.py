@@ -2570,6 +2570,21 @@ POSTS = [
                   '증권사 자료를 모을 때 평가손실과 실제 양도손실을 구분하는 방법도 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '한전_에너지캐시백_12월_검침_전기요금_계산_2026',
+     'slug': 'kepco-energy-cashback-december-2026',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.pcccr.go.kr/base/board/read?boardManagementNo=7&boardNo=7723&menuLevel=2&menuNo=98',
+     'ctaLabel': '한시 지급 단가 공식 안내 보기',
+     'ctaHeading': '우리 집 검침분에 적용되는 단가를 확인하세요',
+     'ctaDescription': '전력 절감률에 해당하는 1kWh당 단가와 2026년 12월까지의 검침 기준을 공식 안내에서 확인하세요.',
+     'related': [['/blog/city-gas-cashback-2026.html',
+                  '난방비도 아꼈다면 도시가스 캐시백 신청 조건과 이사한 집의 절감량 계산 방법을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
