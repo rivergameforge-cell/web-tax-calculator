@@ -229,6 +229,11 @@
     "modified": "2026-10-21",
     "published": "2026-10-21"
   },
+  "blog/foreign-worker-flat-tax-2026.html": {
+    "digest": "149a2d3a6273606ff4d4868e5b61a7a2c0747221ae15ee3f09c836ab7e4387f3",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/four-major-insurance-guide.html": {
     "digest": "214d5a0272a320b8bc47b6464e590d44acc651c9bc2c7631925d6f482d2cc7ad",
     "modified": "2026-10-22",
@@ -280,7 +285,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c7e42bd684b0aa035f31cc03d7d234ccc3462f49534d90307e7b3e73a941b9e1",
+    "digest": "d6ce0741eaf3be4d98d747deada600d396dae1f5be9eb044160e4bf1125c7ab6",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -885,7 +890,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6c3e880f91f0837007d50cbba2f43919df47fecb03ec26d8a81e560d0ab0a335",
+    "digest": "0a12f5022d2f4606b29c6bcc9f697164c1032e97fac2931d4e5d1c1d2a2088af",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

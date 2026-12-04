@@ -2480,6 +2480,21 @@ POSTS = [
      'related': [('/blog/credit-card-deduction-25-percent.html', '신용카드 등 소득공제의 25% 계산 기준과 다른 지출 항목 살펴보기')],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '외국인_근로자_단일세율_연말정산_2026',
+     'slug': 'foreign-worker-flat-tax-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-04',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '기본세율로 연말정산 예상액 확인하기',
+     'ctaHeading': '기본세율로 정산할 때 예상 세금을 확인하세요',
+     'ctaDescription': '비과세를 제외한 총급여와 적용 가능한 공제를 입력해 기본 방식의 세액을 추정하세요. 단일세율과 비거주자 공제 제한은 회사 자료로 따로 확인하세요.',
+     'related': [['/blog/dual-job-tax-settlement-2026.html',
+                  '한 해 두 곳에서 급여를 받았다면 회사별 원천징수영수증과 근로소득 합산 방법을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
