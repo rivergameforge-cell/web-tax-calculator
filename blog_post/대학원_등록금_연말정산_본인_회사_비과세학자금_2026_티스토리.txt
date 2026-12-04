@@ -1,0 +1,33 @@
+<!-- 티스토리 제목 -->
+<!-- 대학원 등록금 연말정산, 회사에서 절반 지원받았다면? -->
+<p data-ke-size="size16">직장에 다니며 대학원 등록금 600만 원을 냈고, 회사가 그중 300만 원을 비과세 학자금으로 지원했다면 교육비 세액공제에는 나머지 300만 원을 반영합니다. 다른 장학금이 없고 나머지 등록금이 공제 요건을 충족하면 소득세 세액공제 계산액은 45만 원입니다. 급여명세서에 학비 지원이라고만 적혀 있다면 먼저 회사의 세무 처리부터 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/graduate-school-tuition-tax-credit-2026-tistory.webp" alt="회사 지원 공제는 얼마라는 문구 아래 놓인 납부 서류 두 장과 펜" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">급여명세서에서 비과세 학자금부터 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">급여명세서의 학비 지원 항목을 열어 보세요. 회사 복지로 등록금을 받았더라도 지원금의 세무 처리는 회사 규정과 지급 요건에 따라 달라집니다. 예를 들어 회사 업무와 관련된 교육인지, 회사 규정에 따라 지급했는지, 장기 교육 후 근무 요건에 관한 반환 조건이 있는지에 따라 비과세 학자금 해당 여부를 판단합니다.</p>
+<p data-ke-size="size16">명세서에 과세 구분이 불분명하면 급여 담당자에게 <b>“이번 학기 지원금 300만 원이 비과세 학자금으로 원천징수에 반영됐나요?”</b>라고 물어보세요. 과세 급여로 처리됐다면 회사 지원이라는 이름만으로 공제 여부를 단정하지 말고, 본인이 납부한 적격 등록금과 연말정산 반영 기준을 함께 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">등록금 고지액과 실제 공제 대상액을 나눠 보세요</h2>
+<p data-ke-size="size16">예를 들어 2026년 근로 중 등록금 600만 원을 낸 뒤 회사가 300만 원을 비과세 학자금으로 보전했습니다. 다른 장학금이 없고 본인이 부담한 300만 원이 공제 요건을 충족한다면 공제 계산은 이렇게 됩니다.</p>
+<p data-ke-size="size16">등록금 600만 원 − 비과세 학자금 300만 원 = <b>공제 대상 교육비 300만 원</b></p>
+<p data-ke-size="size16">공제 대상 300만 원 × 15% = <b>소득세 세액공제 계산액 45만 원</b></p>
+<p data-ke-size="size16">본인 대학원 등록금의 교육비 공제에는 금액 한도가 없습니다. 다만 회사가 비과세 학자금으로 처리한 부분은 제외합니다. 45만 원은 공제 계산액이며 실제 환급은 결정세액과 이미 낸 세금에 따라 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">회사에 제출하기 전에 학교 자료와 대조하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">간소화 조회액이나 학교 교육비납입증명서에 등록금이 600만 원으로 표시될 수 있습니다. 급여 담당자에게 확인한 비과세 학자금이 그 자료에 이미 차감되어 있는지 먼저 확인하세요. 학교 자료가 누락됐다면 납입증명서를 발급받고, 회사 지원금과 등록금 납부 내역을 함께 제출해 정산 금액을 확인하세요.</p>
+<p data-ke-size="size16">회사에서 등록금의 절반을 지원받았다면, <b>그 지원액이 비과세 학자금인지</b>부터 확인하세요. 이 사례처럼 300만 원이 비과세이고 나머지 300만 원이 공제 대상이라면 교육비 입력액은 300만 원입니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html">교육비 입력액을 바꿔 예상 연말정산 결과 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/%EB%8C%80%ED%95%99%EC%83%9D-%EB%93%B1%EB%A1%9D%EA%B8%88-1%EC%B2%9C%EB%A7%8C%EC%9B%90-%EC%9E%A5%ED%95%99%EA%B8%88%C2%B7%ED%95%99%EC%9E%90%EA%B8%88%EB%8C%80%EC%B6%9C-%EB%B9%BC%EB%A9%B4-%EA%B5%90%EC%9C%A1%EB%B9%84-%EA%B3%B5%EC%A0%9C-%EC%96%BC%EB%A7%88">대학생 등록금 1천만원, 장학금·학자금대출 빼면 교육비 공제 얼마?</a></p>
+<!-- 티스토리 태그 -->
+<!-- 대학원 등록금 연말정산, 대학원 교육비 세액공제, 회사 학비 지원, 비과세 학자금, 교육비 납입증명서, 2026 연말정산 -->

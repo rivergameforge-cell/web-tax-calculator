@@ -2630,6 +2630,21 @@ POSTS = [
                   '출생 후 전기요금 감면에 적용되는 신청 요건과 차감액을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '대학원_등록금_연말정산_본인_회사_비과세학자금_2026',
+     'slug': 'graduate-school-tuition-tax-credit-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '교육비를 넣어 연말정산 예상 세액 비교',
+     'ctaHeading': '공제 대상 교육비로 예상 세액을 비교하세요',
+     'ctaDescription': '실제로 부담한 공제 대상 등록금을 교육비 항목에 넣고 예상 세액을 비교하세요. 회사의 비과세 학자금 처리는 급여 담당자에게 확인할 수 있습니다.',
+     'related': [['/blog/education-tax-credit-university-900.html',
+                  '자녀의 대학 학부 등록금은 900만 원 한도와 장학금 차감 기준을 따로 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

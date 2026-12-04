@@ -269,6 +269,11 @@
     "modified": "2026-10-23",
     "published": "2026-10-23"
   },
+  "blog/graduate-school-tuition-tax-credit-2026.html": {
+    "digest": "888d538ba4b73da5cce2d7043ebde7a86c5599d2eeedc575385833377db5a1b8",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/gym-pt-culture-tax-deduction.html": {
     "digest": "3089f596b472607ceb8981793cf37ccde24cf0690dc1d0f50a4757c7b457269c",
     "modified": "2026-11-16",
@@ -305,8 +310,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9b74cf1eae548716e7eac57f42c9e2a468e877593073cae70136bf94bd684fa5",
-    "modified": "2026-12-04",
+    "digest": "cc80ddba067e9733a7cc7d8be50d67e434a2bf884fb6cfff3b12acdfad7ecf7b",
+    "modified": "2026-12-05",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -935,8 +940,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9c4fb8fac4f47f6c0faa06b6496e78e629129a5e750de3c8378404a1b995ee07",
-    "modified": "2026-12-04",
+    "digest": "3cfe327be7339b7769bafa6ea8dce9a4625da1eae451c1e03a20084d8ea14854",
+    "modified": "2026-12-05",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
