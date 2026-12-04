@@ -34,6 +34,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/child-basic-allowance-2027.html": {
+    "digest": "b94da3a786330c90e6bd79f4dd29cb1961d69cbfb951c0bf7042afc65465ac3d",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/child-tax-credit-age-2026.html": {
     "digest": "bf7a0e8b06863f600adb0a4d009fda6bd7baab2671a5349da14a19eb8d82a83e",
     "modified": "2026-12-01",
@@ -300,7 +305,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8c6028641d4343e694814c0c4aee06c9604c1fb28a365fcd874d55a144e0a40b",
+    "digest": "9b74cf1eae548716e7eac57f42c9e2a468e877593073cae70136bf94bd684fa5",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -930,7 +935,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c1fa4532a64c0586b99c8b83cdaec221d377ca7ae922052de386ef4f6f85ba9b",
+    "digest": "9c4fb8fac4f47f6c0faa06b6496e78e629129a5e750de3c8378404a1b995ee07",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

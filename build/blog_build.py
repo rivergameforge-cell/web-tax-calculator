@@ -2615,6 +2615,21 @@ POSTS = [
                   '청년도약계좌를 유지 중이라면 중도해지 시점에 따른 비과세와 정부기여금 변화를 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '2027_아동기본수당_금액_현금_상반기_소급',
+     'slug': 'child-basic-allowance-2027',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000001',
+     'ctaLabel': '행복출산 기존 급여 통합신청 안내',
+     'ctaHeading': '출생신고 뒤 기존 급여 신청 경로를 확인하세요',
+     'ctaDescription': '정부24 행복출산에서 아동수당·부모급여·첫만남이용권 등 기존 지원의 통합 신청 절차를 확인할 수 있습니다.',
+     'related': [['/blog/newborn-electricity-bill-discount.html',
+                  '출생 후 전기요금 감면에 적용되는 신청 요건과 차감액을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
