@@ -300,7 +300,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5e6b0bb102564ed45d44cf226b4af782c52961a7d94233a0bd9742e4f079a373",
+    "digest": "dc0ce2c41fc03311e250cb74e59795ace5e71e0b82d58249fedf406bd77b36d0",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -609,6 +609,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/retirement-pension-withdrawal-tax-2026.html": {
+    "digest": "858b6eedd2cd865384c74f391df1a9098ab698a24519874b23b99a54a3a9f3e5",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/salary-50m-take-home.html": {
     "digest": "e8afbb72b96f25e5c977113932fe1f393c99028db1f536077e2e1ab86a36192a",
     "modified": "2026-11-10",
@@ -900,8 +905,8 @@
     "published": "2026-04-18"
   },
   "income/retirement.html": {
-    "digest": "454547bd3c9409f5262854fd26e31a83df9099364a7eb6a5fa5a5b944c9d9b95",
-    "modified": "2026-10-16",
+    "digest": "a2e5ebca38175f7a276915f59b32e66916fc2e84c2b42b3c02fb7030c6d8ae65",
+    "modified": "2026-12-04",
     "published": "2026-04-18"
   },
   "income/salary.html": {
@@ -920,7 +925,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ed90784239a23cf6da7d489445e2a36a55932de5fe77e5950f42323ec19435da",
+    "digest": "7bda2854066d1b8d6b9aed2db37911058f3005586d138214833c209fd3f51c37",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

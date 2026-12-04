@@ -2585,6 +2585,21 @@ POSTS = [
                   '난방비도 아꼈다면 도시가스 캐시백 신청 조건과 이사한 집의 절감량 계산 방법을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '퇴직연금_세금_연금수령한도_실제수령연차_계산_2026',
+     'slug': 'retirement-pension-withdrawal-tax-2026',
+     'category': 'finance',
+     'categoryLabel': '금융 세금',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/retirement.html',
+     'ctaLabel': '일시금 기준 퇴직소득세 계산',
+     'ctaHeading': '일시금 기준 세금을 먼저 확인하세요',
+     'ctaDescription': '퇴직급여액과 근속연수로 일시금 기준 세금을 추정하세요. IRP 인출세액은 금융회사 이연세액과 실제 수령연차, 남은 연금수령한도를 이용해 확인합니다.',
+     'related': [['/blog/severance-irp-payment-exceptions-2026.html',
+                  '퇴직금을 받기 전이라면 IRP 이전이 필요한 경우와 일반 계좌 지급 예외를 먼저 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
