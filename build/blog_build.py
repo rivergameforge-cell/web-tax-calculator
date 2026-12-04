@@ -2600,6 +2600,21 @@ POSTS = [
                   '퇴직금을 받기 전이라면 IRP 이전이 필요한 경우와 일반 계좌 지급 예외를 먼저 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '청년미래적금_2027_기여금_계산_소급_지급',
+     'slug': 'youth-future-savings-contribution-2027',
+     'category': 'finance',
+     'categoryLabel': '금융·투자',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/interest-dividend.html',
+     'ctaLabel': '일반 적금의 이자세 계산',
+     'ctaHeading': '은행 이자와 정부기여금을 따로 비교하세요',
+     'ctaDescription': '예상 이자를 입력해 일반 과세 적금의 원천징수액을 계산할 수 있습니다. 청년미래적금의 기여금은 위 표와 가입 유형으로 따로 확인하세요.',
+     'related': [['/blog/youth-leap-account-early-withdrawal-2026.html',
+                  '청년도약계좌를 유지 중이라면 중도해지 시점에 따른 비과세와 정부기여금 변화를 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
