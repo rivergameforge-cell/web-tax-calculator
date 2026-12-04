@@ -1,0 +1,39 @@
+<!-- 티스토리 제목 -->
+<!-- 업무용승용차 2대, 두 번째 차 전용보험이 없으면? -->
+<p data-ke-size="size16">승용차 두 대를 거래처 방문에 쓰고 운행일지도 적어 뒀다면 둘 다 경비에 넣을 수 있을까요? 복식부기의무자인 개인사업자가 2026년 내내 두 대를 업무에 썼다면, 사업자별 한 대를 제외한 차량은 업무전용자동차보험 가입 여부부터 확인해야 합니다. 가입 의무가 있는 차에 전용보험이나 인정되는 임차 특약이 전혀 없었다면 그 차에 들어간 비용은 운행일지가 있어도 필요경비로 인정되지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/business-passenger-car-expense-2026-tistory.webp" alt="승용차 2대 보험 먼저 확인 문구와 주차된 승용차 두 대, 자동차 열쇠" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">업무전용자동차보험에 가입했는지 차량별로 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">두 차의 보험증권을 나란히 놓고 차량번호, 보장하는 운전자, 업무전용자동차보험 적용 기간을 확인하세요. 평소 교통사고 때 보상하는 자동차보험이 있어도 업무전용자동차보험 요건을 갖췄는지는 따로 봐야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">한 대는 미가입 예외에 해당하고, 나머지 차는 전용보험 없이 1년 내내 업무에 썼다고 가정해 볼게요. 두 번째 차에 700만 원을 썼고 업무 주행비율이 90%라면 운행기록에 따른 업무사용비율금액은 630만 원입니다. 그래도 전용보험 요건에서 걸리므로 <strong>해당 차량의 업무사용금액은 0원</strong>입니다. 이 사례는 가입으로 인정되는 임차 특약도 없다고 가정했습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">연중에 전용보험에 가입했다면 가입일수를 확인하세요</h2>
+<p data-ke-size="size16">2026년에 1대 초과분의 전용보험을 연중 일부 기간만 유지했다면, 업무사용비율금액에 <strong>실제 가입일수 ÷ 의무가입 필요일수</strong>를 곱합니다. 지금 보험이 들어 있는지만 보면 연초 또는 갱신 사이에 빠진 기간을 놓칠 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">렌트나 리스라면 계약서의 운전자 한정 특약도 확인하세요. 일정한 임차승용차가 세법에서 정한 사람만 운전하도록 특약을 맺었으면 전용보험에 가입한 것으로 보는 경우가 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">운행일지와 주유비 영수증은 차량번호별로 모으세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">보험 요건을 확인한 차부터 총 주행거리와 업무 주행거리를 따로 정리하세요. 거래처 방문표나 일정표와 함께 보관하고, 주유비나 수리비가 두 차에 걸쳐 결제됐으면 어느 차에 쓴 비용인지 표시해 두세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">1년 보유 차량에 운행기록이 없으면 업무사용비율을 계산할 때 1,500만 원 기준을 씁니다. 기준 이하로 썼다는 이유로 추가 차량의 보험 요건이 없어지지는 않습니다. 업무분 감가상각비는 차량별 한도까지 다시 적용한 뒤 인정액을 정리하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">올해 차량비를 신고하기 전에 확인할 순서</h2>
+<p data-ke-size="size16">두 차를 함께 썼다면 전용보험 요건을 어느 차에서 충족하는지부터 보세요. 이어 <strong>보험 적용 기간 → 운행일지 → 차량별 지출 증빙</strong>을 맞춰 종합소득세 신고에 첨부할 업무용승용차 관련비용 등 명세서를 정리합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">사업소득세 예상액을 확인할 때는 차량별로 인정된 금액을 다른 필요경비와 합산해 ‘실제 필요경비’에 입력하세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/business.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">인정되는 경비를 넣어 사업소득세 가늠하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">장기렌터카를 이용 중이라면 계약이 끝날 때 별도로 확인할 자동차보험 가입 경력과 발급 서류도 살펴보세요.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/longrentalinsurance2026">https://kwonriver.co.kr/entry/longrentalinsurance2026</a></p>
+
+<!-- 해시태그 -->
+<!-- 업무용승용차, 업무전용자동차보험, 업무용승용차 비용처리, 개인사업자 차량 비용처리, 복식부기의무자, 차량 운행일지, 종합소득세 필요경비 -->

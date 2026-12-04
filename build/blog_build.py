@@ -2510,6 +2510,21 @@ POSTS = [
                   '일반검진과 별도로 납부한 진료비는 본인부담상한제에서 환급 대상이 되는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '업무용승용차_비용처리_운행기록부_감가상각비_2026',
+     'slug': 'business-passenger-car-expense-2026',
+     'category': 'vehicle',
+     'categoryLabel': '자동차 세금',
+     'date': '2026-12-04',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/comprehensive.html',
+     'ctaLabel': '필요경비 차감 후 종합소득세 예상액 보기',
+     'ctaHeading': '필요경비를 반영한 사업소득금액으로 계산하세요',
+     'ctaDescription': '인정되는 차량비와 다른 필요경비를 수입에서 뺀 사업소득금액을 입력하세요. 자동차별 경비 인정 요건은 신고 자료에서 따로 확인하세요.',
+     'related': [['/blog/long-term-rental-insurance-history-2026.html',
+                  '장기렌터카 계약이 끝날 때 보험가입 경력을 확인하려면 별도로 챙길 서류를 보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

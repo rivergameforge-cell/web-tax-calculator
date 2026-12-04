@@ -14,6 +14,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/business-passenger-car-expense-2026.html": {
+    "digest": "2cedbd6733d46270bbe81be101bcb9497f4041b5373cd1a8e4a9e79aefe57670",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/cash-receipt-mandatory-issuance-2026.html": {
     "digest": "51bc56c9a9280c74ddddd2e0022adb6591794d98a050ce6ab309961f75b1c6a3",
     "modified": "2026-11-30",
@@ -285,7 +290,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "fb52618dca388bb78df13df74fdf8f31d921c0b6f03a52c99b16f3cfa2a71edf",
+    "digest": "be50b7b5c76ab3e47bef454bd6a751b1e9632718565b6c0545a3758c061f656f",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -895,7 +900,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "36553eb6e434aecc55872fb2626d76289595add98ed6c2f93ab3d39f65073ea0",
+    "digest": "1dda9f76035661018b3aa458c04152db7f34acfa09266d8e9a74975514857451",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },
