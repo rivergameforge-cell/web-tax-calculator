@@ -234,6 +234,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-03"
   },
+  "blog/foreign-stock-dependent-deduction-2026.html": {
+    "digest": "05c5175c6e9bc3f596069f521f0e7b840139ecb026d780461b2164b0554106bd",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/foreign-stock-loss-netting.html": {
     "digest": "49edcca710602046d316e9a441f231aad056436ab90d7056b9207c818174fc99",
     "modified": "2026-10-21",
@@ -295,7 +300,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f498e64e876c9085bd5f00d3d1f93d69f551ebb7e5e0c29f4e3df54590eb4dd9",
+    "digest": "a4068fa99a418820f1877fc938be2ac89e7427b4381c5b5ef5d7e2b1f88ff4f6",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -910,7 +915,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "47508eb5387ec4f8a4d19c12c3dca949fc4c2798f1e1471ea4551a0a93b97bee",
+    "digest": "06212b85f3347ac45ac2c82a040097735c496f501cf657586637ab9c06653015",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

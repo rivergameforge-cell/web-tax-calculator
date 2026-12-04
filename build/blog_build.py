@@ -2555,6 +2555,21 @@ POSTS = [
                   '매입세액이 매출세액보다 큰 경우의 일반과세자 환급 계산을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '해외주식_인적공제_부양가족_양도소득_100만원_2026',
+     'slug': 'foreign-stock-dependent-deduction-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '기본공제 대상 인원으로 연말정산 계산',
+     'ctaHeading': '기본공제 대상 인원을 확인한 뒤 계산하세요',
+     'ctaDescription': '가족의 연간 소득금액과 다른 기본공제 요건을 확인한 뒤 대상 인원으로 예상 세액을 비교하세요. 계산기가 가족의 소득 요건을 판정하지는 않습니다.',
+     'related': [['/blog/foreign-stock-loss-netting.html',
+                  '증권사 자료를 모을 때 평가손실과 실제 양도손실을 구분하는 방법도 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

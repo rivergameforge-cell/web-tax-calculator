@@ -1,0 +1,36 @@
+<!-- 티스토리 제목 -->
+<!-- 해외주식 인적공제, 배우자 양도세 0원이면 공제될까? -->
+<p data-ke-size="size16">배우자가 2026년에 해외주식을 팔아 A증권사에서 160만 원을 벌고 B증권사에서 40만 원을 잃었다면, 두 거래의 양도소득금액은 120만 원입니다. 다른 주식 양도손익과 별도 과세특례가 없는 이 사례는 양도소득 기본공제 250만 원을 적용하면 양도세가 0원입니다. 그래도 연말정산에서는 120만 원을 보므로 배우자 기본공제의 소득 요건을 넘습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/foreign-stock-dependent-deduction-2026-tistory.webp" alt="양도세 0원인데 인적공제는 문구와 거래 명세서를 살펴보는 두 사람의 손" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">두 증권사의 양도소득 계산 자료를 함께 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">한 증권사 화면에 나온 숫자만 옮기기 전에 거래한 증권사의 자료를 모두 모으세요. 이 사례의 160만 원과 40만 원은 같은 해에 실제로 판 해외주식의 손익이며, 원화 환산과 필요경비를 반영한 금액입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><strong>A증권사 양도이익 160만 원 − B증권사 양도손실 40만 원 = 120만 원.</strong></p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아직 들고 있는 주식의 평가손실은 여기에 넣을 수 없습니다. 증권사 자료의 귀속연도가 같은지, 같은 거래를 두 번 더하지 않았는지도 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">양도세 0원은 250만 원 공제를 적용한 결과입니다</h2>
+<p data-ke-size="size16">주식 양도세를 계산하면 120만 원은 250만 원 기본공제 범위 안입니다. 연말정산에서 배우자를 기본공제 대상으로 올릴 때는 공제 전 양도소득금액인 <strong>120만 원</strong>을 사용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 사례는 양도소득금액만으로 이미 100만 원을 넘었습니다. 해외주식 양도소득금액이 100만 원 이하인 가족이라면 근로소득금액 등 함께 볼 소득이 있는지 확인해 합계로 판단하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">소득·세액공제신고서에서 배우자 기본공제를 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">간소화에 배우자 자료가 떠도 소득 기준을 직접 확인해야 합니다. 위 사례처럼 120만 원이 확인됐다면 이번 연말정산에 배우자 기본공제를 신청하지 않습니다. 지난해 배우자를 올렸더라도 올해 양도소득금액은 다시 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">배우자의 주식 세금도 따로 가늠하고 싶다면 과세대상 주식의 연간 실현 손익을 먼저 정리한 뒤 계산기를 이용해 보세요. 계산 결과는 배우자 기본공제의 소득 요건과 별도로 확인합니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/stocks/foreign.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 18px;background:#2455b5;color:#fff;border-radius:8px;text-decoration:none;font-weight:700">해외주식 양도소득세 가늠하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">가족 자료가 홈택스에서 뜨지 않는다면 자료제공동의 신청 절차도 살펴보세요. 자료가 조회되는 것과 기본공제를 받을 수 있는지는 각각 확인합니다.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/dependentdataconsent2026">https://kwonriver.co.kr/entry/dependentdataconsent2026</a></p>
+
+<!-- 해시태그 -->
+<!-- 해외주식 인적공제, 해외주식 연말정산, 부양가족 소득기준, 배우자 기본공제, 양도소득금액, 해외주식 손익통산, 연말정산 기본공제 -->
