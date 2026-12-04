@@ -2525,6 +2525,21 @@ POSTS = [
                   '장기렌터카 계약이 끝날 때 보험가입 경력을 확인하려면 별도로 챙길 서류를 보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국민연금_유족연금_중복수령_노령연금_30퍼센트_2026',
+     'slug': 'national-pension-survivor-overlap-2026',
+     'category': 'labor',
+     'categoryLabel': '생활 정보',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/pension-income.html',
+     'ctaLabel': '과세대상 노령연금의 연금소득세 계산',
+     'ctaHeading': '노령연금의 과세대상 부분은 따로 확인하세요',
+     'ctaDescription': '과세대상 노령연금액을 확인한 뒤 연금소득세를 가늠할 수 있습니다. 유족연금은 과세대상 금액에 포함하지 않습니다.',
+     'related': [['/blog/parent-dependent-deduction-pension.html',
+                  '부모님의 노령연금이 자녀의 연말정산 기본공제에 어떻게 반영되는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
