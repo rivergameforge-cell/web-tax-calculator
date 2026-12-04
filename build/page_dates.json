@@ -19,6 +19,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/card-sales-vat-credit-2026.html": {
+    "digest": "a694ce77286fe983b579609fb18610dd34d8a08921d47d1b42bf1de0c76bf470",
+    "modified": "2026-12-04",
+    "published": "2026-12-04"
+  },
   "blog/cash-receipt-mandatory-issuance-2026.html": {
     "digest": "51bc56c9a9280c74ddddd2e0022adb6591794d98a050ce6ab309961f75b1c6a3",
     "modified": "2026-11-30",
@@ -290,7 +295,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "fbb234ddc7056bff7519e58c0ba9311cc0c2dc62217642713ecc22373ddb01e1",
+    "digest": "f498e64e876c9085bd5f00d3d1f93d69f551ebb7e5e0c29f4e3df54590eb4dd9",
     "modified": "2026-12-04",
     "published": "2026-05-05"
   },
@@ -905,7 +910,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ebccadc75c77eab6b7abd08ab7aac2d439469952b640bcd19ae474f9875167a7",
+    "digest": "47508eb5387ec4f8a4d19c12c3dca949fc4c2798f1e1471ea4551a0a93b97bee",
     "modified": "2026-12-04",
     "published": "2026-04-02"
   },

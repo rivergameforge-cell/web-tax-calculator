@@ -2540,6 +2540,21 @@ POSTS = [
                   '부모님의 노령연금이 자녀의 연말정산 기본공제에 어떻게 반영되는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '신용카드_발행세액공제_부가세_한도_2026',
+     'slug': 'card-sales-vat-credit-2026',
+     'category': 'business',
+     'categoryLabel': '사업 세금',
+     'date': '2026-12-04',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/vat.html',
+     'ctaLabel': '공제 전 기본 부가가치세 계산',
+     'ctaHeading': '매출세액과 매입세액의 차이를 확인하세요',
+     'ctaDescription': '부가가치세 계산기는 카드 발행세액공제를 자동 반영하지 않습니다. 기본 세액을 확인한 뒤 실제 공제액은 신고서에서 따로 계산하세요.',
+     'related': [['/blog/vat-refund-output-input-tax.html',
+                  '매입세액이 매출세액보다 큰 경우의 일반과세자 환급 계산을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
