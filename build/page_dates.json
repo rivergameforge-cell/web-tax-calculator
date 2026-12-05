@@ -329,13 +329,18 @@
     "modified": "2026-10-22",
     "published": "2026-10-10"
   },
+  "blog/hug-jeonse-guarantee-landlord-consent-2026.html": {
+    "digest": "589d67e9eed002a8cc9881170ec9600234b377825ef673a2f0c249390f3e3ad9",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/income-tax-penalty-late-filing.html": {
     "digest": "f11856020db8c79717e7ff7bcffeda0bc684adba30d696c4a67a3f0217ee3918",
     "modified": "2026-10-22",
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6cb82c876ca43fbaeaea8c95590630ec981652b1f0e54a5bb36231037e6a73dd",
+    "digest": "ccc1aafdaca28007c7122bd842e6972f64814c7df83422b88cb6e3bd65f7688b",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -995,7 +1000,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c4d37ce1c61bccb003e03979e07236abec6f47c108d8fbdee837e6de4880b591",
+    "digest": "4bbcfb5525a8726f53860ef65bb83a8dfa352d5ca5427f554b09eddde556b74a",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
@@ -1085,7 +1090,7 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "35b378973701c9760db9f6b3efbcf519ec5aa36eadeed7e3700a16460742f186",
+    "digest": "23d745b2354060929f4129f9c0061ed1a471a47b58f349a154feec51f6b73ba0",
     "modified": "2026-12-05",
     "published": "2026-04-18"
   },

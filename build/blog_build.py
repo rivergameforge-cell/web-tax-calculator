@@ -2810,6 +2810,21 @@ POSTS = [
                   '청약통장으로 연말정산을 한다면 근로자 본인의 공제 요건과 무주택확인서 등록 절차를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '전세보증보험_집주인_동의_HUG_다가구_2026',
+     'slug': 'hug-jeonse-guarantee-landlord-consent-2026',
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/real-estate/commission.html',
+     'ctaLabel': '전세 중개보수 계산',
+     'ctaHeading': '전세 계약 비용을 계산하세요',
+     'ctaDescription': '전세 계약을 비교하고 있다면 보증금과 주택 유형을 넣어 중개보수 상한을 가늠하고 적용 지역의 조례를 확인하세요.',
+     'related': [['/blog/jeonse-guarantee-fee-support-2026.html',
+                  '보증서 발급과 보증료 납부를 마쳤다면 보증료 지원 조건과 신청 서류를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
