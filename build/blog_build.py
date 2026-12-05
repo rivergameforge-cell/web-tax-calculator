@@ -2660,6 +2660,21 @@ POSTS = [
                   '올해 공제받지 못한 기부금을 이월할 수 있는 기간과 잔액 확인 방법을 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '퇴직금_중간정산_세금_최종퇴직_합산_원천징수영수증_2026',
+     'slug': 'severance-interim-tax-settlement-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/retirement.html',
+     'ctaLabel': '합산 금액과 정산 근속연수로 세액 계산',
+     'ctaHeading': '합산 퇴직소득의 산출세액을 확인하세요',
+     'ctaDescription': '두 퇴직급여의 합산 금액과 중복을 뺀 정산 근속연수로 산출세액을 추정하세요. 기납부세액 차감과 IRP 과세이연은 최종 원천징수영수증을 확인하세요.',
+     'related': [['/blog/severance-interim-payment-jeonse-deposit-2026.html',
+                  '전세보증금을 위한 중간정산의 요건과 신청 기간을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

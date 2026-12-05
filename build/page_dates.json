@@ -310,7 +310,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5acd146c75eed603efcdee7d5e9c287dad4c994d7ec577ec5eb429a078fc956b",
+    "digest": "32c14fa8fd0f8f2bedc288dd7ed573304a20fa36929f3e71be915dac2aa9bbe5",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -659,6 +659,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/severance-interim-tax-settlement-2026.html": {
+    "digest": "4bfd67911cd7b4fad8ecf0d7b1913962270c206f5c8f46c669b1d97ec8d0deae",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/severance-irp-payment-exceptions-2026.html": {
     "digest": "88e4323bf917c004a4500ef6c95745853476a6bf74b1796e00f78a78dee7ab22",
     "modified": "2026-12-02",
@@ -925,8 +930,8 @@
     "published": "2026-04-18"
   },
   "income/retirement.html": {
-    "digest": "a2e5ebca38175f7a276915f59b32e66916fc2e84c2b42b3c02fb7030c6d8ae65",
-    "modified": "2026-12-04",
+    "digest": "a93a705d25be873a75468f3f8d2cb3979827dc24d5fbeb257865f52dcfcc3db7",
+    "modified": "2026-12-05",
     "published": "2026-04-18"
   },
   "income/salary.html": {
@@ -945,7 +950,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3f7f4038496d6f336d14f41ce073684ef4fddc69505265261b21327b15c65da4",
+    "digest": "9d63c370c3b9feeb8dbb25a3b53012defd77867a76d5453353d0db875bc45484",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
