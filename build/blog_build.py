@@ -2735,6 +2735,21 @@ POSTS = [
                   '가족 중 근로자가 있다면 배우자 출산휴가 20일의 사용 요건도 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '장병내일준비적금_월55만원_18개월_매칭지원금_2026',
+     'slug': 'military-savings-matching-2026',
+     'category': 'etc',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/interest-dividend.html',
+     'ctaLabel': '일반 예금의 이자소득세 비교',
+     'ctaHeading': '일반 예금의 세후 이자도 비교해 보세요',
+     'ctaDescription': '일반 예금과 적금에서 받은 이자의 예상 세금을 비교할 수 있습니다. 장병내일준비적금의 비과세 적용 여부와 지원금은 가입 은행과 담당 기관에서 확인하세요.',
+     'related': [['/blog/youth-future-savings-contribution-2027.html',
+                  '청년미래적금의 가입 시기에 따라 정부기여금을 확인하는 방법입니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

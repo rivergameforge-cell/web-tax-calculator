@@ -325,7 +325,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c81983ec64f46fc4eb4c866cc6126e15719cd781a5a016bb1b063892cd4400f9",
+    "digest": "2129d17440a8b8b45190ac06907a43ab090f1600e7385753c10d3f9daf37575c",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -443,6 +443,11 @@
     "digest": "3550fd3d0a4d03004d26bf4b8f46ee73b9b82f5a92988eb22fc881ec4c0d81c5",
     "modified": "2026-10-22",
     "published": "2026-10-05"
+  },
+  "blog/military-savings-matching-2026.html": {
+    "digest": "e35e9a46436e29914f5d65d13a9a2b7ec5802f9f9145bc7c901295b62163bf58",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
   },
   "blog/minimum-wage-monthly-pay-2027.html": {
     "digest": "9d701c5995c574597c466ecd72d32cc7b82c90ab6aaa0847e4b14a17dfae4230",
@@ -920,8 +925,8 @@
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
-    "digest": "c7670a0815c750def8bc8e197657f35dc34cefc235dcc47e98c4119215807453",
-    "modified": "2026-12-04",
+    "digest": "0dec606f6e13b80d2a8fd34eaa947aca812876073b5a779e73e307d7eaf9a4e7",
+    "modified": "2026-12-05",
     "published": "2026-04-18"
   },
   "income/other-income.html": {
@@ -970,7 +975,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "35b5a5eb3d406fc955abe92097480868764537b12739d51b1e107ec0568dff6a",
+    "digest": "73c9e0ff1eef482108241945f694c522d2bf6fd99d288522e206b60fb0fff22b",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
