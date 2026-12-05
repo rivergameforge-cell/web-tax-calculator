@@ -2690,6 +2690,21 @@ POSTS = [
                   '자기부담분을 가르는 생계급여 선정기준과 1인 가구 생계급여 계산을 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '돌아가신_부모님_인적공제_사망연도_형제_중복_2026',
+     'slug': 'deceased-parent-dependent-deduction-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '부양가족 수에 따른 기본공제 영향 비교',
+     'ctaHeading': '기본공제를 적용했을 때 예상 세액을 비교하세요',
+     'ctaDescription': '부양가족 수를 바꿔 1명당 기본공제 150만 원의 영향을 추정하세요. 경로우대 추가공제와 최종 신고 내용은 회사의 공제신고서에서 확인하세요.',
+     'related': [['/blog/parent-dependent-deduction-pension.html',
+                  '부모님이 국민연금을 받았다면 소득금액 100만 원 요건을 판단하는 방법을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

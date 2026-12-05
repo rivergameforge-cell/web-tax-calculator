@@ -1,0 +1,32 @@
+<!-- 티스토리 제목 -->
+<!-- 돌아가신 부모님 연말정산, 형제 둘 다 공제해도 될까? -->
+<p data-ke-size="size16">2026년에 돌아가신 어머니가 본인과 동생 모두의 부양가족 공제 요건을 충족한다면, 연말정산에 두 사람이 각각 올려도 될까요? 같은 부모님에 대한 인적공제는 요건을 갖춘 사람 중 한 명의 신고서에만 반영합니다. 회사에 자료를 내기 전에 가족끼리 누가 공제를 받을지 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/deceased-parent-dependent-deduction-2026-tistory.webp" alt="형제 중 한 사람만 문구 아래 서류 두 장 중 한 장에 표시한 초록색 체크" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">회사에 내기 전에 공제할 사람을 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 9월에 68세 어머니가 돌아가셨고, 해당 연도의 소득금액이 80만 원이라고 가정해 볼게요. 두 자녀가 실제 부양 등 다른 기본공제 요건도 충족하고 어머니를 배우자 공제로 신고할 사람이 없는 상황이라면, 한 자녀만 어머니 기본공제 150만 원을 적용합니다.</p>
+<p data-ke-size="size16">각자 회사의 소득·세액공제신고서를 열어 <b>올해 어머니 이름이 기본공제 대상자로 들어 있는지</b> 확인하세요. 간소화에서 가족 자료를 조회할 수 있어도 공제 요건과 신고자 확인은 따로 필요합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">두 사람이 이미 어머니를 신고했다면</h2>
+<p data-ke-size="size16">같은 부모님을 두 사람이 공제대상 부양가족으로 신고했거나 누구의 공제대상인지 확인할 수 없고, 두 사람 모두 기본공제 요건을 충족한 경우에는 <b>직전 과세기간에 해당 부모님을 부양가족으로 공제받은 자녀</b>를 우선합니다. 직전 과세기간에 공제받은 사람이 없으면 해당 과세기간 종합소득금액이 더 많은 사람이 기준입니다.</p>
+<p data-ke-size="size16">예를 들어 작년 연말정산에서 동생이 어머니를 공제받았고 올해 두 사람이 겹쳐 신고했다면, 다른 조건이 같은 이 사례에서는 동생이 기준입니다. 우선순위는 이미 중복 신고됐거나 신고서만으로 공제자를 확인하기 어려울 때 적용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">중복을 발견하면 급여 담당자에게 연락하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">회사에 서류를 내기 전이라면 공제받는 사람만 어머니를 기본공제에 반영합니다. 이미 제출했다면 각자의 급여 담당자에게 기본공제 항목을 확인하고 정산 단계에 맞는 수정 방법을 문의하세요.</p>
+<p data-ke-size="size16">담당자에게는 <b>“2026년 귀속 연말정산에서 가족과 부모님 기본공제가 겹친 것 같습니다. 해당 항목을 수정할 수 있는지 확인 부탁드립니다.”</b>라고 전달하면 됩니다. 가족끼리는 누가 신고서에 반영할지만 먼저 맞춰 보세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/employment.html">부양가족 수에 따른 기본공제 영향 살펴보기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">가족 자료가 간소화 화면에서 보이는 조건이 궁금하다면, 성년 자녀의 자료제공동의 사례에서 조회 절차를 확인하세요.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/dependentdataconsent2026">연말정산 부양가족 등록, 성인 된 자녀는 왜 안 뜰까?</a></p>
+<!-- 티스토리 태그 -->
+<!-- 부모님 인적공제, 돌아가신 부모님 연말정산, 사망한 부양가족, 부양가족 중복공제, 기본공제, 2026 연말정산 -->

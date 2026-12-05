@@ -99,6 +99,11 @@
     "modified": "2026-10-22",
     "published": "2026-10-14"
   },
+  "blog/deceased-parent-dependent-deduction-2026.html": {
+    "digest": "4a5ce71111a08cf3cdb8714d7951a47e626df444cf686b2e43dcaee5c3096a1c",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/december-vehicle-tax-payment-2026.html": {
     "digest": "a6b9f91058492e149d8ca08623bddc1f2748cf9ef9efb4d921162cb49915163b",
     "modified": "2026-11-29",
@@ -315,7 +320,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0ad1ed6219008dffc964fcd3ad7e71c45cfd170ad5e9bb40f37944493274148b",
+    "digest": "16002f4d110c60e15140e3c235f4a69a5f714227ac53b36afba9c91e40666f05",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -955,7 +960,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "da476704bc8fdbf926269ea5ac3f3ac080fc3c2cb6d2e15af66adfe56af393f3",
+    "digest": "7b9139bdedeb30dccf341a7b47d5504f39d3d6b2caa167262312b76c84b3e9ba",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
