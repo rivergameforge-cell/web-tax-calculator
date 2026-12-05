@@ -319,6 +319,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/housing-stability-scholarship-youth-rent-2027.html": {
+    "digest": "74971b159505b74db52c014f10fd784868e7e08b6b43c514f84153fd85c9d8d6",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/housing-subscription-income-deduction.html": {
     "digest": "5222a835d515667ce606718c4c0b9dc3a08f5cd0a4d54cab285bddead1ba6108",
     "modified": "2026-10-22",
@@ -330,7 +335,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b0ca06c5e6e89fb9a984c4e21f9f2bf4a2f047cd127433090eed42d4e6ff250b",
+    "digest": "cb27abc76a383ce9428eeefc562fcdf266ec9ced7b122dda4647533d9b339873",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -980,7 +985,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4b20fd66886b451d45433eed38b0f457f9ef2d0f5c01878a6e17f4ffe023d3a9",
+    "digest": "b05547dfe677b38d8065160212127a3a7b09a42452f46de8df397fe67a518edb",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },
@@ -1070,8 +1075,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "17b033ce74b360c10bba18481c882fbb6b193b7adc7e908464eeaf3b3141ef61",
-    "modified": "2026-11-30",
+    "digest": "35b378973701c9760db9f6b3efbcf519ec5aa36eadeed7e3700a16460742f186",
+    "modified": "2026-12-05",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {

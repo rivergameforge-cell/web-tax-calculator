@@ -2765,6 +2765,21 @@ POSTS = [
                   '주거급여에도 쓰이는 소득인정액과 보증금 월세 환산 방식입니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '주거안정장학금_청년월세_통합_2027',
+     'slug': 'housing-stability-scholarship-youth-rent-2027',
+     'category': 'etc',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/real-estate/commission.html',
+     'ctaLabel': '월세 계약 중개보수 계산',
+     'ctaHeading': '계약에 드는 초기 비용을 계산하세요',
+     'ctaDescription': '월세와 보증금을 넣어 중개보수 상한을 알아보고 이사 예산을 세워 보세요.',
+     'related': [['/blog/national-scholarship-first-application-2027.html',
+                  '등록금 국가장학금은 별도 일정으로 신청합니다. 가구원 동의와 서류 마감도 함께 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
