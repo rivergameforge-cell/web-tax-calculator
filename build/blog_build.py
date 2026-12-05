@@ -2675,6 +2675,21 @@ POSTS = [
                   '전세보증금을 위한 중간정산의 요건과 신청 기간을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '2027_주거급여_1인가구_기준임대료_보증금_월세',
+     'slug': 'housing-benefit-rent-calculation-2027',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.bokjiro.go.kr/ssis-tbu/',
+     'ctaLabel': '복지로에서 국민기초생활보장 모의계산 찾기',
+     'ctaHeading': '소득인정액과 가구원 수를 확인하세요',
+     'ctaDescription': '복지로의 국민기초생활보장 모의계산에서 적용 연도와 소득·재산을 확인하세요. 임차급여는 주소지 행정복지센터에 신청한 뒤 조사로 결정됩니다.',
+     'related': [['/blog/livelihood-benefit-eligibility-2027.html',
+                  '자기부담분을 가르는 생계급여 선정기준과 1인 가구 생계급여 계산을 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

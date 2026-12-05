@@ -294,6 +294,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/housing-benefit-rent-calculation-2027.html": {
+    "digest": "c81bb35dc556f55460a95f88f28c8436defcd52f485cd1059648e186bf9bcdf5",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/housing-deemed-rent-deposit-2026.html": {
     "digest": "9a82feb6f07fbe4ee7a5bfb5a2df1768edc1a819a2365b7eb127ad5014c5e1c8",
     "modified": "2026-12-03",
@@ -310,7 +315,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "32c14fa8fd0f8f2bedc288dd7ed573304a20fa36929f3e71be915dac2aa9bbe5",
+    "digest": "0ad1ed6219008dffc964fcd3ad7e71c45cfd170ad5e9bb40f37944493274148b",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -950,7 +955,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9d63c370c3b9feeb8dbb25a3b53012defd77867a76d5453353d0db875bc45484",
+    "digest": "da476704bc8fdbf926269ea5ac3f3ac080fc3c2cb6d2e15af66adfe56af393f3",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },

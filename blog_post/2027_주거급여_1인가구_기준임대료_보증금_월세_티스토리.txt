@@ -1,0 +1,32 @@
+<!-- 티스토리 제목 -->
+<!-- 2027 주거급여 신청, 보증금도 월세로 계산할까? -->
+<p data-ke-size="size16">경기나 인천에서 혼자 살면서 보증금 3,000만 원, 월세 20만 원을 낸다면 2027년 주거급여는 어떤 금액을 기준으로 계산할까요? 보증금에 연 4%를 곱해 12개월로 나누면 월 환산액은 10만 원입니다. 계약서 월세에 이를 더한 30만 원을 급여 산정용 실제임차료로 봅니다. 이후 지역 상한과 소득인정액을 적용합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/housing-benefit-rent-calculation-2027-tistory.webp" alt="보증금도 월세로 계산이라는 문구 아래 임대차 서류와 집 열쇠" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">계약서에서 보증금과 월차임을 따로 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">월세가 20만 원이어도 보증금이 있으면 주거급여를 계산할 때 보증금의 일부를 월 단위 금액으로 환산합니다. 계약서에서 <b>보증금</b>과 <b>월차임</b>을 찾아 각각 적어 두세요.</p>
+<p data-ke-size="size16">보증금 3,000만 원 × 연 4% ÷ 12개월 = <b>월 환산액 10만 원</b><br />월차임 20만 원 + 월 환산액 10만 원 = <b>산정용 실제임차료 월 30만 원</b></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">경기·인천 1인 가구라면 31만 3,000원과 비교하세요</h2>
+<p data-ke-size="size16">2027년 1월 1일부터 경기·인천 1인 가구 기준임대료는 <b>월 31만 3,000원</b>입니다. 예시의 실제임차료 30만 원이 그보다 작아 계산의 출발점은 30만 원입니다.</p>
+<p data-ke-size="size16">이 가구가 다른 지급 요건을 충족하고 재산을 반영한 소득인정액이 1인 가구 생계급여 선정기준인 월 87만 5,533원 이하라면, 자기부담분 차감 없이 월 30만 원이 되는 예입니다. 그 소득 기준을 넘으면 자기부담분을 차감하고, 1인 가구 주거급여 선정기준은 소득인정액 월 131만 3,300원 이하입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">주거급여 신청에 필요한 서류를 챙기세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">임대차계약서, 신분증, 통장 사본을 준비하고 주소지 읍·면·동 행정복지센터에 방문하거나 복지로에서 신청할 수 있습니다. 소득·재산 신고서와 금융정보 제공동의서 등도 필요합니다. 신청 뒤에는 소득·재산과 실제 임대차·거주 여부를 확인합니다.</p>
+<p data-ke-size="size16">계약을 갱신해 보증금이나 월세가 달라졌다면 최신 계약서를 사용하세요. 보증금 3,000만 원의 월 10만 원은 주거급여를 계산할 때만 더하는 환산액입니다. 이 사례의 계약서 월세는 20만 원입니다.</p>
+<p data-ke-size="size16"><a href="https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201">복지로에서 주거급여 신청 메뉴 찾기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">자기부담분을 가르는 생계급여 선정기준과 실제 생계급여 계산은 아래 글에서 확인할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/livelihoodbenefit2027">2027년 생계급여, 혼자 살면 월 87만 원을 다 받을까?</a></p>
+<!-- 티스토리 태그 -->
+<!-- 2027 주거급여, 주거급여 신청, 주거급여 보증금, 기준임대료, 1인 가구, 소득인정액 -->
