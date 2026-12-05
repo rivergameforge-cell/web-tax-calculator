@@ -2780,6 +2780,21 @@ POSTS = [
                   '등록금 국가장학금은 별도 일정으로 신청합니다. 가구원 동의와 서류 마감도 함께 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '국민연금_반환일시금_반납_분할납부_2026',
+     'slug': 'national-pension-lump-sum-repayment-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/pension-income.html',
+     'ctaLabel': '국민연금 예상 세금 계산',
+     'ctaHeading': '예상 노령연금 확인 후 세금을 계산하세요',
+     'ctaDescription': '공단에서 예상 연금액과 그중 과세대상 금액을 확인했다면 공적연금의 예상 세금을 비교해 보세요.',
+     'related': [['/blog/national-pension-continued-coverage-2026.html',
+                  '아직 일시금을 받기 전이라면 임의계속가입으로 부족한 가입기간을 채울 수 있는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
