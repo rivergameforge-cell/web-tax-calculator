@@ -2750,6 +2750,21 @@ POSTS = [
                   '청년미래적금의 가입 시기에 따라 정부기여금을 확인하는 방법입니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '기초연금_자동차_차량가액_4000만원_차령10년_2026',
+     'slug': 'basic-pension-car-value-2026',
+     'category': 'etc',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/pension-income.html',
+     'ctaLabel': '국민연금의 예상 연금소득세 계산',
+     'ctaHeading': '국민연금을 함께 받는다면 세금도 확인하세요',
+     'ctaDescription': '계산기는 국민연금 등 연금소득의 예상 세금을 보여줍니다. 기초연금 선정 여부는 소득인정액 조사와 기초연금 규정을 따릅니다.',
+     'related': [['/blog/housing-benefit-rent-calculation-2027.html',
+                  '주거급여에도 쓰이는 소득인정액과 보증금 월세 환산 방식입니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

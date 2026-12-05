@@ -4,6 +4,11 @@
     "modified": "2026-10-06",
     "published": "2026-04-07"
   },
+  "blog/basic-pension-car-value-2026.html": {
+    "digest": "33c60700f8804f43cdd577f0ba375bdc888dceb48a79ef10ed6a90d1f3f9b9c7",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
+  },
   "blog/birth-adoption-tax-credit-2026.html": {
     "digest": "a944c684faf80017159fc3f1747b8a33325590b3226fcf62198b01ae1909914b",
     "modified": "2026-11-29",
@@ -325,7 +330,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "2129d17440a8b8b45190ac06907a43ab090f1600e7385753c10d3f9daf37575c",
+    "digest": "b0ca06c5e6e89fb9a984c4e21f9f2bf4a2f047cd127433090eed42d4e6ff250b",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -940,8 +945,8 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "511f0fec0e6d129d4d9f07539df0be0b65b2ba3712897f242b52bdd0c850e055",
-    "modified": "2026-10-16",
+    "digest": "abac6d879b99c54cdd393a16f07e186f9281538dffa8682d4a4871c31b27c2f1",
+    "modified": "2026-12-05",
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
@@ -975,7 +980,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "73c9e0ff1eef482108241945f694c522d2bf6fd99d288522e206b60fb0fff22b",
+    "digest": "4b20fd66886b451d45433eed38b0f457f9ef2d0f5c01878a6e17f4ffe023d3a9",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },

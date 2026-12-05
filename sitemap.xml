@@ -32,6 +32,12 @@
   </url>
   <!-- 블로그 -->
   <url>
+    <loc>https://taxcalc.co.kr/blog/basic-pension-car-value-2026.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/birth-adoption-tax-credit-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1256,7 +1262,7 @@
   </url>
   <url>
     <loc>https://taxcalc.co.kr/income/pension-income.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
