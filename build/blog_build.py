@@ -2720,6 +2720,21 @@ POSTS = [
                   '같은 소득인정액을 쓰는 주거급여의 월 기준과 보증금·월세 환산 방식을 확인할 수 있습니다.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '고용보험_미적용자_출산급여_150만원_2026',
+     'slug': 'maternity-benefit-uninsured-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/freelancer.html',
+     'ctaLabel': '프리랜서 대금의 세전·세후 금액 비교',
+     'ctaHeading': '용역대금의 세전 금액과 입금액을 비교하세요',
+     'ctaDescription': '사업소득으로 원천징수된 금액이 있다면 예상 실수령액을 확인할 수 있습니다. 출산급여 신청에는 거래처와 국세청에서 확인한 소득 자료를 사용하세요.',
+     'related': [['/blog/spouse-childbirth-leave-2026.html',
+                  '가족 중 근로자가 있다면 배우자 출산휴가 20일의 사용 요건도 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

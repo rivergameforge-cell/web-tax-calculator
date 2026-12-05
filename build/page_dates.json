@@ -325,7 +325,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "75fee4d1708017726e5f8993b2feb0bfd89659341fdaacda7f14f6cc29883c14",
+    "digest": "c81983ec64f46fc4eb4c866cc6126e15719cd781a5a016bb1b063892cd4400f9",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -428,6 +428,11 @@
     "digest": "a2a82bcd2fc50ed41a67eec908ba736b3d0d2c79cfde69f6777f69fbd2878ec2",
     "modified": "2026-10-22",
     "published": "2026-07-17"
+  },
+  "blog/maternity-benefit-uninsured-2026.html": {
+    "digest": "aabc1c46e61d22b126960280d6337b3cdec8a1be13abfc7746857beb3112f0d6",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
   },
   "blog/medical-expense-tax-credit-3-percent.html": {
     "digest": "7658079a1d978973a44b5d287f6c7f8192f2a5c75ae3347c952392f7015c14f0",
@@ -900,8 +905,8 @@
     "published": "2026-04-18"
   },
   "income/freelancer.html": {
-    "digest": "db1a300e8607e987087cb9e8646b464beb5c73ad97005826eaa79e082f8e0dca",
-    "modified": "2026-10-16",
+    "digest": "24c7e11ee4dbd1b2b7f9c1d8164f3ad9b2e65bca645b2697c3bd77668733f593",
+    "modified": "2026-12-05",
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
@@ -965,7 +970,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8194b601148b729c49a2df4590ce5ca8b232d553ea5eca9cc9036abbde0dad5b",
+    "digest": "35b5a5eb3d406fc955abe92097480868764537b12739d51b1e107ec0568dff6a",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },

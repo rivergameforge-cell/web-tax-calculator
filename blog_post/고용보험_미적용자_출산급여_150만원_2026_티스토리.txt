@@ -1,0 +1,38 @@
+<!-- 티스토리 제목 -->
+<!-- 프리랜서 출산급여, 석 달 일하고 한 번에 받았다면? -->
+<p data-ke-size="size16">3월부터 5월까지 외주를 맡았는데 대금은 6월에 한 번만 받으셨나요? 프리랜서 출산급여는 한 번 받은 대금이라도 실제 계약기간을 소득활동 기간으로 검토할 수 있습니다. 계약서의 용역기간과 세금 신고 자료가 같은 일을 가리키는지 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<figure><img src="https://taxcalc.co.kr/thumbnails/maternity-benefit-uninsured-2026-tistory.webp" alt="석 달 일하고 한 번 입금 문구 아래 달력, 휴대전화와 동전" width="1080" height="1080"></figure>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">계약서부터 펼쳐서 일한 기간을 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 8월에 출산한 프리랜서가 3월 초부터 5월 말까지 영상 편집을 맡고, 6월에 세 달 치를 정산받았다고 해 보겠습니다. 출산 무렵에도 별도 용역을 진행하고 있었다고 가정합니다.</p>
+<p data-ke-size="size16">먼저 계약서에서 용역 시작일과 종료일을 표시하세요. 작업 기간이 적힌 계약서에 납품 메일이나 검수 내역을 함께 정리하면, 어느 기간에 어떤 일을 했는지 설명하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">세금 신고 자료에서 같은 대금인지 대조하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 2월 1일 이후 신청분은 세금이 신고된 소득을 기준으로 확인합니다. 거래처가 발급한 원천징수영수증이나 홈택스에서 확인할 수 있는 지급명세서 등에서 지급처와 금액을 계약서와 맞춰보세요.</p>
+<p data-ke-size="size16">아직 자료가 보이지 않는다면 지급처에 소득 신고 내역과 확인 가능한 서류를 물어보세요. 통장 내역을 갖고 있더라도 신고된 소득 자료를 어떤 방식으로 제출할지 관할 고용센터에서 확인하는 편이 정확합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">한 번 입금된 대금으로 석 달을 인정받을 수 있나요?</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">기본 기준은 <b>출산 전 18개월 중 3개월 이상 소득활동 및 소득 발생</b>입니다. 정해진 기간 동안 용역을 하고 대금을 한꺼번에 받았다면 전체 계약기간을 고려할 수 있습니다. 실제 기간과 소득 발생은 고용센터가 자료를 보고 판단합니다.</p>
+<p data-ke-size="size16">프리랜서 유형에서는 일을 맡긴 사람이 배우자 또는 동거 친족이면 지원 대상에서 제외됩니다. 예술인·노무제공자 출산전후급여 대상이면 그 제도의 적용 여부부터 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">고용24 신청 전 세 가지를 묶어 두세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">계약서에 적힌 기간, 신고된 소득 자료, 출산 사실을 확인할 서류를 준비하세요. 계약기간을 어떻게 소명할지 고용센터에 문의하고, <b>출산일로부터 1년 이내</b>에 고용24나 관할 고용센터에 제출하면 됩니다.</p>
+<p data-ke-size="size16">사업소득 대금의 세전·세후 금액을 대조하려면 <a href="https://taxcalc.co.kr/income/freelancer.html">프리랜서 3.3% 계산기</a>로 예상 원천징수액을 확인할 수 있습니다. 심사에는 발급받은 실제 소득증빙을 사용하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가족 중 회사에 다니는 사람이 아이를 돌보기 위해 근로시간을 줄일 계획이라면, 회사에서 준비할 육아기 근로시간 단축 확인서도 살펴보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/childcarereducedhours2026</p>
+<!-- 티스토리 태그 -->
+<!-- 프리랜서출산급여, 고용보험미적용자출산급여, 출산급여, 프리랜서3개월, 고용24, 용역계약서, 원천징수영수증, 출산지원 -->
