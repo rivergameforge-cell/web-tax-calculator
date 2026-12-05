@@ -2705,6 +2705,21 @@ POSTS = [
                   '부모님이 국민연금을 받았다면 소득금액 100만 원 요건을 판단하는 방법을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '2027_교육급여_소득기준_교육활동지원비',
+     'slug': 'education-benefit-income-threshold-2027',
+     'category': 'etc',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/salary.html',
+     'ctaLabel': '예상 월 실수령액 계산',
+     'ctaHeading': '가계 예산에 쓸 실수령액을 계산해 보세요',
+     'ctaDescription': '연봉 계산기는 세금과 4대보험 공제 후 예상 월급을 보여줍니다. 교육급여의 소득인정액은 실제 가구 소득과 재산을 바탕으로 별도로 산정합니다.',
+     'related': [['/blog/housing-benefit-rent-calculation-2027.html',
+                  '같은 소득인정액을 쓰는 주거급여의 월 기준과 보증금·월세 환산 방식을 확인할 수 있습니다.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
