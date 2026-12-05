@@ -335,7 +335,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0df140b886d97a40fe4793ca60fd7b442e153fe92d0dca888b77cd6519fa7846",
+    "digest": "6cb82c876ca43fbaeaea8c95590630ec981652b1f0e54a5bb36231037e6a73dd",
     "modified": "2026-12-05",
     "published": "2026-05-05"
   },
@@ -463,6 +463,11 @@
     "digest": "9d701c5995c574597c466ecd72d32cc7b82c90ab6aaa0847e4b14a17dfae4230",
     "modified": "2026-11-30",
     "published": "2026-11-30"
+  },
+  "blog/minor-housing-subscription-recognition-2026.html": {
+    "digest": "0400e2eedb5a78771e3770727821556add45a9b8e64179806af1e1a785a4df26",
+    "modified": "2026-12-05",
+    "published": "2026-12-05"
   },
   "blog/monthly-rent-cash-receipt-deduction-2026.html": {
     "digest": "e1bc7045c24a267d3aa7ae1bee7be7ec18681429a0b96f35be030972c9e8fa4c",
@@ -990,7 +995,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8aeb9ded54a4d5284fcdf0b3d8567f378c592479f5d500e5883185b189a3dfb8",
+    "digest": "c4d37ce1c61bccb003e03979e07236abec6f47c108d8fbdee837e6de4880b591",
     "modified": "2026-12-05",
     "published": "2026-04-02"
   },

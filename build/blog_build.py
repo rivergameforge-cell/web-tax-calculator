@@ -2795,6 +2795,21 @@ POSTS = [
                   '아직 일시금을 받기 전이라면 임의계속가입으로 부족한 가입기간을 채울 수 있는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '미성년자_청약통장_인정기간_60회_5년_2026',
+     'slug': 'minor-housing-subscription-recognition-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-05',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '본인 청약 소득공제 세금 비교',
+     'ctaHeading': '본인 청약통장 소득공제를 비교하세요',
+     'ctaDescription': '성인 근로자가 본인 명의 청약통장으로 소득공제 요건을 충족했다면 해당 연도 적격 납입액을 확인해 예상 세액을 비교해 보세요.',
+     'related': [['/blog/housing-subscription-income-deduction.html',
+                  '청약통장으로 연말정산을 한다면 근로자 본인의 공제 요건과 무주택확인서 등록 절차를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
