@@ -1,0 +1,39 @@
+<!-- 티스토리 제목 -->
+<!-- 부모급여 어린이집 차액, 입소하면 통장에 얼마 들어올까? -->
+
+<p data-ke-size="size16">매달 부모급여 100만 원을 받던 10개월 아이가 처음으로 어린이집 0세반을 한 달 내내 다녔다고 해볼게요. 2026년 기본보육이라면 그달 보육료에 바우처 58만 4천 원이 쓰이고, 통장에는 다음 달 현금 차액 41만 6천 원이 들어옵니다. 월 중간에 입소했다면 정산액이 달라질 수 있어요. 입금액을 비교하기 전에 어떤 달의 이용분인지 먼저 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">어린이집 보육료와 통장 입금은 따로 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">예를 들어 2026년 11월 초에 입소한 아이가 11월 내내 0세반에 다녔다면, 보육료 58만 4천 원은 바우처로 처리됩니다. 부모급여 100만 원에서 그 금액을 빼면 현금 차액은 41만 6천 원이고, <strong>11월 이용분 차액은 12월에</strong> 지급됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가정에서 받던 현금과 첫 입소 이후 정산 금액은 입금 달만 놓고 비교하면 헷갈릴 수 있습니다. 어린이집 앱이나 안내문에 적힌 이용월과 바우처 결제 내역을 옆에 두고 통장을 확인해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">같은 0세라도 어린이집에서 어느 반에 다니나요?</h2>
+<p data-ke-size="size16">한 달 전체 기본보육 기준으로 0~11개월 아이가 1세반에 편성된 경우에는 보육료가 51만 5천 원이라 현금 차액이 <strong>48만 5천 원</strong>입니다. 아이가 이용월에 12~23개월이고 0세반이나 1세반에 다녔다면, 부모급여 50만 원보다 보육료가 많아서 통장에 들어오는 차액은 없습니다. 지원 단가 내 보육료는 바우처로 결제할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">입소일이 잡히면 보육료 변경 신청부터 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">현금 부모급여를 받고 있다면 복지로 또는 주소지 주민센터에서 부모급여(보육료)로 바꾸는 절차를 확인하세요. 15일까지 변경을 신청하면 신청일부터 보육료 자격을 적용하고, 16일부터 신청하면 기존 현금 부모급여가 그달까지 적용되고 다음 달 1일부터 보육료 자격이 적용됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예를 들어 월말 입소가 잡혔다면 예정 입소일과 신청일을 함께 알려주고, 그달 며칠분의 보육료가 지원되는지 물어보세요. 월 중간 입소나 퇴소가 있으면 일할 계산으로 차액이 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">차액이 예상과 다르면 세 가지를 확인하세요</h2>
+<p data-ke-size="size16">① 어린이집에 해당 이용월의 입소일과 편성반을 확인하세요.</p>
+<p data-ke-size="size16">② 복지로 신청내역이나 주민센터에서 보육료 변경 처리 상태와 적용일을 확인하세요.</p>
+<p data-ke-size="size16">③ 다음 달 입금에서 해당 이용월 차액을 확인하세요. 달이 지나도 금액이 다르다면 관할 시·군·구에 이용월과 산정 내역을 문의하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">어린이집 입소를 계기로 월 생활비도 다시 짜고 있다면, 급여 실수령액을 따로 계산해 매달 들어오는 돈부터 정리해 보세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/salary.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 20px;background:#16466a;color:#fff;border-radius:6px;text-decoration:none;font-weight:bold;">급여 실수령액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">2027년 상반기에 출산을 앞두고 있다면 아동기본수당 개편과 출생월 소급 지급 안내도 확인해 보세요.</p>
+
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/childbasicallowance2027</p>
+
+<!-- 해시태그 -->
+<!-- 부모급여, 부모급여어린이집차액, 어린이집입소, 보육료바우처, 부모급여보육료변경, 어린이집부모급여, 육아지원, 복지로 -->

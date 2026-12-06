@@ -360,8 +360,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "75b1ff2880a3c7ed8f8d9778c765c8983d835a75b12a09de702220bc90807316",
-    "modified": "2026-12-06",
+    "digest": "7a32b8d64bf5304ac74714a89b969e063a8617d061edea9f9fb1f016267ac274",
+    "modified": "2026-12-07",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -613,6 +613,11 @@
     "digest": "9dbaff826a78decd1b8c8b25ba4adc3b8a50ac80299732690c795f44b8d3d50e",
     "modified": "2026-11-15",
     "published": "2026-11-15"
+  },
+  "blog/parent-benefit-daycare-difference-2026.html": {
+    "digest": "74bf51af2629536bb8af86dde6447c330d6bd9fdd5fd6086665eb24b90053886",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
   },
   "blog/parent-dependent-deduction-pension.html": {
     "digest": "1657babbef810f9119e3129942060e1edd6448a732fdf91928b871ac8372fa2e",
@@ -1035,8 +1040,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2a1f096edfa6ae8ed640881f4a9df4845985acbdc63d3b1315c9e7ae2e12f28d",
-    "modified": "2026-12-06",
+    "digest": "c0380c9b97f10554dc92416bcac365f1476773377c913913830df439037084f1",
+    "modified": "2026-12-07",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

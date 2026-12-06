@@ -2924,6 +2924,21 @@ POSTS = [
      'related': [['/blog/hearing-aid-year-end-tax-credit.html', '보청기 구매 후 부모님 의료비를 연말정산에 넣는 요건과 영수증을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '부모급여_어린이집_차액_월령_보육료_2026',
+     'slug': 'parent-benefit-daycare-difference-2026',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.bokjiro.go.kr/ssis-tbu/',
+     'ctaLabel': '복지로에서 보육료 변경 신청 확인',
+     'ctaHeading': '어린이집 입소일과 보육료 적용일을 확인하세요',
+     'ctaDescription': '복지로의 복지서비스 신청 메뉴에서 영유아 보육료를 찾고 기존 부모급여의 보육료 자격 변경을 확인할 수 있습니다.',
+     'related': [['/blog/child-basic-allowance-2027.html',
+                  '2027년 출산을 앞두고 있다면 변경된 아동기본수당과 상반기 출생아 소급 일정을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
