@@ -2895,6 +2895,21 @@ POSTS = [
      'related': [['/blog/parental-leave-spouse-deduction.html', '복직 전후 월급과 육아휴직급여가 배우자 기본공제에 어떻게 반영되는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '해고예고수당_계산_30일_통상임금_3개월_2026',
+     'slug': 'dismissal-notice-pay-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/income/salary.html',
+     'ctaLabel': '평소 월급과 예상 실수령액 확인',
+     'ctaHeading': '평소 받은 월급 구조를 비교하세요',
+     'ctaDescription': '정상 지급된 급여의 세전·세후 금액을 비교할 수 있습니다. 해고예고수당은 본문 계산식과 실제 통상임금 내역을 확인하세요.',
+     'related': [['/blog/shutdown-allowance-average-wage-2026.html',
+                  '계약이 끝나지 않았는데 사용자의 사유로 근무가 줄었다면 휴업수당이 적용되는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

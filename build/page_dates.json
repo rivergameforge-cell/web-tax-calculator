@@ -134,6 +134,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/dismissal-notice-pay-2026.html": {
+    "digest": "f8a78d339eea79a60688b3abcd5863cf2f45903f82ed83f8491d09d36f4ca2d3",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
+  },
   "blog/dividend-health-insurance-dependent.html": {
     "digest": "aa3b1c4487d49af47b6f0dc27c8c32c9f70b0ca0059ccd3ba50089af9228ec27",
     "modified": "2026-10-25",
@@ -350,7 +355,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ecf02a17acfbfa489fd6341cfbd746485a1e5dc8a28a2eac64490f191ab14cf8",
+    "digest": "69361637223351bc676d0179c73ca478c3467e29d6e253ff451af9f42a05d38e",
     "modified": "2026-12-06",
     "published": "2026-05-05"
   },
@@ -1010,7 +1015,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "82339d88b57e9ad7db2ee353bf768f10b57a0dbcd7c152c0adbb092491930670",
+    "digest": "d9553cb209c3d712b993b3091da65e0ca2ec7bdd9c2973143f5858b6dbfb78f4",
     "modified": "2026-12-06",
     "published": "2026-04-18"
   },
@@ -1025,7 +1030,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f088378c8599b8df27d5aa09259888e9e02ac2bdcf8dab9640037328b24cfe4f",
+    "digest": "b1158acdebb21e00ba48d0ccc5c1fd57edfe914196af008ff9156f70eb029aa7",
     "modified": "2026-12-06",
     "published": "2026-04-02"
   },
