@@ -2867,6 +2867,20 @@ POSTS = [
      'related': [['/blog/national-training-card-copay-2026.html', '구직 기간에 직업훈련도 알아본다면 국민내일배움카드 과정 자부담을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '경차_유류세_환급카드_세대_차량_한도_2026',
+     'slug': 'light-car-fuel-tax-refund-2026',
+     'category': 'vehicle',
+     'categoryLabel': '자동차 세금',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/vehicle/vehicle-tax.html',
+     'ctaLabel': '자동차세 계산기로 예상 연간 세금 확인',
+     'ctaHeading': '경차를 유지할 때 드는 세금도 비교해 보세요',
+     'ctaDescription': '배기량과 차령을 넣으면 자동차세를 예상할 수 있습니다. 주유비와 자동차세를 합쳐 차를 바꿀 때 유지비를 비교해 보세요.',
+     'related': [['/blog/electric-car-tax-vs-small-car.html', '998cc 경차의 연간 자동차세를 전기차와 비교해 보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

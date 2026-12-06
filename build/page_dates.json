@@ -350,7 +350,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cf7d59f63938b2938825672f1339c0266d37f77c173497ef3c0b67b1a4775ebe",
+    "digest": "123f42120b72bbcc1f97330e7a7a6f48752e2746fbea5e27ead822ee3f9db1c9",
     "modified": "2026-12-06",
     "published": "2026-05-05"
   },
@@ -418,6 +418,11 @@
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/light-car-fuel-tax-refund-2026.html": {
+    "digest": "3eb917cc8b28af9206b6713875d4a4ace659ce6348b937010e233ffc1ceb870e",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
   },
   "blog/livelihood-benefit-eligibility-2027.html": {
     "digest": "8b868e6d78cf0fb5b5beeb146409471e6019b301fdc6ac90b4435f785b431f9a",
@@ -1015,7 +1020,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3ec121e29b9945a2458e584b4539baaaf5aebef4978a7ee27167fd431f09e3f8",
+    "digest": "1ad51afc4de7140d6383c983685820a04ba77e0e35b7b91c72c82cac1b9afb84",
     "modified": "2026-12-06",
     "published": "2026-04-02"
   },
@@ -1190,8 +1195,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "99cd67d3ee6dc3b3e7e17e02846bb92108366dc1f6ce9a25261e45dbf3e50adc",
-    "modified": "2026-12-03",
+    "digest": "bb87359a0551f2ba6a2e2613f890bf630f0c1894f0f5410fb9f22dfa698c090b",
+    "modified": "2026-12-06",
     "published": "2026-04-18"
   }
 }

@@ -1,0 +1,41 @@
+<!-- 티스토리 제목 -->
+<!-- 경차 유류세 환급 카드, 가족 차가 한 대 더 있으면? -->
+<p data-ke-size="size16">경차를 샀는데 배우자가 타는 일반 승용차도 있어요. 경차 유류세 환급 카드를 신청해도 될까요? 주민등록표상 함께 사는 가족이고 두 차가 모두 등록증에 승용으로 적혀 있다면, 이 경우에는 발급 대상이 아닙니다. 차가 두 대여도 신청할 수 있는 조합이 있어서 등록증의 차종을 먼저 확인하면 판단이 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">등록증 두 장에서 차종부터 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">내 경차의 자동차등록증에 <b>승용</b>, 배우자 차에도 <b>승용</b>이라고 적혀 있다면 같은 세대의 승용차가 두 대입니다. 두 차의 명의가 달라도 등록표상 동거가족이면 함께 봅니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">가족 차가 <b>경형 승합</b>이고 내 차가 <b>경형 승용</b>이라면, 같은 세대에 같은 차종이 한 대씩이라 나머지 요건을 충족할 때 각각 신청할 수 있습니다. 경형 승용차끼리 두 대라면 승용차가 두 대라 제외됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">차가 작아 보인다고 경형인지 바로 판단하기는 어렵습니다. 등록증에서 차종을 확인하고, 가족 범위가 헷갈리면 주민등록표상 동거 여부도 확인하세요. 장애인·국가유공자 유류비 지원 등 유사한 지원을 이미 받고 있으면 중복 요건도 확인해야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">한 번 주유하면 얼마가 줄어들까요?</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">발급 대상자가 지정 카드로 휘발유를 넣고, 카드사가 인정한 주유량이 40L라고 가정해 볼게요. 40L에 리터당 250원을 곱하면 <b>1만 원</b>입니다. 경유는 리터당 250원, LPG 부탄은 해당 연료에 부과된 개별소비세가 기준입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">환급은 신용카드라면 결제대금, 체크카드라면 계좌에서 빠져나가는 금액에 반영됩니다. 1월부터 12월까지 합쳐 최대 30만 원이므로, 이번 달 얼마나 줄었는지는 카드 이용내역에서 확인하는 편이 빠릅니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">대상이라면 카드사 한 곳에서 신청하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">카드사에서 경차 유류구매카드 발급을 신청하면 소유 차량과 발급 자격을 확인합니다. 카드사마다 신청 화면에서 요구하는 항목이 다를 수 있으니 차량번호와 본인 확인에 필요한 정보를 준비해 두세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">카드를 받았으면 대상 차량을 주유할 때 사용하세요. 가족의 다른 차를 채우는 데 쓰면 환급받은 세금과 가산세가 추징될 수 있습니다. 일반 카드로 이미 결제한 예전 주유비는 환급용 카드를 발급받아도 소급 적용되지 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">앞의 사례처럼 배우자의 일반 승용차와 내 경형 승용차가 같은 세대에 있다면 이번에는 카드 신청을 멈추면 됩니다. 가족 차가 경형 승합이라면 등록증으로 확인한 뒤 카드사의 발급 자격 조회로 이어가세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">새 차로 교체할 계획이라면 차량 가격과 함께 처음 등록할 때 드는 세금도 비교해 보세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/vehicle/buying.html" target="_blank" rel="noopener noreferrer">자동차 살 때 내는 세금 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">경차를 계속 탈지 전기차로 바꿀지 고민된다면, 7년 차 경차의 연간 자동차세와 전기차 자동차세를 비교해 보세요.</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/evtaxvskcar2026">https://kwonriver.co.kr/entry/evtaxvskcar2026</a></p>
+<!-- 해시태그 -->
+<!-- 경차유류세환급, 경차유류세환급카드, 경차유류세환급조건, 경차유류구매카드, 경차두대, 경형승합차, 주유비절약, 경차혜택 -->
