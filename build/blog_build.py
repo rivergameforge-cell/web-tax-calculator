@@ -2839,6 +2839,20 @@ POSTS = [
      'related': [['/blog/basic-pension-car-value-2026.html', '부모님이 기초연금도 살펴보고 있다면 자동차 가액 기준을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '재난적의료비_지원_실손보험금_신청기한_2026',
+     'slug': 'catastrophic-medical-expense-support-2026',
+     'category': 'other',
+     'categoryLabel': '생활 금융',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/employment.html',
+     'ctaLabel': '의료비를 반영해 예상 연말정산 계산',
+     'ctaHeading': '연말정산을 하는 근로자라면 의료비 부담액을 확인하세요',
+     'ctaDescription': '실손보험금이나 지원금으로 보전받은 의료비를 구분하고, 공제 대상 의료비를 넣어 예상 결과를 비교하세요.',
+     'related': [['/blog/health-insurance-out-of-pocket-cap-2026.html', '본인부담상한제에서 환급 대상이 되는 병원비의 범위를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

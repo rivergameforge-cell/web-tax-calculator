@@ -39,6 +39,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/catastrophic-medical-expense-support-2026.html": {
+    "digest": "5cf78dccd482224f9ae13c886d135b03fdf8ece57ebefbc734356af6dbe43398",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
+  },
   "blog/child-basic-allowance-2027.html": {
     "digest": "b94da3a786330c90e6bd79f4dd29cb1961d69cbfb951c0bf7042afc65465ac3d",
     "modified": "2026-12-04",
@@ -345,7 +350,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "183d935677d9ce5410ba19c2e877946050a78e8e7bc7877b64b615cf81ae7d6c",
+    "digest": "7f93e2c88a1733464e2096c40e33a07544556988b1528c104e51019c47963106",
     "modified": "2026-12-06",
     "published": "2026-05-05"
   },
@@ -1005,7 +1010,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8a80e68063a7f915dab347289460e15d89e47bf4133ca7d33af2bad4795899be",
+    "digest": "2157f0f227797626f4b2c54d670c1c706bba9045c3869a06bb616445c5db3104",
     "modified": "2026-12-06",
     "published": "2026-04-02"
   },
