@@ -2881,6 +2881,20 @@ POSTS = [
      'related': [['/blog/electric-car-tax-vs-small-car.html', '998cc 경차의 연간 자동차세를 전기차와 비교해 보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '육아휴직_건강보험료_복직정산_분할납부_2026',
+     'slug': 'parental-leave-health-insurance-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/income/insurance.html',
+     'ctaLabel': '4대보험 계산기로 평소 월 보험료 확인',
+     'ctaHeading': '복직 후 평소 내는 보험료도 확인하세요',
+     'ctaDescription': '복직 후 보수월액을 넣으면 정산이 없는 달의 예상 4대보험료를 비교할 수 있습니다. 휴직분 정산액은 회사 공제 내역에서 확인하세요.',
+     'related': [['/blog/parental-leave-spouse-deduction.html', '복직 전후 월급과 육아휴직급여가 배우자 기본공제에 어떻게 반영되는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

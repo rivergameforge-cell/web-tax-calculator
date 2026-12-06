@@ -350,7 +350,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "123f42120b72bbcc1f97330e7a7a6f48752e2746fbea5e27ead822ee3f9db1c9",
+    "digest": "ecf02a17acfbfa489fd6341cfbd746485a1e5dc8a28a2eac64490f191ab14cf8",
     "modified": "2026-12-06",
     "published": "2026-05-05"
   },
@@ -613,6 +613,11 @@
     "digest": "b0a39627dc374a58a7910ec9e7d8e27cd4ed61cd9e3c5c9e6ef5f46730e67570",
     "modified": "2026-10-31",
     "published": "2026-10-31"
+  },
+  "blog/parental-leave-health-insurance-2026.html": {
+    "digest": "6609e0d44d4a443da3cf2a76f26cab2bcba744c8fb3f8c1cc91a20c5cb93130f",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
   },
   "blog/parental-leave-spouse-deduction.html": {
     "digest": "13741a13e6170d7e81d15e6f0f7d915586440d68831e3522d362f24c6659ac50",
@@ -965,8 +970,8 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "7ff7e2b28479ebd0b4ea29549db735da0bf73673fb398f832e864fd336d3d775",
-    "modified": "2026-11-30",
+    "digest": "7c8507c06084f2625e0922a8981df1cf28876e7bebe9eb3d6b1f66522abfa383",
+    "modified": "2026-12-06",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
@@ -1020,7 +1025,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1ad51afc4de7140d6383c983685820a04ba77e0e35b7b91c72c82cac1b9afb84",
+    "digest": "f088378c8599b8df27d5aa09259888e9e02ac2bdcf8dab9640037328b24cfe4f",
     "modified": "2026-12-06",
     "published": "2026-04-02"
   },
