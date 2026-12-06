@@ -2939,6 +2939,21 @@ POSTS = [
                   '2027년 출산을 앞두고 있다면 변경된 아동기본수당과 상반기 출생아 소급 일정을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '육아기_10시_출근제_주30시간_월급_사업주지원_2026',
+     'slug': 'late-clock-in-childcare-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-07',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': 'https://worklife.kr/website_renew/index/employerSupport/flexible_work_10am_support.asp',
+     'ctaLabel': '고용노동부에서 사업주 지원 요건 확인',
+     'ctaHeading': '단축 계획을 정한 뒤 회사 지원 요건을 대조하세요',
+     'ctaDescription': '사업장의 지원 대상 여부, 출퇴근 기록, 신청 서류는 고용노동부 일생활균형 안내에서 확인할 수 있습니다.',
+     'related': [['/blog/parental-reduced-hours-benefit-2026.html',
+                  '법정 육아기 근로시간 단축을 검토한다면 단축 급여 계산과 근로자 신청 절차를 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

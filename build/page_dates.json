@@ -360,7 +360,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7a32b8d64bf5304ac74714a89b969e063a8617d061edea9f9fb1f016267ac274",
+    "digest": "38ad84fec758f6817c6c44238dde2c9aa3908a62eaf1b57151123b72ff6a7254",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -423,6 +423,11 @@
     "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
     "modified": "2026-12-04",
     "published": "2026-12-04"
+  },
+  "blog/late-clock-in-childcare-2026.html": {
+    "digest": "d0e6427e3c4beeaf8756f9b7b4453d6b792283c0644e93bbd6bc8ec6fa886f2b",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
   },
   "blog/leasehold-registration-order-2026.html": {
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
@@ -1040,7 +1045,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c0380c9b97f10554dc92416bcac365f1476773377c913913830df439037084f1",
+    "digest": "b7e8127d798713d0eb81220b3b1a4e49d50ab183316dd01f9ea3f030f06e7108",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },
