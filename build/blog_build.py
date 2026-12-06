@@ -2910,6 +2910,20 @@ POSTS = [
                   '계약이 끝나지 않았는데 사용자의 사유로 근무가 줄었다면 휴업수당이 적용되는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '보청기_지원금_건강보험_처방_적합관리_2026',
+     'slug': 'hearing-aid-health-insurance-benefit-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/income/employment.html',
+     'ctaLabel': '연간 의료비를 반영해 예상 정산액 계산',
+     'ctaHeading': '건강보험 급여를 뺀 의료비도 정리하세요',
+     'ctaDescription': '올해 실제로 부담한 의료비를 합산해 총급여 대비 공제 가능성을 비교하세요. 공제 대상 여부는 영수증과 요건을 대조합니다.',
+     'related': [['/blog/hearing-aid-year-end-tax-credit.html', '보청기 구매 후 부모님 의료비를 연말정산에 넣는 요건과 영수증을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
