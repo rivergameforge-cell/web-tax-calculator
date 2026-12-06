@@ -350,7 +350,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7f93e2c88a1733464e2096c40e33a07544556988b1528c104e51019c47963106",
+    "digest": "cf7d59f63938b2938825672f1339c0266d37f77c173497ef3c0b67b1a4775ebe",
     "modified": "2026-12-06",
     "published": "2026-05-05"
   },
@@ -403,6 +403,11 @@
     "digest": "9eb78d6e3874238fea522cab33bd99b375889b531ad0cff66c7415171822bc57",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/job-seeking-allowance-part-time-income-2026.html": {
+    "digest": "7b4865446d7de5da5de5f37ef30a65ac0023bddddfb07ec188512b81d111f802",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
   },
   "blog/kepco-energy-cashback-december-2026.html": {
     "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
@@ -995,8 +1000,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "a6a59bde146e2d134a6e8af0419051621eabd67aef22d18e9e9800456fb55d1b",
-    "modified": "2026-12-05",
+    "digest": "82339d88b57e9ad7db2ee353bf768f10b57a0dbcd7c152c0adbb092491930670",
+    "modified": "2026-12-06",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1010,7 +1015,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2157f0f227797626f4b2c54d670c1c706bba9045c3869a06bb616445c5db3104",
+    "digest": "3ec121e29b9945a2458e584b4539baaaf5aebef4978a7ee27167fd431f09e3f8",
     "modified": "2026-12-06",
     "published": "2026-04-02"
   },

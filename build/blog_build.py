@@ -2853,6 +2853,20 @@ POSTS = [
      'related': [['/blog/health-insurance-out-of-pocket-cap-2026.html', '본인부담상한제에서 환급 대상이 되는 병원비의 범위를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '구직촉진수당_알바_소득신고_감액계산_2026',
+     'slug': 'job-seeking-allowance-part-time-income-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/salary.html',
+     'ctaLabel': '새 일자리 예상 실수령액 계산',
+     'ctaHeading': '일자리의 급여 조건을 비교하고 있다면',
+     'ctaDescription': '연봉을 제안받았다면 세전 금액을 넣어 예상 월 실수령액을 비교해 보세요.',
+     'related': [['/blog/national-training-card-copay-2026.html', '구직 기간에 직업훈련도 알아본다면 국민내일배움카드 과정 자부담을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
