@@ -1,0 +1,43 @@
+<!-- 티스토리 제목 -->
+<!-- 주택연금, 부모님이 요양원에 계시고 집에 세입자가 있다면? -->
+<p data-ke-size="size16">아버지는 요양시설에 입소했고, 어머니는 자녀의 돌봄을 받으려고 자녀 집에서 장기간 지내십니다. 두 분이 가진 집 한 채에는 보증금 8,000만 원을 낸 전세 세입자가 살고 있어요. 이 경우 주택연금 상담을 받아 볼 수 있습니다. 부모님 두 분이 집을 비운 사유부터 확인한 뒤, 이미 맺은 전세 계약을 어떻게 이어갈지 한국주택금융공사에 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><img src="https://taxcalc.co.kr/thumbnails/housing-pension-residence-exception-2026-tistory.webp" alt="‘요양원에 계시다면?’ 문구와 파란 현관문, 집 열쇠, 임대차 서류 봉투" width="1080" height="1080"></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">입소확인증 옆에 어머니의 거주 사유도 챙기세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">2026년 6월 1일 신규 신청부터 부부 합산 1주택자는 한국주택금융공사가 인정하는 사유로 담보주택에 살기 어려우면 실거주 예외를 검토할 수 있습니다. 기존 세입자가 집 전체를 쓰고 있다면 신청인과 배우자 각각의 사유를 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 사례에서 아버지는 요양시설 입소확인증을 준비합니다. 어머니는 자녀에게 돌봄을 받기 위해 어디서 얼마나 지내는지 정리하고, 어떤 증빙이 필요한지 공사에 확인하세요. 주소가 다르다는 사실만으로 예외가 인정되지는 않습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">전세 계약서에서 보증금과 만료일을 먼저 찾으세요</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">계약서에서 보증금 8,000만 원, 계약 만료일, 갱신 여부를 확인합니다. 계약이 갱신됐다면 갱신 계약도 함께 챙기세요. 주택 전체에 보증금 있는 임대가 이어지는 경우에는 공사 승인과 신탁방식의 임대차 처리 요건을 함께 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">신탁방식에서는 공사가 임대인 지위를 이어받으므로 세입자의 임대차 승계 동의와 공사가 지정한 계좌로 보증금을 입금하는 절차가 필요합니다. 상담할 때 이 집에 필요한 동의서와 입금 시점을 확인하세요. 예시의 보증금 8,000만 원은 임대차 반환에 관련된 돈입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">세입자와 연락하기 전에 공사에서 절차를 확인하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">입소확인증과 임대차계약서를 준비한 뒤 한국주택금융공사에 실거주 예외와 담보주택 전체 임대 승인을 각각 상담하세요. 상의할 때 필요한 서류와 임차인에게 안내할 내용을 묻고, 공사의 답을 받은 뒤 세입자와 협의하면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님이 이미 주택연금을 받고 계시다면 거주 이전과 임대 전에 이용 중 승인 절차를 먼저 문의하세요. 신규 신청과 이용 중 거주 이전에는 각각 확인할 절차가 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">부모님의 다른 연금도 함께 확인 중이라면</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">국민연금 등 과세대상 연금소득을 함께 받는 경우, 연금별 입금액과 과세대상 금액을 먼저 구분해 두면 생활비를 가늠하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/pension-income.html" style="display:inline-block;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700" target="_blank" rel="noopener">국민연금 예상 소득세 계산</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">부모님이 기초연금도 신청할 예정이라면 자동차 가액을 어떤 기준으로 보는지 따로 살펴보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><a href="https://kwonriver.co.kr/entry/basicpensioncar2026">https://kwonriver.co.kr/entry/basicpensioncar2026</a></p>
+<!-- 티스토리 태그 -->
+<!-- 주택연금, 주택연금 실거주, 주택연금 가입조건, 주택연금 신탁방식, 요양원 입소, 요양시설, 전세 보증금, 노후생활비 -->

@@ -319,6 +319,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/housing-pension-residence-exception-2026.html": {
+    "digest": "69cd7391a9569199b2bcebba5921b8b64b8c6afc1769e2e43ca740f565286fe5",
+    "modified": "2026-12-06",
+    "published": "2026-12-06"
+  },
   "blog/housing-stability-scholarship-youth-rent-2027.html": {
     "digest": "74971b159505b74db52c014f10fd784868e7e08b6b43c514f84153fd85c9d8d6",
     "modified": "2026-12-05",
@@ -340,8 +345,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ccc1aafdaca28007c7122bd842e6972f64814c7df83422b88cb6e3bd65f7688b",
-    "modified": "2026-12-05",
+    "digest": "183d935677d9ce5410ba19c2e877946050a78e8e7bc7877b64b615cf81ae7d6c",
+    "modified": "2026-12-06",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -965,8 +970,8 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "cfed5bb42755a73e74e6eb32791d065378ebbdabb716c041e41d06159068592a",
-    "modified": "2026-12-05",
+    "digest": "2fdda09bd394201d24fed67664814db430c455a9e57e986f64d2b2e594777dc7",
+    "modified": "2026-12-06",
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
@@ -1000,8 +1005,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4bbcfb5525a8726f53860ef65bb83a8dfa352d5ca5427f554b09eddde556b74a",
-    "modified": "2026-12-05",
+    "digest": "8a80e68063a7f915dab347289460e15d89e47bf4133ca7d33af2bad4795899be",
+    "modified": "2026-12-06",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

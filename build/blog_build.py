@@ -2825,6 +2825,20 @@ POSTS = [
                   '보증서 발급과 보증료 납부를 마쳤다면 보증료 지원 조건과 신청 서류를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '주택연금_실거주_예외_요양시설_신탁_2026',
+     'slug': 'housing-pension-residence-exception-2026',
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-06',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://taxcalc.co.kr/income/pension-income.html',
+     'ctaLabel': '국민연금 예상 소득세 계산',
+     'ctaHeading': '국민연금 과세대상 금액도 확인하세요',
+     'ctaDescription': '국민연금 등 공적연금을 함께 받고 있다면 과세대상 연금소득을 확인해 예상 세금을 비교할 수 있습니다.',
+     'related': [['/blog/basic-pension-car-value-2026.html', '부모님이 기초연금도 살펴보고 있다면 자동차 가액 기준을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
