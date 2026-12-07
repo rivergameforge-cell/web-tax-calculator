@@ -1,0 +1,28 @@
+<!-- 티스토리 제목 -->
+<!-- 시간제보육 예약, 오늘 두 시간만 맡길 수 있을까? -->
+
+<p data-ke-size="size16">평일 갑자기 오후 2시부터 4시까지 병원에 다녀와야 한다고 해볼게요. 아이사랑에 아동등록을 마쳤고 시간제보육 독립반에 빈자리가 있다면, 오후 1시까지 두 시간을 당일 예약할 수 있습니다. 기관을 찾을 때는 거리와 함께 독립반 표시부터 확인하세요.</p>
+<h2 data-ke-size="size26">오늘 이용하려면 독립반 빈자리부터 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">독립반 당일 예약은 <strong>이용 시작 1시간 전</strong>과 <strong>오후 2시</strong> 가운데 이른 시각까지 가능합니다. 오후 2시부터 맡기려면 오후 1시까지, 오후 4시부터 맡기려면 오후 2시까지 신청해야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">아이사랑에서 <strong>어린이집 → 시간제보육사업 → 시간제보육 아동등록</strong>을 먼저 확인합니다. ‘시간제보육 신청’에서 날짜와 지역, 독립반을 선택하고 신청현황에서 예약이 들어갔는지 확인하세요. 당일 독립반은 1661-9361로도 신청할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">통합반은 전날까지 정해진 시간대를 골라요</h2>
+<p data-ke-size="size16">통합반은 당일 예약을 받지 않습니다. 평일 이용을 계획 중이라면 전날까지 해당 기관의 오전 9시~정오, 오후 1시~4시, 종일 오전 9시~오후 4시 가운데 열려 있는 시간대를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">예약한 기관의 주소와 맡기는 시간, 데리러 갈 시간을 다시 확인하세요. 일정이 바뀌면 아이사랑에서 취소나 변경이 가능한지 바로 살펴보세요. 당일 취소나 무단 미이용에는 벌점이 붙을 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">첫 방문이라면 서류와 결제카드를 챙기세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">첫 방문 때는 <strong>가족관계증명서와 신분증</strong>을 준비하세요. 시간제보육 이용신청서와 운영규정서약서를 아동등록 때 작성했는지 확인하고, 보육료 결제에 쓸 국민행복카드도 챙깁니다. 기저귀·여벌옷·간식 등 필요한 물품은 기관에 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">오늘 오후 2시부터 맡기려면 오후 1시 전에 <strong>아동등록, 독립반 빈자리, 예약 확정</strong>을 차례로 확인하면 됩니다. 복직을 준비하며 월 보육비를 가늠하고 있다면 예상 실수령액도 따로 계산해 보세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/salary.html" style="display:inline-block;padding:.6em .9em;background:#184a67;color:white;border-radius:.35em;text-decoration:none">월 실수령액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">집에서 돌보다 어린이집에 정기 입소할 예정이라면 보육료 바우처와 부모급여 현금 차액이 어떻게 달라지는지 아래 글에서 확인해 보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/parentbenefitdaycare2026</p>
+
+<!-- 해시태그 -->
+<!-- 시간제보육, 시간제보육예약, 시간제보육당일예약, 아이사랑, 독립반, 통합반, 육아지원, 가정양육 -->

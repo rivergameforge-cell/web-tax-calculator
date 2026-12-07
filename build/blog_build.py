@@ -3028,6 +3028,21 @@ POSTS = [
                   '확정일자와 별도로 전세보증금반환보증을 알아본다면 HUG의 통지 방식과 주택 유형별 서류를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '시간제보육_비용_월60시간_당일예약_2026',
+     'slug': 'hourly-childcare-fee-reservation-2026',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.childcare.go.kr/?menuno=202',
+     'ctaLabel': '아이사랑에서 시간제보육 신청 안내 보기',
+     'ctaHeading': '아동등록과 이용할 반부터 확인하세요',
+     'ctaDescription': '아이사랑의 어린이집 메뉴에서 시간제보육 아동등록과 신청 화면을 차례로 확인할 수 있습니다.',
+     'related': [['/blog/parent-benefit-daycare-difference-2026.html',
+                  '어린이집 정기 입소도 준비 중이라면 부모급여 현금과 보육료 바우처가 언제 어떻게 달라지는지 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
