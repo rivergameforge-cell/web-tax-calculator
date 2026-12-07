@@ -2968,6 +2968,21 @@ POSTS = [
      'related': [['/blog/salary-take-home.html', '급여명세서에서 보험료와 원천징수 세금을 나눠 확인하는 방법을 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '청년내일저축계좌_미납_납입일_정부지원금_적립중지_2026',
+     'slug': 'youth-savings-matching-missed-payment',
+     'category': 'finance',
+     'categoryLabel': '금융·투자',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://hope.welfareinfo.or.kr/main/main.do',
+     'ctaLabel': '자산형성포털에서 내 적립현황 확인',
+     'ctaHeading': '입금 날짜를 확인했다면 적립월을 대조하세요',
+     'ctaDescription': '포털에 로그인한 뒤 마이 자산관리에서 월별 본인적립금과 정부지원금 내역을 확인할 수 있습니다.',
+     'related': [['/blog/youth-leap-account-early-withdrawal-2026.html',
+                  '청년도약계좌를 함께 이용한다면 해당 계좌의 중도해지 요건과 기여금 기준을 별도로 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
