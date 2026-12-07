@@ -2998,6 +2998,21 @@ POSTS = [
                   '회사에서 체불임금 원금을 받기 어려운 경우 간이대지급금의 신청 기준과 지급 한도를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '장애인_활동지원_본인부담금_소득별_면제_2026',
+     'slug': 'disabled-assistance-copayment-2026',
+     'category': 'other',
+     'categoryLabel': '생활 경제',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': 'https://www.mohw.go.kr/menu.es?mid=a10710040700',
+     'ctaLabel': '보건복지부 활동지원급여표 확인',
+     'ctaHeading': '결정통지서의 지원 구간과 납부액을 확인하세요',
+     'ctaDescription': '면제·정액 여부와 활동지원등급을 확인한 뒤 보건복지부의 구간별 표에서 해당 금액을 찾을 수 있습니다.',
+     'related': [['/blog/year-end-tax-disability-deduction-2026.html',
+                  '가족의 연말정산도 준비 중이라면 별도로 적용하는 장애인 추가공제와 필요한 증명서를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
