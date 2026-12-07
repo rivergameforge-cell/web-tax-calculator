@@ -3058,6 +3058,21 @@ POSTS = [
                   '신용대출도 따로 정리할 계획이라면 계약철회와 중도상환의 비용 차이를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '상속세_장례비_공제_봉안시설_증빙_2026',
+     'slug': 'inheritance-funeral-expense-deduction-2026',
+     'category': 'inherit',
+     'categoryLabel': '상속·증여',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/inherit/inheritance.html',
+     'ctaLabel': '장례비 반영한 상속세 계산하기',
+     'ctaHeading': '인정되는 장례비를 계산에 반영하세요',
+     'ctaDescription': '직접 장례비와 시설비에 각각 한도를 적용한 뒤, 인정되는 채무·공과금과 합산해 입력하세요.',
+     'related': [['/blog/inheritance-asset-lookup-deadline-2026.html',
+                  '고인의 재산과 채무를 한 번에 조회하려면 안심상속 신청 기한과 조회 가능 항목을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

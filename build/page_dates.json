@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e1c116f9e30fb265a17ca05856ef0ec5f8666c7448b86cafe108a53225957ce3",
+    "digest": "ca2483ffa7f370f6859e0e2ec9c907a5064c0ad3a2e5e5f45d4129c61e1c6707",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -378,6 +378,11 @@
     "digest": "3399322fd276f545d3b81a9b64b20585ff2a795343fc3648d528ff2ed816a91c",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/inheritance-funeral-expense-deduction-2026.html": {
+    "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
   },
   "blog/inheritance-tax-guide.html": {
     "digest": "2ce90510553a1de758903d2410fa8d23ff9e58ab2939c36adfc9c04e7f3da4e5",
@@ -1080,7 +1085,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "dfafedfbe3cfd7bda0bf41a3fd4b9a60f2f99059bfd7acc8ac85ce106d9b1bb3",
+    "digest": "08a5f46d011c014256e0a1c7d2c2d52cc2e5d984a44b4bd9cc87fd6706569d45",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },
@@ -1090,8 +1095,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "8c70be7cfc8dd3385f843d590b3319f2baf04ba1068f59803c9b9658a1204a78",
-    "modified": "2026-12-03",
+    "digest": "da4eb567966b287d0aa403c45f2b7e945c67bd480602a6ee829ce7036398935e",
+    "modified": "2026-12-07",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
