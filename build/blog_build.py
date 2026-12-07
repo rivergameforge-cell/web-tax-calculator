@@ -3043,6 +3043,21 @@ POSTS = [
                   '어린이집 정기 입소도 준비 중이라면 부모급여 현금과 보육료 바우처가 언제 어떻게 달라지는지 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '보험계약대출_이자_해지환급금_2026',
+     'slug': 'insurance-policy-loan-interest-2026',
+     'category': 'loan',
+     'categoryLabel': '대출',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/loan/calculator.html',
+     'ctaLabel': '대출 이자와 상환액 계산하기',
+     'ctaHeading': '대출 이자와 상환 계획을 비교하세요',
+     'ctaDescription': '같은 대출금과 기간에서 금리에 따라 월별 상환액이 어떻게 달라지는지 비교할 수 있습니다.',
+     'related': [['/blog/loan-withdrawal.html',
+                  '신용대출도 따로 정리할 계획이라면 계약철회와 중도상환의 비용 차이를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

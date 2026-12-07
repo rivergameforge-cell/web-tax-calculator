@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "058f1d9524f4df0f05fc868a362421f8a6c56b994bf06116e185d7e4262013c4",
+    "digest": "e1c116f9e30fb265a17ca05856ef0ec5f8666c7448b86cafe108a53225957ce3",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -393,6 +393,11 @@
     "digest": "3b6179594fd76797f6022ff24aced6f7f3f38a6517cb94504d061e2a85b07b05",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/insurance-policy-loan-interest-2026.html": {
+    "digest": "81c5cd1d001d2d0c0c936c67e588eb426f62c5c28195147a8a7c17f31fdd95bc",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
   },
   "blog/insurance-premium-tax-credit-100m.html": {
     "digest": "09b6e7df53489ae781db10a9d5238a22f8f6b2e2d9c13d4c3817b4f681ae5cab",
@@ -1075,7 +1080,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b131e3fdd5207c968ae499fe5421d57bd5fa10641d471e104d6df0306577191f",
+    "digest": "dfafedfbe3cfd7bda0bf41a3fd4b9a60f2f99059bfd7acc8ac85ce106d9b1bb3",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },
