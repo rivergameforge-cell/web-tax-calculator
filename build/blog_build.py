@@ -3091,6 +3091,7 @@ POSTS = [
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
     {'file': '개인실손_중지_단체실손_퇴직재개_2026', 'slug': 'personal-group-indemnity-suspension-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-08', 'readMin': 4, 'showThumbnail': True, 'ctaHref': '/income/insurance.html', 'ctaLabel': '급여의 4대보험 공제액 계산하기', 'ctaHeading': '급여에서 공제되는 보험료를 확인하세요', 'ctaDescription': '급여에서 빠지는 4대보험 공제액을 계산하는 도구입니다. 민간 실손보험료는 보험사에서 확인하세요.', 'related': [['/blog/medical-expense-tax-credit-3-percent.html', '실손보험금을 받은 의료비가 연말정산에 어떻게 반영되는지 확인하세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
+    {'file': '착오송금_반환지원_신청기한_2026', 'slug': 'mistaken-transfer-recovery-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-08', 'readMin': 4, 'showThumbnail': True, 'ctaHref': 'https://fins.kdic.or.kr/', 'ctaLabel': '착오송금 반환지원 대상 확인', 'ctaHeading': '예금보험공사에서 내 거래의 지원 대상을 확인하세요', 'ctaDescription': '금융안심포털에서 반환지원 신청 가능 여부와 구비 서류를 확인할 수 있습니다.', 'related': [['/blog/deposit-insurance-limit-interest-2026.html', '은행 예금이 보호되는 한도와 원금·이자 합산 기준을 확인하세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
