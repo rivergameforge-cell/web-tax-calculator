@@ -1,0 +1,36 @@
+<!-- 티스토리 제목 -->
+<!-- 임금체불 지연이자, 밀린 월급을 받아도 청구할 수 있을까? -->
+
+<p data-ke-size="size16">2026년 11월 25일이 월급날인데 일부만 들어오고, 남은 180만 원을 12월 3일에 받았다고 해볼게요. 적용 제외 사유가 없다면 11월 26일부터 12월 3일까지 8일분의 임금체불 지연이자는 약 7,890원입니다. 밀린 월급을 모두 받은 뒤에도 그동안 발생한 이자는 청구할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">월급날에 못 받은 금액부터 적어보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">월급 전액이 늦어진 경우와 일부만 늦어진 경우에는 계산에 넣는 금액이 다릅니다. 11월 25일에 일부를 받고 180만 원이 남았다면, 8일 동안 밀린 금액인 <strong>180만 원</strong>을 기준으로 계산합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">지급일 다음 날인 11월 26일부터 11월 30일까지 5일, 12월 1일부터 실제 입금일인 3일까지 3일입니다. 연 20%를 적용하면 180만 원 × 0.20 × 8일 ÷ 365일로 <strong>약 7,890원</strong>입니다. 그 사이에 나눠 받았다면 입금일마다 남은 원금을 다시 확인해 계산하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">재직 중에도 정기 급여일 다음 날부터 셉니다</h2>
+<p data-ke-size="size16">2025년 10월 23일부터 재직 중 정기 임금에도 지연이자 규정이 적용됩니다. 법 시행일 전에 지연이 시작된 임금은 소급 적용 여부를 따로 확인해야 합니다. 재직 중 이미 지연이자가 붙은 임금은 도중에 퇴직해도 당초 정기 급여일이 기준입니다. 퇴직할 때 새로 정산해야 하는 임금과 일시금 퇴직급여는 지급사유 발생일부터 14일이 되는 날을 기준으로 봅니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">급여 담당자에게 날짜와 남은 금액을 적어 문의하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</center>
+<p data-ke-size="size16">근로계약서나 회사 급여 규정에서 지급일을 찾고, 급여명세서와 통장 내역에서 실제 입금 날짜를 대조하세요. “11월 25일 급여 중 남은 180만 원이 12월 3일 입금됐습니다. 11월 26일부터 12월 3일까지의 지연이자 산정 내역과 지급 예정일을 알려주실 수 있을까요?”라고 서면으로 요청해 볼 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">천재·사변이나 지급할 임금이 존재하는지를 법원이나 노동위원회에서 다투는 것이 적절하다고 인정되는 등 법에서 정한 사유가 계속된 기간은 제외될 수 있습니다. 회사가 제외 사유를 이야기하면 적용 이유와 기간을 함께 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">임금 원금도 남아 있다면 노동포털이나 관할 지방고용노동관서에서 체불임금 진정을 상담할 수 있습니다. 회사가 원금을 지급한 뒤 지연이자만 남았고 합의되지 않는다면, 대한법률구조공단 상담 등을 통해 민사 청구 절차를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">정상 지급됐을 때의 월급과 실제 통장 내역을 비교할 때는 세금과 보험료를 뺀 실수령액을 따로 확인하세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/salary.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 20px;background:#16466a;color:#fff;border-radius:6px;text-decoration:none;font-weight:bold;">월급 실수령액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">퇴직 후 회사에서 밀린 월급 원금을 아직 받지 못했다면 간이대지급금 신청 기한과 확인서 준비도 살펴보세요.</p>
+
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/wagearrearspayment2026</p>
+
+<!-- 해시태그 -->
+<!-- 임금체불, 임금체불지연이자, 지연이자계산, 급여미지급, 월급체불, 퇴직금지연, 근로기준법, 노동포털 -->

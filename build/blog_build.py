@@ -2983,6 +2983,21 @@ POSTS = [
                   '청년도약계좌를 함께 이용한다면 해당 계좌의 중도해지 요건과 기여금 기준을 별도로 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '임금체불_지연이자_연20퍼센트_재직자_퇴직자_2026',
+     'slug': 'wage-arrears-delay-interest-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-07',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': 'https://labor.moel.go.kr/minwonApply/minwonFormat.do?searchVal=SN001',
+     'ctaLabel': '노동포털에서 임금체불 진정 안내 확인',
+     'ctaHeading': '임금 원금이 남아 있다면',
+     'ctaDescription': '급여일·체불액·지급 내역을 모아 고용노동부 노동포털의 임금체불 진정 절차를 확인할 수 있습니다.',
+     'related': [['/blog/simplified-wage-arrears-payment-2026.html',
+                  '회사에서 체불임금 원금을 받기 어려운 경우 간이대지급금의 신청 기준과 지급 한도를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

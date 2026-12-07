@@ -360,7 +360,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "97ddb137210c1a6b480cc68e5d9f6c70623f4effb32a5fa5e1438eeb66746572",
+    "digest": "058f1d9524f4df0f05fc868a362421f8a6c56b994bf06116e185d7e4262013c4",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -879,6 +879,11 @@
     "modified": "2026-10-22",
     "published": "2026-10-19"
   },
+  "blog/wage-arrears-delay-interest-2026.html": {
+    "digest": "b8dbf6257a732f04db308e44b23de53b90b78b661e8e25e9e54c99fbf6c7b5f3",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
+  },
   "blog/weekend-couple-rent-tax-credit.html": {
     "digest": "4fe1e01f18d430dd5986f3be46194374ef2f568873c2ac0829604fd215d47db8",
     "modified": "2026-11-08",
@@ -1055,7 +1060,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f625596c8a183d1b900d5fc72b77cc27b7e537b64deb49b6bc4ab755270b9813",
+    "digest": "b131e3fdd5207c968ae499fe5421d57bd5fa10641d471e104d6df0306577191f",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },
