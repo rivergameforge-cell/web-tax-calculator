@@ -3090,6 +3090,7 @@ POSTS = [
                   '계약을 계속 유지한다면 납입액의 연간 소득공제 한도와 실제 세금 감소 계산을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '개인실손_중지_단체실손_퇴직재개_2026', 'slug': 'personal-group-indemnity-suspension-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-08', 'readMin': 4, 'showThumbnail': True, 'ctaHref': '/income/insurance.html', 'ctaLabel': '급여의 4대보험 공제액 계산하기', 'ctaHeading': '급여에서 공제되는 보험료를 확인하세요', 'ctaDescription': '급여에서 빠지는 4대보험 공제액을 계산하는 도구입니다. 민간 실손보험료는 보험사에서 확인하세요.', 'related': [['/blog/medical-expense-tax-credit-3-percent.html', '실손보험금을 받은 의료비가 연말정산에 어떻게 반영되는지 확인하세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------

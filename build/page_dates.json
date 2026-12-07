@@ -370,8 +370,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c99d0170c027e6351b066cc49655b39be01fc9fa57d35268d5cf926ce7718900",
-    "modified": "2026-12-07",
+    "digest": "a6cf907ff0e51c24354ae05bbf4fd02336e4299b7647b6996100ce663c92b72d",
+    "modified": "2026-12-08",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -693,6 +693,11 @@
     "digest": "9351b283574893cfb8d46fe8d12ea0e96ad6e34d632ef6df43ef1449dfcf3928",
     "modified": "2026-11-05",
     "published": "2026-11-05"
+  },
+  "blog/personal-group-indemnity-suspension-2026.html": {
+    "digest": "8af21f724805e5fc311174404f66b6707a0a7f4ba6f5e4d8a0f1801f481ca58a",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
   },
   "blog/pet-vet-bill-vat.html": {
     "digest": "7ee3d08a0f81ab591e49ddbab7333e4e706b3e29943675c337af9c78de3dc116",
@@ -1090,8 +1095,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d05b9f84e1b392a2e9317dd41f12cd58e2e70f8c8a09142263e54232e1dcf96a",
-    "modified": "2026-12-07",
+    "digest": "5538e17d7e3877efbc31ba25f4e2fcc7d62e5f4994ce6a9c19c98124225a7e9d",
+    "modified": "2026-12-08",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

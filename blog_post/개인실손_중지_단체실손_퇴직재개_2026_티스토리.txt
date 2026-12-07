@@ -1,0 +1,39 @@
+<!-- 티스토리 제목 -->
+<!-- 개인 실손 중지 후 퇴직, 언제까지 재개해야 할까? -->
+
+<p data-ke-size="size16">마지막 출근이 12월 18일이고 회사 단체실손 보장이 12월 31일에 끝난다면, 개인 실손을 언제 다시 신청해야 할까요? 중지해 둔 개인 실손은 실제로 단체실손이 종료된 후 1개월 이내에 개인 보험사에 재개를 신청하는 것이 원칙입니다. 퇴직 전에 단체 보장 종료일, 재개 신청 접수일, 실제 보장 개시일 세 가지를 확인해 두면 공백을 줄일 수 있습니다.</p>
+<h2 data-ke-size="size26">첫째, 인사팀에서 단체실손 보장 종료일 받아두기</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">마지막 근무일이나 퇴사 서류에 찍힌 날짜만 보고 재개 일정을 잡으면 실제 보장 종료일과 어긋날 수 있습니다. 연차를 쓰고 출근을 먼저 끝내거나, 단체보험 계약에서 피보험자 자격 종료일을 따로 정한 경우가 있기 때문입니다. 예시에서는 회사 또는 단체보험사가 확인해 준 12월 31일이 기준입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">인사팀에는 ‘제 단체실손 자격이 어느 날까지 유효한가요? 개인 보험사에 제출할 종료일 확인 자료도 받을 수 있나요?’라고 물어보세요. 배우자나 자녀도 회사 단체보험을 이용 중이라면 각자 보장 종료일이 같은지 확인합니다. 퇴직 뒤 회사 계정에 접속하기 어려워지기 전에 필요한 증명이나 담당자 연락처를 챙겨두면 편합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">둘째, 개인 보험사에 신청 기한과 접수일 확인하기</h2>
+<p data-ke-size="size16">회사 단체보험과 개인보험이 서로 다른 회사에 가입돼 있다면, 기존 개인 실손을 다시 켜는 신청은 개인 실손을 중지해 둔 보험사에 합니다. 보장 종료일을 알려주고 1개월 기준으로 내 계약의 최종 신청일이 언제인지 확인하세요. ‘1개월’을 일괄해서 30일로 바꿔 계산하거나 상담 전화만으로 접수됐다고 생각하면 날짜가 어긋날 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">수신할 안내문을 미리 받아 필요한 서류와 제출 경로를 확인하세요. 상담만 기록된 건지 정식으로 재개 신청이 접수된 건지 구분하고, 접수번호나 문자 등 날짜가 확인되는 기록을 남겨두면 나중에 진행 상황을 확인하기 쉽습니다. 종료일부터 이미 한 달이 지났다면 보장이 자동으로 이어진다고 생각하기보다 보험사에 가능한 절차를 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">셋째, 개인 실손의 보장 개시일과 재개 상품 확인하기</h2>
+<p data-ke-size="size16">단체실손이 끝난 날, 개인 보험사가 신청을 받은 날, 개인 실손 보장이 실제로 시작되는 날은 각각 확인할 날짜입니다. 재개 신청을 기한 안에 접수했다고 중지 기간의 치료비가 모두 소급 보장된다고 볼 수는 없습니다. 진료 예정이 있다면 언제부터 어느 계약으로 보장되는지 보험사에 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">재개 후 보장 내용과 보험료도 확인할 항목입니다. 중지 전 상품으로 다시 시작할 수 있는 경우가 있지만 보장내용 변경주기가 지났다면 달라질 수 있습니다. 기존 보험 가입 때의 보장표와 재개 안내문을 나란히 두고 자기부담금, 남는 담보, 첫 납부일을 읽어보면 차이가 드러납니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">이직·휴직으로 단체실손이 달라질 때</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">다음 직장의 단체보험에 가입할 예정이라면 새 회사의 출근일과 실제 보장 개시일을 구분하세요. 새 단체보험이 입사 당일부터 시작하는지, 보험사에 가입자 명단이 넘어간 뒤 시작하는지에 따라 공백이 생길 수 있습니다. 기존 단체실손 종료 사실을 개인 보험사에 알리고 계약을 계속 중지할 수 있는지도 확인합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">휴직 중에는 회사마다 단체 보장이 유지되는 조건이 다를 수 있습니다. 직장을 옮기거나 휴직한다는 이유만으로 보장이 즉시 끝났다고 단정하기보다 가입 상태를 확인하세요. 중지 중 어느 쪽 보험에도 가입되지 않았던 기간이 길면 계약에 따라 재개 심사에 영향을 줄 수 있어, 날짜가 겹치거나 비는 구간을 미리 확인하는 편이 낫습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">퇴직 전에 남겨둘 세 날짜</h2>
+<p data-ke-size="size16">회사에서 받은 단체실손 종료일, 개인 보험사가 기록한 접수일, 보험사가 안내한 개인 실손 보장 개시일을 따로 적어두세요. 질문의 답은 ‘마지막 출근일부터’가 아니라 실제 단체실손 종료 후 1개월 이내입니다. 아직 중지할지 결정하는 중이라면 중지 기간에 남는 보장과 놓칠 수 있는 담보도 같이 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">월 지출을 정리할 때는 보장 재개 뒤 내는 민간 실손보험료와 급여에서 공제되는 국민건강보험료를 따로 적어두면 비교하기 쉽습니다. 퇴직 뒤 재취업으로 예상 급여를 확인하는 경우에도 두 항목을 구분해 계산하세요. 퇴직 전에 받은 안내문과 재개 접수번호는 같은 곳에 보관하세요. 보장 개시일에 보험료가 실제로 청구됐는지까지 확인하면 계약 상태를 다시 점검할 수 있습니다.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/income/insurance.html" style="display:inline-block;padding:.6em .9em;background:#184a67;color:white;border-radius:.35em;text-decoration:none">급여의 4대보험 공제액 계산하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">공식 자료</h2>
+<p data-ke-size="size16"><a href="https://www.fsc.go.kr/no010101/79180">금융위원회 개인·단체실손보험 중지 안내</a><br><a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=200201&flSeq=137459089#page=50">국가법령정보센터 금융감독원 표준사업방법서</a><br><a href="https://www.samsungfire.com/publication/pdf/ZPB449010_0_20260701_file1.pdf#page=103">삼성화재 2026년 7월 특약 예시</a><br><a href="https://fsc.go.kr/po010101/73428">금융위원회 단체·개인실손 연계 운영</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">실손보험금을 받고도 의료비 부담이 큰 상황이라면, 재난적의료비 지원에서 보험금이 어떻게 반영되는지 확인해 보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/catastrophicmedical2026</p>
+<!-- 개인실손중지, 단체실손보험, 실손보험재개, 퇴직실손, 실손중복가입, 보장공백, 실손보험, 퇴사체크리스트 -->
