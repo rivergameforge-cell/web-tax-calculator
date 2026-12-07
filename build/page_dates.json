@@ -360,7 +360,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "38ad84fec758f6817c6c44238dde2c9aa3908a62eaf1b57151123b72ff6a7254",
+    "digest": "b3b54bcb545d9eef3d5048c8a11ae2327f56435a16b29ffbca70fe99e37b8e5f",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -819,6 +819,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/tax-exempt-meal-allowance-2026.html": {
+    "digest": "8c30b8a989c5a743c4d648b7ca6639518b23b8ac5f195f62f9e42a2ade9abf0e",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
+  },
   "blog/telecom-unclaimed-refund-2026.html": {
     "digest": "56cb10a8d2e1f1844c97a56667809b1d6c44d6ef8b616395c813c314a8962260",
     "modified": "2026-12-02",
@@ -1045,7 +1050,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b7e8127d798713d0eb81220b3b1a4e49d50ab183316dd01f9ea3f030f06e7108",
+    "digest": "3ccedb6ec86c2116e98caaa0e58cc3b28bc5b1540e4f536b8e8c5c158023f7d6",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },

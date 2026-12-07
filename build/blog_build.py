@@ -2954,6 +2954,20 @@ POSTS = [
                   '법정 육아기 근로시간 단축을 검토한다면 단축 급여 계산과 근로자 신청 절차를 살펴보세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '식대_비과세_월20만원_구내식당_급여명세서_2026',
+     'slug': 'tax-exempt-meal-allowance-2026',
+     'category': 'labor',
+     'categoryLabel': '근로 세금',
+     'date': '2026-12-07',
+     'readMin': 5,
+     'showThumbnail': True,
+     'ctaHref': '/income/salary.html',
+     'ctaLabel': '식대를 반영해 급여 실수령액 계산',
+     'ctaHeading': '급여명세서의 비과세 식대를 확인했다면',
+     'ctaDescription': '세전 급여와 실제 비과세 금액을 입력해 월 실수령액을 추정할 수 있습니다.',
+     'related': [['/blog/salary-take-home.html', '급여명세서에서 보험료와 원천징수 세금을 나눠 확인하는 방법을 살펴보세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
