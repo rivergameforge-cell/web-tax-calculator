@@ -3013,6 +3013,21 @@ POSTS = [
                   '가족의 연말정산도 준비 중이라면 별도로 적용하는 장애인 추가공제와 필요한 증명서를 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '전입신고_확정일자_우선변제권_신고필증_2026',
+     'slug': 'move-in-fixed-date-lease-priority',
+     'category': 'real-estate',
+     'categoryLabel': '부동산',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/real-estate/commission.html',
+     'ctaLabel': '전세·월세 중개보수 계산',
+     'ctaHeading': '이사 전 중개보수도 계산해 보세요',
+     'ctaDescription': '전세금이나 월세 조건을 입력해 중개보수 상한을 가늠하고 계약서에 적힌 비용과 비교하세요.',
+     'related': [['/blog/hug-jeonse-guarantee-landlord-consent-2026.html',
+                  '확정일자와 별도로 전세보증금반환보증을 알아본다면 HUG의 통지 방식과 주택 유형별 서류를 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
