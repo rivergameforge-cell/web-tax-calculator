@@ -13,6 +13,7 @@ class SiteHTML(HTMLParser):
         self.elements = {}
         self.scripts = []
         self.links = []
+        self.meta_properties = {}
         self.feed(source)
 
     def position_offset(self):
@@ -21,6 +22,8 @@ class SiteHTML(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'meta' and attrs.get('property') and attrs.get('content'):
+            self.meta_properties.setdefault(attrs['property'], attrs['content'])
         if tag == 'script' and attrs.get('src'):
             self.scripts.append(attrs['src'])
         if tag == 'a' and attrs.get('href'):
@@ -30,7 +33,8 @@ class SiteHTML(HTMLParser):
             self.stack.append((tag, attrs.get('id'), self.position_offset()))
 
     def handle_startendtag(self, tag, attrs):
-        pass
+        if tag == 'meta':
+            self.handle_starttag(tag, attrs)
 
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):

@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ca2483ffa7f370f6859e0e2ec9c907a5064c0ad3a2e5e5f45d4129c61e1c6707",
+    "digest": "c99d0170c027e6351b066cc49655b39be01fc9fa57d35268d5cf926ce7718900",
     "modified": "2026-12-07",
     "published": "2026-05-05"
   },
@@ -949,6 +949,11 @@
     "modified": "2026-10-22",
     "published": "2026-10-17"
   },
+  "blog/yellow-umbrella-voluntary-surrender-tax.html": {
+    "digest": "422b0bbddfcec0b60404a3e6083eb868e8faa856c3f19cc584d238b2118e70e2",
+    "modified": "2026-12-07",
+    "published": "2026-12-07"
+  },
   "blog/youth-future-savings-contribution-2027.html": {
     "digest": "cc4e64b88a6fccbc218935cf71023089a2526d19c1a64341638e08f14b2f0d25",
     "modified": "2026-12-04",
@@ -1085,7 +1090,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "08a5f46d011c014256e0a1c7d2c2d52cc2e5d984a44b4bd9cc87fd6706569d45",
+    "digest": "d05b9f84e1b392a2e9317dd41f12cd58e2e70f8c8a09142263e54232e1dcf96a",
     "modified": "2026-12-07",
     "published": "2026-04-02"
   },

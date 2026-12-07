@@ -19,6 +19,8 @@ import json
 from html import escape as html_escape
 from pathlib import Path
 
+from site_html import SiteHTML
+
 ROOT = Path(__file__).resolve().parent.parent
 POST_DIR = ROOT / "blog_post"
 OUT_DIR = ROOT / "blog"
@@ -3073,6 +3075,21 @@ POSTS = [
                   '고인의 재산과 채무를 한 번에 조회하려면 안심상속 신청 기한과 조회 가능 항목을 확인하세요.']],
      'relatedHeading': '함께 읽으면 좋은 글',
      'customHtml': False},
+    {'file': '노란우산_중도해지_세금_해약환급금_2026',
+     'slug': 'yellow-umbrella-voluntary-surrender-tax',
+     'category': 'business',
+     'categoryLabel': '사업 세금',
+     'date': '2026-12-07',
+     'readMin': 4,
+     'showThumbnail': True,
+     'ctaHref': '/income/comprehensive.html',
+     'ctaLabel': '기타소득 합산 시 세금 비교하기',
+     'ctaHeading': '종합과세 대상이면 연간 소득을 합산해 보세요',
+     'ctaDescription': '이 도구는 연간 종합소득세를 추정합니다. 해약환급금의 원천징수와 입금액은 위의 방식과 실제 지급명세에서 확인하세요.',
+     'related': [['/blog/yellow-umbrella-income-deduction.html',
+                  '계약을 계속 유지한다면 납입액의 연간 소득공제 한도와 실제 세금 감소 계산을 확인하세요.']],
+     'relatedHeading': '함께 읽으면 좋은 글',
+     'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
@@ -3407,6 +3424,12 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     .related-articles h2 {{ margin: 0 0 14px; font-size: 17px; border: none; padding: 0; color: #1f2937; }}
     .related-articles a {{ display: block; padding: 12px 14px; background: #f3f4f6; border-radius: 8px; text-decoration: none; color: #1f2937; font-size: 14px; font-weight: 500; margin-top: 8px; }}
     .related-articles a:hover {{ background: #dbeafe; color: #1e40af; }}
+    .related-articles .related-card {{ display: flex; gap: 14px; align-items: center; background: #f8fafc; border: 1px solid #dbe4f0; padding: 12px; }}
+    .related-articles .related-card:hover {{ background: #eff6ff; border-color: #93c5fd; }}
+    .related-card img {{ flex: none; width: clamp(72px, 20vw, 122px); height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 6px; }}
+    .related-card span {{ min-width: 0; overflow-wrap: anywhere; }}
+    .related-card strong {{ display: block; line-height: 1.45; }}
+    .related-card small {{ display: block; margin-top: 4px; font-size: 13px; line-height: 1.5; color: #475569; }}
     footer {{ background: #111827; color: #9ca3af; padding: 32px 24px; text-align: center; font-size: 13px; margin-top: 60px; }}
     footer a {{ color: #d1d5db; text-decoration: none; margin: 0 8px; }}
     footer a:hover {{ color: white; }}
@@ -3477,6 +3500,34 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def render_related_link(href: str, reason: str) -> str:
+    link = html_escape(href)
+    label = html_escape(reason)
+    match = re.fullmatch(r'/blog/([a-z0-9-]+)\.html', href)
+    if not match:
+        return f'<a href="{link}">{label}</a>'
+
+    slug = match[1]
+    target = OUT_DIR / f'{slug}.html'
+    properties = SiteHTML(target.read_text(encoding='utf-8')).meta_properties if target.is_file() else {}
+    title = properties.get('og:title', reason)
+    image = properties.get('og:image', '')
+    thumbnail = ''
+    if re.fullmatch(r'(?:https://taxcalc\.co\.kr)?/thumbnails/[a-z0-9-]+\.(?:webp|png|jpe?g)', image):
+        alt = properties.get('og:image:alt', '')
+        if not alt:
+            source = next((meta for meta in POSTS if meta['slug'] == slug), None)
+            if source:
+                draft = POST_DIR / f'{source["file"]}.md'
+                if draft.is_file():
+                    alt = parse_post(draft)['thumbnail_alt']
+        thumbnail = (f'<img src="{html_escape(image)}" alt="{html_escape(alt)}" '
+                     'width="1200" height="630" loading="lazy" decoding="async">')
+    description = f'<small>{label}</small>' if reason != title else ''
+    return (f'<a class="related-card" href="{link}">{thumbnail}'
+            f'<span><strong>{html_escape(title)}</strong>{description}</span></a>')
+
+
 def render_post(meta: dict, parsed: dict) -> str:
     """단일 글 HTML 생성."""
     import json
@@ -3490,7 +3541,7 @@ def render_post(meta: dict, parsed: dict) -> str:
             modified = max(modified, match[1])
 
     related_html = "\n      ".join(
-        f'<a href="{h}">{l}</a>' for h, l in meta.get("related", [])
+        render_related_link(href, reason) for href, reason in meta.get("related", [])
     )
     if not related_html:
         related_html = '<a href="/blog/">다른 글 더 보기</a>'
