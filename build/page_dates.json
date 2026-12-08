@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b88bd837b9aa579a2d4049da4daccced70091149ddf58abdcde3915bcd1739b3",
+    "digest": "7e7921b6697c47a45d723f08136c9212861b143d3484b45f1d041208b2c40f59",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -919,6 +919,11 @@
     "modified": "2026-10-22",
     "published": "2026-10-19"
   },
+  "blog/vehicle-tax-scrap-refund-2026.html": {
+    "digest": "e0d123345ea5dc03aa5e0dcb2a7e749a3ea7f58fe4bb5914021fddd667b0b6ee",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/wage-arrears-delay-interest-2026.html": {
     "digest": "b8dbf6257a732f04db308e44b23de53b90b78b661e8e25e9e54c99fbf6c7b5f3",
     "modified": "2026-12-07",
@@ -1105,7 +1110,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9d6d91c8104c7700fde48d81944c5f614878b13b3d4e8a3fb181b139bd2ee6d5",
+    "digest": "351a9ea1c9db26f24b9d90b61bb330f12577e833f048b126bfa86fab3e7a9139",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
