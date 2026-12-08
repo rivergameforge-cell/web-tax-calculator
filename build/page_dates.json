@@ -385,7 +385,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cd0e394ff379ee8eb6b8de75c47bca219c572c45636fe9bb945d65250cb18c7d",
+    "digest": "f74daa3cad32d6f92b1a3bd876eae7f090f89f7ef1fe2a1361837f76a54eecd6",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -703,6 +703,11 @@
     "digest": "0e5841d8f28403ce29a3b00bc0b9c657c90ab622558bd0755c41aa88cacde5c3",
     "modified": "2026-11-10",
     "published": "2026-05-19"
+  },
+  "blog/pension-early-claim-reduction-2026.html": {
+    "digest": "47309a22093398182c425bd359d5b83b3e46bee63309354a8e8546aa90585aa5",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
   },
   "blog/pension-loss-tax-credit.html": {
     "digest": "9bd846f6286cd70b64772caa34dc3515afd8c57408f5de972e1859da5cc33ace",
@@ -1135,7 +1140,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b573a8f097ae745059564ae1de3a3a3a9eb8cedc14114bde3d2320ae5ab397a0",
+    "digest": "2ed86ccceb19150492bceee6c4217fd1a8bf65ad1c0ed85bf1852a0cdff31b15",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
