@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ccdd1be9d092e0e7b141becf873b8000f62af1311b86c9d4ef8340a884e9d8d1",
+    "digest": "1f298532b3656d61676e00bce407cc3dd11e268306f88fedef8a797aac6d39b4",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -899,6 +899,11 @@
     "modified": "2026-11-19",
     "published": "2026-11-19"
   },
+  "blog/vehicle-inspection-late-fee-2026.html": {
+    "digest": "f272319f166297343fa61096b298f1aef53f6b35cfa295be5079732896fda187",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/vehicle-installment-calculation.html": {
     "digest": "b87cb115d93acc5a7f6ca587ec545376e5570ec4bc2bc2bc689c9504874ecf06",
     "modified": "2026-11-10",
@@ -1115,7 +1120,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5807d1eb8ca94d72d1365465596d254a051b35807ed7e6cdf5379a1653d2e350",
+    "digest": "18be9f31fbd19d1c6e05a7d32d9e82a74c42c7cd9c20d553cce86194ab8b9dfd",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
