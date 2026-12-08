@@ -1,0 +1,38 @@
+<!-- 티스토리 제목 -->
+<!-- 보금자리론 중도상환수수료, 한 달 기다렸다 갚을까? -->
+
+<p data-ke-size="size16">보금자리론 중도상환수수료가 0원이 되는 날까지 30일 남았는데 여윳돈 1,000만 원이 생겼다면, 한 달을 기다리는 동안에도 대출이자는 발생합니다. 아래 가정에서 오늘 갚을 때 수수료는 약 1,370원입니다. 기다릴지 정하려면 수수료와 함께 한 달치 대출이자, 그 돈을 가지고 있을 때의 세후 이자까지 비교해 보세요.</p>
+<h2 data-ke-size="size26">수수료가 없어질 날부터 확인해 보세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">집을 살 때 은행에서 약정서에 서명한 날과 실제로 대출을 받은 날이 달랐다면 거래내역에서 최초 실행일을 찾으세요. 일반 보금자리론은 이 날부터 3년 이내에 원금을 미리 갚으면 남은 일수에 따라 수수료가 줄어듭니다. 화면에서 수수료가 0원으로 표시되는 첫 상환 가능일까지 확인해 두면 한 달 뒤라는 말을 날짜로 바꿀 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">이 글에서는 3년 구간을 1,095일로 두고 30일이 남았으며 약정 수수료율 0.5%를 적용받는 경우를 가정합니다. 이번에 갚는 원금이 1,000만 원이므로 1,000만 원에 0.5%와 30일을 1,095일로 나눈 비율을 곱하면 약 1,370원입니다. 기존 대출에 다른 약정이나 면제가 적용된다면 화면의 예상 수수료가 달라집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">오늘 갚는 비용과 기다리는 비용을 비교하세요</h2>
+<p data-ke-size="size16">지금 갚으면 약 1,370원을 수수료로 내고, 그 1,000만 원을 한 달 동안 예금 등에 두었을 때 얻을 수 있는 이자도 포기합니다. 세후 연 2%로 30일 동안 이자를 받을 수 있다고 단순 계산하면 약 1만 6,438원입니다. 두 비용을 더하면 약 1만 7,808원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">반대로 30일을 기다리면 수수료가 0원이 될 수 있지만 그동안 갚지 않은 원금에는 이자가 붙습니다. 비교하려는 원금 1,000만 원이 30일 동안 그대로이고 대출금리가 연 4%라면, 365일 기준 이자는 약 3만 2,877원입니다. 이 조건에서는 대출이자가 앞의 수수료와 포기할 예금이자 합계보다 약 1만 5천 원 큽니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">금리와 잔액이 일정하다는 가정으로 두 날짜의 비용 차이만 본 예입니다. 중간에 정기 납입일이 있으면 원금 흐름과 납입 일정이 달라집니다. 예금을 깨야 한다면 원래 표시된 금리보다 중도해지 시 받을 금액이 얼마나 되는지 확인해 예금에 남기는 쪽의 이자를 비교해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">보금자리론 부분상환 금액을 같은 조건으로 조회하세요</h2>
+<center><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-2792604427181547" data-ad-slot="4883327520" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></center>
+<p data-ke-size="size16">대출을 관리하는 금융기관의 앱이나 공사 서비스에서 상환 내역을 확인하세요. 같은 원금 1,000만 원을 두고 오늘과 수수료가 없을 것으로 예상하는 날짜의 수수료를 비교합니다. 미래 날짜가 조회되지 않으면 금융기관에 두 날에 상환할 경우의 수수료와 실제 처리 가능일을 문의해 보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">상환 화면에는 원금과 수수료 외에도 이미 발생한 이자가 표시될 수 있습니다. 오늘 결제금액을 보여 주는 숫자와 한 달 일찍 갚음으로써 앞으로 줄어들 이자에는 차이가 있습니다. 부분 상환으로 차감되는 원금과 실제 결제하는 금액을 각각 받아 두면 두 날짜를 같은 기준으로 비교하기 쉽습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">면제 여부와 다음 납입액도 함께 물어보세요</h2>
+<p data-ke-size="size16">공사는 신청 당시 사회적배려층이나 3자녀 이상 다자녀 우대금리 적용 대상자, 전세사기피해자 보금자리론 이용자에 대한 수수료 면제를 안내합니다. 예전에 실행한 대출이라면 신청 시점과 계좌의 조건을 함께 보세요. 이번에 갚을 원금을 입력해 수수료가 어떻게 표시되는지 확인하면 계획이 더 분명해집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">일부 원금을 갚은 다음에 언제 얼마를 납입하는지도 알아두면 좋습니다. 납입일이 가까울 때는 예정된 자동이체와 부분 상환 결제가 각각 처리되는지 확인하세요. 당장 생활비나 예정된 지출로 써야 할 돈이 있다면 통장에서 남겨 둘 금액을 정하고 상환 원금을 그 안에서 조절할 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">한 달 기다릴지는 수수료와 이자를 더해 판단하세요</h2>
+<p data-ke-size="size16">이 사례에서는 오늘 갚는 비용을 약 1만 7,808원, 기다리는 동안 부담할 대출이자를 약 3만 2,877원으로 봤습니다. 내 약정에 맞춰 수수료, 30일 동안의 대출이자, 보유할 때의 세후 이자를 다시 적어 보세요. 상환 뒤 생활비가 모자라지 않는지와 다음 납입액까지 확인하면 날짜를 정하기 쉬워집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16">남은 원금과 금리, 대출 기간으로 원리금 흐름을 비교할 때는 아래 계산기를 쓸 수 있습니다. 상환 당일에 적용되는 수수료와 변경된 납입 일정은 대출을 관리하는 곳에서 별도로 확인하세요.</p>
+<p data-ke-size="size16"><a href="https://taxcalc.co.kr/loan/calculator.html" style="display:inline-block;padding:.6em .9em;background:#184a67;color:#fff;border-radius:.35em;text-decoration:none">대출 상환액 비교하기</a></p>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">함께 읽으면 좋은 글</h2>
+<p data-ke-size="size16">기존 주택대출을 일부 갚는 방법과 다른 대출로 갈아타는 방법을 함께 알아보고 있다면, 아래에서 대환 신청 조건을 확인해 보세요.</p>
+<p data-ke-size="size16">https://kwonriver.co.kr/entry/birthmortgagerefinance2026</p>
+<!-- 해시태그 보금자리론, 보금자리론중도상환수수료, 보금자리론조기상환수수료, 부분상환, 주택담보대출, 대출이자 -->

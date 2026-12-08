@@ -385,7 +385,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f74daa3cad32d6f92b1a3bd876eae7f090f89f7ef1fe2a1361837f76a54eecd6",
+    "digest": "f3a9a2bad88fe2ec9977e9c01656ce7914299ec00963fef7ea88dd8328718f93",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -568,6 +568,11 @@
     "digest": "e5245b03a54d77fa71cce0b553d1e90354721860d2ff8f99198fd66ad878b720",
     "modified": "2026-10-22",
     "published": "2026-05-28"
+  },
+  "blog/mortgage-fixed-rate-prepayment-fee-2026.html": {
+    "digest": "5fc6c48a965b8880249af557490a1b14ddb8e98576e0ee305ff50da169243aab",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
   },
   "blog/mortgage-interest-income-deduction.html": {
     "digest": "7a71e2f84204b00d668e21719b3c0e593781437366e0f19665e37d52c1e3b8d8",
@@ -1140,7 +1145,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2ed86ccceb19150492bceee6c4217fd1a8bf65ad1c0ed85bf1852a0cdff31b15",
+    "digest": "b9d898b29223a10d49846677d8fba5e2c08de5f1e5c1fec35013cef7ff889b9a",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
