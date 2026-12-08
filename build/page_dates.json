@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f781a17d5571b8fb1416ba8b46d2b53ce65336d67466ea326246e7b955378fd6",
+    "digest": "b88bd837b9aa579a2d4049da4daccced70091149ddf58abdcde3915bcd1739b3",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -448,6 +448,11 @@
     "digest": "d0e6427e3c4beeaf8756f9b7b4453d6b792283c0644e93bbd6bc8ec6fa886f2b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/late-lease-report-penalty-2026.html": {
+    "digest": "2cc94df1e4b5912e5a2c484c322a4625f2f84055dbf4337d5f64dddd4cea6901",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
   },
   "blog/leasehold-registration-order-2026.html": {
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
@@ -1100,7 +1105,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "29e290b575c16507b62b37d38df9568ec70dd2b78442891d37ecec94750d62e8",
+    "digest": "9d6d91c8104c7700fde48d81944c5f614878b13b3d4e8a3fb181b139bd2ee6d5",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
