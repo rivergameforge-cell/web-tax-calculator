@@ -354,6 +354,11 @@
     "modified": "2026-12-06",
     "published": "2026-12-06"
   },
+  "blog/housing-rental-business-status-report-2027.html": {
+    "digest": "cb2f475f438f56eaa4caea8fffb4921057dcd75b99e9e4f0f3db119f20d897d4",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/housing-stability-scholarship-youth-rent-2027.html": {
     "digest": "74971b159505b74db52c014f10fd784868e7e08b6b43c514f84153fd85c9d8d6",
     "modified": "2026-12-05",
@@ -375,7 +380,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d65b29d649428ec51f9afcab3fd05a282ed620c487add35afbebf7975f10760e",
+    "digest": "838fd963dca2c969e7f4eadcf5d7da7562a40bd6b32dceb00415bc0362ca8452",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -1125,7 +1130,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7c904e3c031c83820c7605a1fb6ae93c8c1c53ca3cbb5193dfde81afa9f96ed1",
+    "digest": "4044eb1fc8420861d3d858f0b1f7b28c0bfb9407b7ccd63cb34cb3365fba5bf2",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
