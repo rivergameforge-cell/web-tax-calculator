@@ -249,6 +249,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/family-caregiver-home-care-2026.html": {
+    "digest": "38a0d1ac568861fc0fc02cef3caeca6aaf64dc6ce9f01e862542a89c90da9ce7",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/family-loan-promissory-note-gift-tax.html": {
     "digest": "bab551887dc673f7569b1e3cb8b85b07bae1c296afef3e30443741bfaf27e366",
     "modified": "2026-11-15",
@@ -380,7 +385,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "838fd963dca2c969e7f4eadcf5d7da7562a40bd6b32dceb00415bc0362ca8452",
+    "digest": "cd0e394ff379ee8eb6b8de75c47bca219c572c45636fe9bb945d65250cb18c7d",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -1130,7 +1135,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4044eb1fc8420861d3d858f0b1f7b28c0bfb9407b7ccd63cb34cb3365fba5bf2",
+    "digest": "b573a8f097ae745059564ae1de3a3a3a9eb8cedc14114bde3d2320ae5ab397a0",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
