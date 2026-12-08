@@ -390,8 +390,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "947c509e952459ad10c55408d8a68343d3c401381139027f4a2f23d0b7082a55",
-    "modified": "2026-12-08",
+    "digest": "d067a2e22b8f239cbaf2f9a09004a0109e193b23809a474baf4864ce5774ffa9",
+    "modified": "2026-12-09",
     "published": "2026-05-05"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -984,6 +984,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/year-end-tax-bulk-data-consent-2026.html": {
+    "digest": "7a79a033974d42852609c9608fd86275a57f09c7571bf8d0407a8f028cdad398",
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
+  },
   "blog/year-end-tax-correction-2026.html": {
     "digest": "ca1270193fb369fc6490b998247edc672060650fec791dbf3d6a19f376ed3bf6",
     "modified": "2026-12-02",
@@ -1150,8 +1155,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4952dab482c4bef6e71f1542d16925a48f02eff88991a8b47c830cd449e81a1b",
-    "modified": "2026-12-08",
+    "digest": "4a184da067ab2dff38a938c8c3a77217662796db7e01f5d1e12ecaae0a2f0b40",
+    "modified": "2026-12-09",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
