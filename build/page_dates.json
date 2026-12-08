@@ -329,6 +329,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/health-special-calculation-renewal-2026.html": {
+    "digest": "f4b7a7ed687957d1341f7b99f1ade8eea49f6b83a10ce52d97369c429b960305",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/hearing-aid-health-insurance-benefit-2026.html": {
     "digest": "1686fdf9f1142fdf65bfd8872f2fdf4069bbd802cb873c15b5a9537c27fb34b9",
     "modified": "2026-12-06",
@@ -385,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f3a9a2bad88fe2ec9977e9c01656ce7914299ec00963fef7ea88dd8328718f93",
+    "digest": "947c509e952459ad10c55408d8a68343d3c401381139027f4a2f23d0b7082a55",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -1145,7 +1150,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b9d898b29223a10d49846677d8fba5e2c08de5f1e5c1fec35013cef7ff889b9a",
+    "digest": "4952dab482c4bef6e71f1542d16925a48f02eff88991a8b47c830cd449e81a1b",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
