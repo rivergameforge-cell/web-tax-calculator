@@ -370,7 +370,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7e7921b6697c47a45d723f08136c9212861b143d3484b45f1d041208b2c40f59",
+    "digest": "ccdd1be9d092e0e7b141becf873b8000f62af1311b86c9d4ef8340a884e9d8d1",
     "modified": "2026-12-08",
     "published": "2026-05-05"
   },
@@ -874,6 +874,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/unused-annual-leave-promotion-pay-2026.html": {
+    "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
+    "modified": "2026-12-08",
+    "published": "2026-12-08"
+  },
   "blog/used-car-income-deduction.html": {
     "digest": "fa308ab5c7a1abef2d43f362e010dda5bce692b875b7e0f8ac22522952edef6f",
     "modified": "2026-12-01",
@@ -1110,7 +1115,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "351a9ea1c9db26f24b9d90b61bb330f12577e833f048b126bfa86fab3e7a9139",
+    "digest": "5807d1eb8ca94d72d1365465596d254a051b35807ed7e6cdf5379a1653d2e350",
     "modified": "2026-12-08",
     "published": "2026-04-02"
   },
