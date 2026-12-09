@@ -99,6 +99,11 @@
     "modified": "2026-11-16",
     "published": "2026-07-19"
   },
+  "blog/credit-point-refund-2026.html": {
+    "digest": "b98a2b200ad57cbe6f078d19aa0704ff6f79d1612675acc6f5b2eb294295eee6",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "blog/csat-application-fee-tax-credit-2026.html": {
     "digest": "4cb4831afcacb59f5e503025480894f4eae34207ddfe990a78d23ede3486497d",
     "modified": "2026-11-29",
@@ -390,7 +395,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "836b2aa457f38436c8d5b95c7ee4bd5c7145a2811c59a0a85c7e572d2a970d3b",
+    "digest": "4724b15ca9804895832fa5b860609c3c2aaf1b142db4b21136f6f81d6fc21913",
     "published": "2026-05-05",
     "modified": "2026-12-09"
   },
@@ -1190,7 +1195,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "62d0b54e8593351df909cc903f317383c6175ad164642ed50ff982191b4feb4a",
+    "digest": "a22ce3aca56b77e988a15d708de3cbf5db6f20b2670886d5b4901f3da536a19e",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
