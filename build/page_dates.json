@@ -395,9 +395,9 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4724b15ca9804895832fa5b860609c3c2aaf1b142db4b21136f6f81d6fc21913",
+    "digest": "eaca51ec752a03b81e96faa3e65501858e97f626b714d59e06ddbd66e5c7a254",
     "published": "2026-05-05",
-    "modified": "2026-12-09"
+    "modified": "2026-12-10"
   },
   "blog/industrial-accident-temporary-disability-wage-2026.html": {
     "digest": "359084fc780818766366394baeda088208239823a25f8932ed73076cd07d7021",
@@ -864,6 +864,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/simplified-business-income-statement-monthly-2026.html": {
+    "digest": "30d435403817d671d95d0aad4508d944f643fef5ffa604717cddb4db1e6df0cf",
+    "published": "2026-12-10",
+    "modified": "2026-12-10"
+  },
   "blog/simplified-vat-payment-exemption-threshold-2026.html": {
     "digest": "e4cd8d72f97baf4ee4259056e77043746f419bc9d36f919389f15f4999b1455c",
     "published": "2026-12-09",
@@ -1195,9 +1200,9 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a22ce3aca56b77e988a15d708de3cbf5db6f20b2670886d5b4901f3da536a19e",
+    "digest": "af54c63ec71224078acf1d05a1df1119e8f2b0a983d3ebae311ef6a89e05c1fb",
     "published": "2026-04-02",
-    "modified": "2026-12-09"
+    "modified": "2026-12-10"
   },
   "inherit/gift.html": {
     "digest": "f6e11ab7427e1ce4e769c68b3ee1eb620c8189e47d72cd9af81e16bbb1ec6405",
