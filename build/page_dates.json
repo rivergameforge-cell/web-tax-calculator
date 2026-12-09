@@ -395,7 +395,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "eaca51ec752a03b81e96faa3e65501858e97f626b714d59e06ddbd66e5c7a254",
+    "digest": "eb66d2884a7251ccdbbb1a184fbe3356da07bff99b8fbc33fef25d3328b91030",
     "published": "2026-05-05",
     "modified": "2026-12-10"
   },
@@ -778,6 +778,11 @@
     "digest": "ef5825c8084b476e1cd94b587bffb43bf9f7106f592486ca7ecbed0ddb0dea34",
     "modified": "2026-11-10",
     "published": "2026-05-19"
+  },
+  "blog/protected-living-expense-account-monthly-cap-2026.html": {
+    "digest": "426b00ab9ad1d2d4d2f7f244fd1db875d3e8e1e525bfd8a70547f0be842cb7bc",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
   },
   "blog/real-estate-commission.html": {
     "digest": "f59fac69018aab3658d999448ef1df6af73a24d19d2750ab808c3b228ef990fb",
@@ -1200,7 +1205,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "af54c63ec71224078acf1d05a1df1119e8f2b0a983d3ebae311ef6a89e05c1fb",
+    "digest": "c6223fabd63b1250c71e18663f04ccfda67b2de72251b999ad6051ce2f3b0532",
     "published": "2026-04-02",
     "modified": "2026-12-10"
   },
