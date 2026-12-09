@@ -390,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5ed78095c06185765d1a94c5f2694f56ec9daed92bf93f4fe150d2b219e564a8",
+    "digest": "64a9e0070598a045a5021c00f29c995e65203d3de4920319df14a2b31b9df30f",
     "published": "2026-05-05",
     "modified": "2026-12-09"
   },
@@ -934,6 +934,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/vat-business-card-registration-before-2026.html": {
+    "digest": "9ff339eb96f214aacb0c4847b5d5f1a7e36a9c41ff48e6398834c787db1887bd",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "blog/vat-refund-output-input-tax.html": {
     "digest": "24b60d6f4a02f4f9c8546e012383b77a4c1245205f97e87ebf1c3a008a859cc8",
     "modified": "2026-10-22",
@@ -1180,7 +1185,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a7d3d058d661429facfbeab8ba81b934f7a3481225abc96cb082f915c81988ad",
+    "digest": "f06bef32b8a47987de8695a629e15503cb75fc6144fba8aaf3019572389e3a9f",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
