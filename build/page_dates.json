@@ -390,9 +390,9 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "42a1d3da577093cf99aa533b908a5e866cd4bff77b30161c25feac38a021c315",
-    "modified": "2026-12-09",
-    "published": "2026-05-05"
+    "digest": "1406e523b3529b3a40835bf17ca24a40792e659020cb94fa707ab276814a2b2a",
+    "published": "2026-05-05",
+    "modified": "2026-12-09"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
     "digest": "3399322fd276f545d3b81a9b64b20585ff2a795343fc3648d528ff2ed816a91c",
@@ -458,6 +458,11 @@
     "digest": "7b4865446d7de5da5de5f37ef30a65ac0023bddddfb07ec188512b81d111f802",
     "modified": "2026-12-06",
     "published": "2026-12-06"
+  },
+  "blog/k-pass-all-card-refund-comparison-2026.html": {
+    "digest": "908e4ad4a4cec7a1f4037a7a2ad4718f1c994e541a0d1bb98e8d54bbc4e447dd",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
   },
   "blog/kepco-energy-cashback-december-2026.html": {
     "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
@@ -1160,9 +1165,9 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b06b4bd5fab965b1cabc85e589c062e47b85d964b6c12e6efaba5c8ce9da0399",
-    "modified": "2026-12-09",
-    "published": "2026-04-02"
+    "digest": "48ab7a801bf1d9e0d4422ec9c2473b25fed34c430e5c87f814c867cbdd09338f",
+    "published": "2026-04-02",
+    "modified": "2026-12-09"
   },
   "inherit/gift.html": {
     "digest": "f6e11ab7427e1ce4e769c68b3ee1eb620c8189e47d72cd9af81e16bbb1ec6405",
