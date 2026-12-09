@@ -390,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "90e1fbca94826c237c3788fb55c58056b0ec8194247870a18eefee271c9d5f20",
+    "digest": "5ed78095c06185765d1a94c5f2694f56ec9daed92bf93f4fe150d2b219e564a8",
     "published": "2026-05-05",
     "modified": "2026-12-09"
   },
@@ -919,6 +919,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/unemployment-recognition-job-activity-evidence-2026.html": {
+    "digest": "fceedffed5a0a6b963908ecfe5f0d068e24ee6afe8cf6a0a7cd66c2a3c2a487e",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "blog/unused-annual-leave-promotion-pay-2026.html": {
     "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
     "modified": "2026-12-08",
@@ -1175,7 +1180,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7fcb8827c18a1e5d947589bdf008271b54649f712411c1d75d14dd2f2d341bf5",
+    "digest": "a7d3d058d661429facfbeab8ba81b934f7a3481225abc96cb082f915c81988ad",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
