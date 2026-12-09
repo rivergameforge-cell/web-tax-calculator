@@ -390,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "64a9e0070598a045a5021c00f29c995e65203d3de4920319df14a2b31b9df30f",
+    "digest": "836b2aa457f38436c8d5b95c7ee4bd5c7145a2811c59a0a85c7e572d2a970d3b",
     "published": "2026-05-05",
     "modified": "2026-12-09"
   },
@@ -794,6 +794,11 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/rent-tacit-renewal-tenant-notice-2026.html": {
+    "digest": "7e170ee5abeafb7a439b82da906cacdc99dfa2227054225c7fdad23ba94265c7",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "blog/resident-tax-august-guide.html": {
     "digest": "464412066fba56bd0677affc0f8f001a9efb08afc91b99b9c44769cbcb3f4002",
     "modified": "2026-10-22",
@@ -1185,7 +1190,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f06bef32b8a47987de8695a629e15503cb75fc6144fba8aaf3019572389e3a9f",
+    "digest": "62d0b54e8593351df909cc903f317383c6175ad164642ed50ff982191b4feb4a",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
