@@ -390,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1406e523b3529b3a40835bf17ca24a40792e659020cb94fa707ab276814a2b2a",
+    "digest": "5de24b086072aabb39968b7cb71d685c78c50a18d0ff58c5ea730fbd6b539ece",
     "published": "2026-05-05",
     "modified": "2026-12-09"
   },
@@ -849,6 +849,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/simplified-vat-payment-exemption-threshold-2026.html": {
+    "digest": "e4cd8d72f97baf4ee4259056e77043746f419bc9d36f919389f15f4999b1455c",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "blog/simplified-wage-arrears-payment-2026.html": {
     "digest": "bf100b970aaea10f2f7c37e4ae6acd07f8fb7415896b732779b63bf20a3d1b6e",
     "modified": "2026-12-04",
@@ -1165,7 +1170,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "48ab7a801bf1d9e0d4422ec9c2473b25fed34c430e5c87f814c867cbdd09338f",
+    "digest": "f55d8a3ce5b25621f4e5bad9b0f4dd7da099ba9fc80fdbedf18f935fd092b0c6",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
