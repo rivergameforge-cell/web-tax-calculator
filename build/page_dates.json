@@ -390,8 +390,13 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5de24b086072aabb39968b7cb71d685c78c50a18d0ff58c5ea730fbd6b539ece",
+    "digest": "90e1fbca94826c237c3788fb55c58056b0ec8194247870a18eefee271c9d5f20",
     "published": "2026-05-05",
+    "modified": "2026-12-09"
+  },
+  "blog/industrial-accident-temporary-disability-wage-2026.html": {
+    "digest": "359084fc780818766366394baeda088208239823a25f8932ed73076cd07d7021",
+    "published": "2026-12-09",
     "modified": "2026-12-09"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
@@ -1170,7 +1175,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f55d8a3ce5b25621f4e5bad9b0f4dd7da099ba9fc80fdbedf18f935fd092b0c6",
+    "digest": "7fcb8827c18a1e5d947589bdf008271b54649f712411c1d75d14dd2f2d341bf5",
     "published": "2026-04-02",
     "modified": "2026-12-09"
   },
