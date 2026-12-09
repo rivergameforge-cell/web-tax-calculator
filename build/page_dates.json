@@ -390,7 +390,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d067a2e22b8f239cbaf2f9a09004a0109e193b23809a474baf4864ce5774ffa9",
+    "digest": "42a1d3da577093cf99aa533b908a5e866cd4bff77b30161c25feac38a021c315",
     "modified": "2026-12-09",
     "published": "2026-05-05"
   },
@@ -1024,6 +1024,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/youth-housing-dream-interest-tax-exemption-2026.html": {
+    "digest": "e98435f16c720673acad222a1374f606372ce9c9dae8f59a3dc100a785583d61",
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
+  },
   "blog/youth-leap-account-early-withdrawal-2026.html": {
     "digest": "20e93d17524550bf062a72da62ac220ba78904ac6c5e9f8c22e0d0943cca5a39",
     "modified": "2026-11-30",
@@ -1155,7 +1160,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4a184da067ab2dff38a938c8c3a77217662796db7e01f5d1e12ecaae0a2f0b40",
+    "digest": "b06b4bd5fab965b1cabc85e589c062e47b85d964b6c12e6efaba5c8ce9da0399",
     "modified": "2026-12-09",
     "published": "2026-04-02"
   },
