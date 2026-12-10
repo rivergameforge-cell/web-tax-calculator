@@ -189,6 +189,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/dormant-deposit-online-payment-2026.html": {
+    "digest": "9f5e69e7c13d296b7466e47f35200c57e982d6537fc0c69834df52e43eb83eaa",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/dsr-calculation-guide.html": {
     "digest": "9b40781389181f4efb7b39e42801b04f2b10dcde52ac7dce340de81a8f1a64fc",
     "modified": "2026-10-22",
@@ -405,7 +410,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "76ce8b2940a94d70f1aeeebddb01438bb0844d6dd23bd59ea6fb91cced5c2d34",
+    "digest": "1f2d1b2f90fe27feb0345c5f4e525e17d730d6fcf6c8e19ddebf3a1eb254f1b3",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -1225,7 +1230,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "df11daef2a41d6554120dcd03b91c3eebe4c766ea6d733534c7f766b672afcca",
+    "digest": "e044628eed6bfedca2b62b3a9aee54701a650c9b4d26fdf49fae91647387ed0c",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
