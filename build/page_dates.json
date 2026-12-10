@@ -415,7 +415,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "3d567ffea93f5489ade0e05608de041df81ff572c87e81da148a31db97b78090",
+    "digest": "08b01b82012a18232328a8b0c71ccd387137317771f043e74baebdec8a243294",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -969,6 +969,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/unemployment-benefit-resignation-childcare-2026.html": {
+    "digest": "609d3ecbab0d596f1066a7f7ce979cb43efb3e6e110eb73acb94f435ab74e43f",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/unemployment-pension-credit-2026.html": {
     "digest": "31c842aca054a3aee0fea076fcbde06728911a811b3a140687f4338051b6b7c4",
     "modified": "2026-12-01",
@@ -1240,7 +1245,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9cbba0a16f0ac07583e0dc64b9fb4d0b4491778cd592f5d2b881b9e2f7a633d7",
+    "digest": "0398614f12a001f313c35abe7388a4d3cae4da3eb7e52d6fc6e10b8609d8b717",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
