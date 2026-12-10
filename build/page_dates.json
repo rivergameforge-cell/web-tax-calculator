@@ -354,6 +354,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/health-practice-incentive-preventive-management-2026.html": {
+    "digest": "e5fc5a11638e6b522e4fda22de607d4b55d171e88729781e8ad5d8d4b75a4c13",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/health-special-calculation-renewal-2026.html": {
     "digest": "f4b7a7ed687957d1341f7b99f1ade8eea49f6b83a10ce52d97369c429b960305",
     "modified": "2026-12-08",
@@ -420,7 +425,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c6c605da1f4d4d56111bd0fb75bce62480b69e63c8bd1d0a1c69b1f026636c2c",
+    "digest": "033e5738300be7aa6019acf375763088eb8365d037080e8470ecda2b327b853c",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -1255,7 +1260,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "07ad16b55cb93c114793c844f1df78d1a221342a8eac1138c2081e8c3de5fd04",
+    "digest": "4121baaa14d9f28b185104d2be98287f35c9ca09b3590be7294b1cf4b5bc4692",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
