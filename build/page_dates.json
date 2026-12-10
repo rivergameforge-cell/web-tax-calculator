@@ -104,6 +104,11 @@
     "modified": "2026-11-16",
     "published": "2026-07-19"
   },
+  "blog/credit-card-installment-payment-dispute-2026.html": {
+    "digest": "116d62facd7e3b49e4a2d96abc6eabde32981e78ec4b52f75644f0273825df2a",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/credit-point-refund-2026.html": {
     "digest": "b98a2b200ad57cbe6f078d19aa0704ff6f79d1612675acc6f5b2eb294295eee6",
     "published": "2026-12-09",
@@ -415,7 +420,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d3a738e46dd4c5ba4efdcd2b623bd8e24e463326427282075d05638b75de0b47",
+    "digest": "c6c605da1f4d4d56111bd0fb75bce62480b69e63c8bd1d0a1c69b1f026636c2c",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -1250,7 +1255,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b2d77c45ab7a6f98f4c2e736dc1ca285868bb913e74f2ff1a2b4c0d32af34fae",
+    "digest": "07ad16b55cb93c114793c844f1df78d1a221342a8eac1138c2081e8c3de5fd04",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
