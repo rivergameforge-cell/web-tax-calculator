@@ -404,13 +404,18 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/hug-jeonse-guarantee-performance-claim-2026.html": {
+    "digest": "94c5e6d5e6c0d9109a970b1359da54884116543dee4c6ea05e276f434f37c4f8",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/income-tax-penalty-late-filing.html": {
     "digest": "f11856020db8c79717e7ff7bcffeda0bc684adba30d696c4a67a3f0217ee3918",
     "modified": "2026-10-22",
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1f2d1b2f90fe27feb0345c5f4e525e17d730d6fcf6c8e19ddebf3a1eb254f1b3",
+    "digest": "6b8919b87828d9d4fc95bde25ee411c3b0e0109010615c20f7ccec0aa90c32f4",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -1230,7 +1235,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e044628eed6bfedca2b62b3a9aee54701a650c9b4d26fdf49fae91647387ed0c",
+    "digest": "abefb753724b5943aba5ec9a4f270f5d135d2b00b9fd20d97d51ec53cf96eaa2",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
