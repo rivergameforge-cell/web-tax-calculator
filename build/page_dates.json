@@ -395,7 +395,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "eb66d2884a7251ccdbbb1a184fbe3356da07bff99b8fbc33fef25d3328b91030",
+    "digest": "29229fcb8436089d16448caf32386c29b6278e14a4efe6f54058585284942385",
     "published": "2026-05-05",
     "modified": "2026-12-10"
   },
@@ -623,6 +623,11 @@
     "digest": "1cac55daf0b30c2d0a26ff4ee0af24e36ffffed0aecaa8c11f58a0bf1ddca539",
     "modified": "2026-11-30",
     "published": "2026-11-30"
+  },
+  "blog/national-pension-disability-first-treatment-2026.html": {
+    "digest": "866f3a7cb2862eaca55c6feff63d3b62e71f873dfbfa738802f6430386c1673a",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
   },
   "blog/national-pension-lump-sum-repayment-2026.html": {
     "digest": "c376d31e269e10730160b15292e6027dcedf1bfac10a110f891deccbe540a242",
@@ -1205,7 +1210,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c6223fabd63b1250c71e18663f04ccfda67b2de72251b999ad6051ce2f3b0532",
+    "digest": "e26ebecf87c54946185d8af5cc2a324ccf392a9ba16315d631704865cf22df0c",
     "published": "2026-04-02",
     "modified": "2026-12-10"
   },
