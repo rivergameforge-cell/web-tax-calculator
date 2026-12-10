@@ -79,6 +79,11 @@
     "modified": "2026-11-18",
     "published": "2026-11-18"
   },
+  "blog/commercial-lease-renewal-ten-years-2026.html": {
+    "digest": "2abafd46db5491e2ac929676ab2d345fa1dced14dd8d149d6b5ba60e5ca2b36d",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/commission-calculation-method.html": {
     "digest": "6ca2500c363b4eb30bf78c6ab06d65984449dbdf644a8d67ef5a9b1e2df90ff2",
     "modified": "2026-11-10",
@@ -111,8 +116,8 @@
   },
   "blog/credit-point-refund-2026.html": {
     "digest": "b98a2b200ad57cbe6f078d19aa0704ff6f79d1612675acc6f5b2eb294295eee6",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/csat-application-fee-tax-credit-2026.html": {
     "digest": "4cb4831afcacb59f5e503025480894f4eae34207ddfe990a78d23ede3486497d",
@@ -425,14 +430,14 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "033e5738300be7aa6019acf375763088eb8365d037080e8470ecda2b327b853c",
+    "digest": "9bd52c31a359cad31a60b5987ddcf9450b7b220c98db0247d4b23253762efd8d",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
   "blog/industrial-accident-temporary-disability-wage-2026.html": {
     "digest": "359084fc780818766366394baeda088208239823a25f8932ed73076cd07d7021",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/inheritance-asset-lookup-deadline-2026.html": {
     "digest": "3399322fd276f545d3b81a9b64b20585ff2a795343fc3648d528ff2ed816a91c",
@@ -501,8 +506,8 @@
   },
   "blog/k-pass-all-card-refund-comparison-2026.html": {
     "digest": "908e4ad4a4cec7a1f4037a7a2ad4718f1c994e541a0d1bb98e8d54bbc4e447dd",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/kepco-energy-cashback-december-2026.html": {
     "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
@@ -846,8 +851,8 @@
   },
   "blog/rent-tacit-renewal-tenant-notice-2026.html": {
     "digest": "7e170ee5abeafb7a439b82da906cacdc99dfa2227054225c7fdad23ba94265c7",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/resident-tax-august-guide.html": {
     "digest": "464412066fba56bd0677affc0f8f001a9efb08afc91b99b9c44769cbcb3f4002",
@@ -916,13 +921,13 @@
   },
   "blog/simplified-business-income-statement-monthly-2026.html": {
     "digest": "30d435403817d671d95d0aad4508d944f643fef5ffa604717cddb4db1e6df0cf",
-    "published": "2026-12-10",
-    "modified": "2026-12-10"
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
   },
   "blog/simplified-vat-payment-exemption-threshold-2026.html": {
     "digest": "e4cd8d72f97baf4ee4259056e77043746f419bc9d36f919389f15f4999b1455c",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/simplified-wage-arrears-payment-2026.html": {
     "digest": "bf100b970aaea10f2f7c37e4ae6acd07f8fb7415896b732779b63bf20a3d1b6e",
@@ -996,8 +1001,8 @@
   },
   "blog/unemployment-recognition-job-activity-evidence-2026.html": {
     "digest": "fceedffed5a0a6b963908ecfe5f0d068e24ee6afe8cf6a0a7cd66c2a3c2a487e",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/unused-annual-leave-promotion-pay-2026.html": {
     "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
@@ -1011,8 +1016,8 @@
   },
   "blog/vat-business-card-registration-before-2026.html": {
     "digest": "9ff339eb96f214aacb0c4847b5d5f1a7e36a9c41ff48e6398834c787db1887bd",
-    "published": "2026-12-09",
-    "modified": "2026-12-09"
+    "modified": "2026-12-09",
+    "published": "2026-12-09"
   },
   "blog/vat-refund-output-input-tax.html": {
     "digest": "24b60d6f4a02f4f9c8546e012383b77a4c1245205f97e87ebf1c3a008a859cc8",
@@ -1260,7 +1265,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4121baaa14d9f28b185104d2be98287f35c9ca09b3590be7294b1cf4b5bc4692",
+    "digest": "ddd18f5ebc2a6393bffd3b95dc834e1131b4f9aae9d856e61dbb759498485a61",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
