@@ -415,7 +415,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6b8919b87828d9d4fc95bde25ee411c3b0e0109010615c20f7ccec0aa90c32f4",
+    "digest": "3d567ffea93f5489ade0e05608de041df81ff572c87e81da148a31db97b78090",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -914,6 +914,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/small-business-owner-employment-insurance-premium-support-2026.html": {
+    "digest": "3701d8865bdb81c049969b667820f14828af0cc45d609d8ec0bc88b7ef28a39d",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/sme-employee-income-tax-reduction.html": {
     "digest": "a19f5bf0ed3205b34bab58653a600d66679c792b78cbd1cc241a2fb013100e1d",
     "modified": "2026-11-10",
@@ -1235,7 +1240,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "abefb753724b5943aba5ec9a4f270f5d135d2b00b9fd20d97d51ec53cf96eaa2",
+    "digest": "9cbba0a16f0ac07583e0dc64b9fb4d0b4491778cd592f5d2b881b9e2f7a633d7",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
