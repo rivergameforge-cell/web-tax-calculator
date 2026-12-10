@@ -4,6 +4,11 @@
     "modified": "2026-10-06",
     "published": "2026-04-07"
   },
+  "blog/annual-leave-monthly-accrual-under-one-year-2026.html": {
+    "digest": "1c18c2887e76accde45787fd16dfe46ea3b1421d2dbe3d1e0496ba5c025f45bb",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/basic-pension-car-value-2026.html": {
     "digest": "33c60700f8804f43cdd577f0ba375bdc888dceb48a79ef10ed6a90d1f3f9b9c7",
     "modified": "2026-12-05",
@@ -395,7 +400,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "01a5a3343fbfad450c396cb4de5bff95699359a82b4f4a59b50429430fdf0f49",
+    "digest": "987b03247c8683d973f2270984cae8f6aa5f6e4ee96bd6f671e9e1e81225840f",
     "published": "2026-05-05",
     "modified": "2026-12-10"
   },
@@ -1215,7 +1220,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5d883da87fb117b5cf22456dbf78da288776368f47ef61bb0b32d4287df2e76c",
+    "digest": "3ad484aa5c8d1693a10d2af2a50b400b4a5ebddb6a3439edb3f85155340ed860",
     "published": "2026-04-02",
     "modified": "2026-12-10"
   },
