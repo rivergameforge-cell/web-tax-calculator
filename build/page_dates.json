@@ -415,7 +415,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "08b01b82012a18232328a8b0c71ccd387137317771f043e74baebdec8a243294",
+    "digest": "d3a738e46dd4c5ba4efdcd2b623bd8e24e463326427282075d05638b75de0b47",
     "modified": "2026-12-10",
     "published": "2026-05-05"
   },
@@ -844,6 +844,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/retirement-pension-risk-assets-limit-2026.html": {
+    "digest": "a2ac119a343d140d04445b3f681bbe38cec871ed1d896fa2423bbd512deec110",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
   "blog/retirement-pension-withdrawal-tax-2026.html": {
     "digest": "858b6eedd2cd865384c74f391df1a9098ab698a24519874b23b99a54a3a9f3e5",
     "modified": "2026-12-04",
@@ -1245,7 +1250,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0398614f12a001f313c35abe7388a4d3cae4da3eb7e52d6fc6e10b8609d8b717",
+    "digest": "b2d77c45ab7a6f98f4c2e736dc1ca285868bb913e74f2ff1a2b4c0d32af34fae",
     "modified": "2026-12-10",
     "published": "2026-04-02"
   },
