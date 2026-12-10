@@ -395,7 +395,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "29229fcb8436089d16448caf32386c29b6278e14a4efe6f54058585284942385",
+    "digest": "01a5a3343fbfad450c396cb4de5bff95699359a82b4f4a59b50429430fdf0f49",
     "published": "2026-05-05",
     "modified": "2026-12-10"
   },
@@ -786,6 +786,11 @@
   },
   "blog/protected-living-expense-account-monthly-cap-2026.html": {
     "digest": "426b00ab9ad1d2d4d2f7f244fd1db875d3e8e1e525bfd8a70547f0be842cb7bc",
+    "modified": "2026-12-10",
+    "published": "2026-12-10"
+  },
+  "blog/rapid-debt-adjustment-before-delinquency-2026.html": {
+    "digest": "a3de9855feb69646dd0472ebfd39d5e93d5b6495494a249e07edc25bb246eaa2",
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
@@ -1210,7 +1215,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e26ebecf87c54946185d8af5cc2a324ccf392a9ba16315d631704865cf22df0c",
+    "digest": "5d883da87fb117b5cf22456dbf78da288776368f47ef61bb0b32d4287df2e76c",
     "published": "2026-04-02",
     "modified": "2026-12-10"
   },
