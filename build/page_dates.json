@@ -435,7 +435,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "58b74cb07f76c38a5eb5695588eb70eda5a89b81da1c39663d68dbc9edf73f7d",
+    "digest": "ae15c2224f418e5d26d36ed131022778e3babf095985c242e2effd8eaa8daa2f",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -798,6 +798,11 @@
     "digest": "8af21f724805e5fc311174404f66b6707a0a7f4ba6f5e4d8a0f1801f481ca58a",
     "modified": "2026-12-08",
     "published": "2026-12-08"
+  },
+  "blog/personal-liability-insurance-water-leak-2026.html": {
+    "digest": "39abfa954fe633ec0c2274f789523214b8af344cc8b0fedbdd9d0bfb54dbc938",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
   },
   "blog/pet-vet-bill-vat.html": {
     "digest": "7ee3d08a0f81ab591e49ddbab7333e4e706b3e29943675c337af9c78de3dc116",
@@ -1270,7 +1275,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9fa99427e327446c89988d5d607b83c77a10ce1fa094982957c280655e4cce99",
+    "digest": "888df51e9a8d9e9dec9fa9aa77c48b6ed50b815cd9dc06064d6aa284a57567ea",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
