@@ -440,7 +440,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "73411e6ca8ea5d5a237277718f65f9c14efa5097125b015f7df13c8f66b6e0b1",
+    "digest": "0d52448115266b4d0263bbc1e647880825a4344ff283914212ea83c7aa1b201d",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -558,6 +558,11 @@
     "digest": "260ccae3930b8b48f76448fa10ea8d02e28f114169bf77f6e269cc33538808c6",
     "modified": "2026-11-28",
     "published": "2026-10-06"
+  },
+  "blog/long-term-care-grade-assessment-application-2026.html": {
+    "digest": "d7d4653f35b8d2d8369bbc0dbaafdf0a9f4477ff7a9f77f21e117ec891e9477d",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
   },
   "blog/long-term-care-insurance-rate-2027.html": {
     "digest": "b1b88fb1551b9b92007d38f381d47758ef258b125cb8c056fa704597466d305e",
@@ -1320,7 +1325,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8b6a443c09dd300beb4812bc27ecddfc9e56d32cd65a84ba7a0e45b127c3812f",
+    "digest": "74e6b1f9193bf7911af59a943ebd23f921ec7cabedf58419c2328e59dc8fa40e",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
