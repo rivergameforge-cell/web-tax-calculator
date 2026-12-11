@@ -435,7 +435,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "be2741ff0c8134df74f83d2cee8301625735462fe0115d942650fd7fb3f84bf8",
+    "digest": "4cb97971d5fe08f2d057350f4773952d00f9ce79c44c708f26fd78fee26e1f44",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -1034,6 +1034,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/vat-bad-debt-tax-credit-confirmed-date-2026.html": {
+    "digest": "1d30b49b1be9b30d92ed314e54ced9b9b5ddc77ec4550e31c3d5c632b6d7c0d1",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
+  },
   "blog/vat-business-card-registration-before-2026.html": {
     "digest": "9ff339eb96f214aacb0c4847b5d5f1a7e36a9c41ff48e6398834c787db1887bd",
     "modified": "2026-12-09",
@@ -1290,7 +1295,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a378d51bc09f81ce3a8031186ebca284cc2c2a7ba89ddbeba852c2b937abf886",
+    "digest": "bb134b21274cd15e735d0eb975b849742a945a5177776e077c09a8739c321ba8",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
