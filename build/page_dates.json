@@ -435,7 +435,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7ade5bfa5a9c4ddb512bb40a5fff4ab96e2b1acb769babbd554f1cb4ac12e204",
+    "digest": "e1438f6b050c2295dfe9a305ed44844abd2201fa7c3d19cd4c0fbd7d76aac2ae",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -698,6 +698,11 @@
     "digest": "3a8f69c018fc41e820e9f5d721640e54b0e6550378a40dd29233143aca1d00cc",
     "modified": "2026-12-01",
     "published": "2026-12-01"
+  },
+  "blog/nhis-overdue-premium-installment-plan-2026.html": {
+    "digest": "ee900ea71344742ef3f6ba5134ad0ab8bbda524e20eeaadd60472a7f7e8abddb",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
   },
   "blog/non-payroll-health-insurance-premium-2026.html": {
     "digest": "9f5eec1b66884e92e74eea247125bc09bd38e400076eec387f60815c5b9b096e",
@@ -1280,7 +1285,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f5b65bb4678e72dc7894b1b44f751c885edf1078dcb81d734323c92b285c6272",
+    "digest": "4a0451a461462e8587a7c15a690aa9b183715b0845737d00ac5838a2f4c9be2d",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
