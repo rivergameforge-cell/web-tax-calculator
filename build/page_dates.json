@@ -440,7 +440,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "3c4b442e830b537479d9c4ab1475084043258844237769a35793508df7a25e3f",
+    "digest": "589d753c47fa227a13874c040fed66ea4d7e0772543e2fdbf62beb8b3cb2b42b",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -1034,6 +1034,11 @@
     "modified": "2026-12-09",
     "published": "2026-12-09"
   },
+  "blog/unemployment-sickness-benefit-claim-2026.html": {
+    "digest": "194fea35f096c415a7a4a25587c43aaa2211221346717529b4ec3a84c5b6a729",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
+  },
   "blog/unused-annual-leave-promotion-pay-2026.html": {
     "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
     "modified": "2026-12-08",
@@ -1305,7 +1310,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6169af667539814cc4b184ac8831a54647155a65766f6074203a214cab5bdd85",
+    "digest": "49eae583adcd121bbd104e66b9d813e37ae7a075e0130331744f7b845a33e301",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
