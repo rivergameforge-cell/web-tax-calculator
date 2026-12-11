@@ -435,7 +435,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e1438f6b050c2295dfe9a305ed44844abd2201fa7c3d19cd4c0fbd7d76aac2ae",
+    "digest": "be2741ff0c8134df74f83d2cee8301625735462fe0115d942650fd7fb3f84bf8",
     "modified": "2026-12-11",
     "published": "2026-05-05"
   },
@@ -1144,6 +1144,11 @@
     "modified": "2026-12-07",
     "published": "2026-12-07"
   },
+  "blog/youth-butimok-jeonse-loan-renewal-2026.html": {
+    "digest": "5b340c614404b24725005a000e33eef3c1dca507af2abc1d5c5d24a2b7656b7a",
+    "modified": "2026-12-11",
+    "published": "2026-12-11"
+  },
   "blog/youth-future-savings-contribution-2027.html": {
     "digest": "cc4e64b88a6fccbc218935cf71023089a2526d19c1a64341638e08f14b2f0d25",
     "modified": "2026-12-04",
@@ -1285,7 +1290,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4a0451a461462e8587a7c15a690aa9b183715b0845737d00ac5838a2f4c9be2d",
+    "digest": "a378d51bc09f81ce3a8031186ebca284cc2c2a7ba89ddbeba852c2b937abf886",
     "modified": "2026-12-11",
     "published": "2026-04-02"
   },
