@@ -264,6 +264,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/electronic-donation-receipt-hometax-missing-2026.html": {
+    "digest": "b210c818767f58a3e0a0ef038e39457e807137b2072ab4acdd6147a760c43d97",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
+  },
   "blog/elementary-arts-academy-tax-credit.html": {
     "digest": "58f8c53e0c47a2ccf6a58dda77b84637de60444016f03b1c63c1d0b3bf78a660",
     "modified": "2026-11-10",
@@ -440,7 +445,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1ab607f37fc3e1db5c806c9789eef17ef475c127f2c72ec25daabe4a887e1258",
+    "digest": "775b9b0cd62f7dbb43ec7266c5b30b3884619a3bb23c362410699b938b4d1348",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -1350,7 +1355,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0c0daf3a2000f549ce030d5376423cbe0432ab6152f66d80b93e4ce734dadd6b",
+    "digest": "c7b5fe0eeb9dd2876d7e57756cc3a57474f70e92b067bfb85f090fee496b9ac8",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
