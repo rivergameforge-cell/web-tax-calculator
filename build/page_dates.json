@@ -445,7 +445,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a0bd6d8d7966296ed6ff18abb4b0a375d20355e955cf41b8d3d8085960c25365",
+    "digest": "ed489fd0270924194e06ade942074d1c6adcd202d5907636770e6be3f1e0a65e",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -1074,6 +1074,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/temporary-two-home-acquisition-tax-disposal-deadline-2026.html": {
+    "digest": "3d2ec903641dd776b38f8b1db5816ac225b738a0850abbdeac52f328ffe8b32c",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
+  },
   "blog/unemployment-benefit-resignation-childcare-2026.html": {
     "digest": "609d3ecbab0d596f1066a7f7ce979cb43efb3e6e110eb73acb94f435ab74e43f",
     "modified": "2026-12-10",
@@ -1365,7 +1370,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "127d9300244cca6226cdba143770c36d83947e1e5f23086493e66301eca3acd1",
+    "digest": "e7c21759a94217ec4e88d6ce64c20907094f06f16cd11dd6da71bb0e23602c4d",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
