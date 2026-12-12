@@ -445,7 +445,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "15b3c8dcd4ec2768ebbbabd5ad27027be3e2818ea5f68171585a63504a7e551c",
+    "digest": "a0bd6d8d7966296ed6ff18abb4b0a375d20355e955cf41b8d3d8085960c25365",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -468,6 +468,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-tax-extended-installments-eligibility-2026.html": {
+    "digest": "29e82932d272b1ea805d411f26599dcfe9429b47958c89779df2fe51306fc7c3",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
   },
   "blog/inheritance-tax-guide.html": {
     "digest": "2ce90510553a1de758903d2410fa8d23ff9e58ab2939c36adfc9c04e7f3da4e5",
@@ -1360,7 +1365,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fbb82772781baf67e47f4477628e2ed6efa81ccefe2c938fb1ec38e922bbe067",
+    "digest": "127d9300244cca6226cdba143770c36d83947e1e5f23086493e66301eca3acd1",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
