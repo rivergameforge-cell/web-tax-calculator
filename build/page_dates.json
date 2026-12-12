@@ -439,13 +439,18 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/income-certificate-receipts-vs-income-2026.html": {
+    "digest": "f178c65f12c20ab0e150061f7b637fa25e16d3e08249345e0b7b2d8836c85f60",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/income-tax-penalty-late-filing.html": {
     "digest": "f11856020db8c79717e7ff7bcffeda0bc684adba30d696c4a67a3f0217ee3918",
     "modified": "2026-10-22",
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "992e99038749d5f4767d5e5822db3e1dfa07c8545a7b0c4959765b259ead685c",
+    "digest": "cd121bba9a9988dbaa47a005bda5a24d228c65e7ae5aee71b8d7bcb86631e169",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1375,7 +1380,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0179f1bee617102935f6aefabe3f1b519970e48cc434e83a488be86225eb7cf2",
+    "digest": "03ccd9786cbeef1823d45ae46fd1a6643c9c3bb2fc64ab781ac617575bcb8679",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
