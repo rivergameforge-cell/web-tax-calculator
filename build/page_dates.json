@@ -440,8 +440,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0d52448115266b4d0263bbc1e647880825a4344ff283914212ea83c7aa1b201d",
-    "modified": "2026-12-11",
+    "digest": "34e3a2a8469307e919851b4676bc98c28d9c5e8132818d61335fae67f2d66773",
+    "modified": "2026-12-12",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -543,6 +543,11 @@
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/license-registration-tax-online-store-closure-2027.html": {
+    "digest": "365b40f747c7182f311278dac469f48921572d0b0937477f40f9bba73e01016e",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
   },
   "blog/light-car-fuel-tax-refund-2026.html": {
     "digest": "3eb917cc8b28af9206b6713875d4a4ace659ce6348b937010e233ffc1ceb870e",
@@ -1325,8 +1330,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "74e6b1f9193bf7911af59a943ebd23f921ec7cabedf58419c2328e59dc8fa40e",
-    "modified": "2026-12-11",
+    "digest": "e49da99e60fa64e80bfb1ca8cf85c9555108dc3645b77e6f0fc2970a0bcd39a8",
+    "modified": "2026-12-12",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
