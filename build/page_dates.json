@@ -440,7 +440,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "91610da68dd9a7707a56856219b064e6b40114d9a608996c38c03ad9f2eb06ee",
+    "digest": "896829a322bb642a38210312ed747ab809e8ebdbfbe8dcd9d26992c911b7f717",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -944,6 +944,11 @@
     "modified": "2026-11-30",
     "published": "2026-11-30"
   },
+  "blog/senior-jobs-recruitment-2027.html": {
+    "digest": "1e100a303c93ad18d989e8284fd0c367cc9364d56a6b9c8c609e7f022c7b7af6",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
+  },
   "blog/severance-interim-payment-jeonse-deposit-2026.html": {
     "digest": "65da27f0834529f955807c24f99706d22466fc9c5b1b2c69131b5d1d13b27eb4",
     "modified": "2026-12-01",
@@ -1340,7 +1345,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "41e30ca3b0304efdfa997afe54d037848fa5459e5090b5abb269953eca6acfe7",
+    "digest": "991791cefc336d50f68a2bd77782b20097347bf3b321afd74952c3e862959df9",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
