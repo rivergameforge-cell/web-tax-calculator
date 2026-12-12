@@ -445,7 +445,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "775b9b0cd62f7dbb43ec7266c5b30b3884619a3bb23c362410699b938b4d1348",
+    "digest": "15b3c8dcd4ec2768ebbbabd5ad27027be3e2818ea5f68171585a63504a7e551c",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -919,6 +919,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/retirement-pension-default-option-maturity-notice-2026.html": {
+    "digest": "32d6fcbcc93bba731e9b310e25f27192e3f576b3140b84f89d47fe2869efc223",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
+  },
   "blog/retirement-pension-risk-assets-limit-2026.html": {
     "digest": "a2ac119a343d140d04445b3f681bbe38cec871ed1d896fa2423bbd512deec110",
     "modified": "2026-12-10",
@@ -1355,7 +1360,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c7b5fe0eeb9dd2876d7e57756cc3a57474f70e92b067bfb85f090fee496b9ac8",
+    "digest": "fbb82772781baf67e47f4477628e2ed6efa81ccefe2c938fb1ec38e922bbe067",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
