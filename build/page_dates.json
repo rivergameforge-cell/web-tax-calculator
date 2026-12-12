@@ -440,7 +440,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "34e3a2a8469307e919851b4676bc98c28d9c5e8132818d61335fae67f2d66773",
+    "digest": "7ab4927f11d092092f133822d85bb0a02b427ff9b3333e0b082f62c32e53c2d3",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -713,6 +713,11 @@
     "digest": "3d5fd38cb41e29e1e730dc310deeecef14fd955dfa8847d493839233db12d918",
     "modified": "2026-12-01",
     "published": "2026-12-01"
+  },
+  "blog/national-work-study-scholarship-first-round-2027.html": {
+    "digest": "e1123fa120e1cf2351b62bf75efdc51d0852cc426463c821f44ae92af57fb126",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
   },
   "blog/newborn-electricity-bill-discount.html": {
     "digest": "3a8f69c018fc41e820e9f5d721640e54b0e6550378a40dd29233143aca1d00cc",
@@ -1330,7 +1335,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e49da99e60fa64e80bfb1ca8cf85c9555108dc3645b77e6f0fc2970a0bcd39a8",
+    "digest": "95faf090e68a14dfe5465cecd22ca4026a94b944748e582ed08e4bf58808a988",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
