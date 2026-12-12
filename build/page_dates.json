@@ -440,7 +440,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "896829a322bb642a38210312ed747ab809e8ebdbfbe8dcd9d26992c911b7f717",
+    "digest": "1ab607f37fc3e1db5c806c9789eef17ef475c127f2c72ec25daabe4a887e1258",
     "modified": "2026-12-12",
     "published": "2026-05-05"
   },
@@ -708,6 +708,11 @@
     "digest": "cc6c2fe0133c6d0ab1dfc60cd1537aa2c6a81cad148f5a718f771115b3f63e72",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/national-tax-card-payment-fee-small-business-2026.html": {
+    "digest": "b28cd427478a2c64697c26f46b315d64ee8c979ab3e5dff123a80a4bf88f84ca",
+    "modified": "2026-12-12",
+    "published": "2026-12-12"
   },
   "blog/national-tax-refund-lookup-2026.html": {
     "digest": "494fc2c81dde7f09a830dce483b571374673034527fa4c486f4eb21d6c74af9b",
@@ -1345,7 +1350,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "991791cefc336d50f68a2bd77782b20097347bf3b321afd74952c3e862959df9",
+    "digest": "0c0daf3a2000f549ce030d5376423cbe0432ab6152f66d80b93e4ce734dadd6b",
     "modified": "2026-12-12",
     "published": "2026-04-02"
   },
