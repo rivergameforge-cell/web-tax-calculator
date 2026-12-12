@@ -445,8 +445,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ed489fd0270924194e06ade942074d1c6adcd202d5907636770e6be3f1e0a65e",
-    "modified": "2026-12-12",
+    "digest": "992e99038749d5f4767d5e5822db3e1dfa07c8545a7b0c4959765b259ead685c",
+    "modified": "2026-12-13",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1214,6 +1214,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/year-end-tax-preview-inputs-2026.html": {
+    "digest": "5dc5d9d883566d42850f8978990a19cc94bb4a12fac4b0245c7d778abb16d4f7",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/yellow-umbrella-income-deduction.html": {
     "digest": "626fd8e6b329a1305ab2f2a5a30ce025c6ea983c26bde1cf2114b808f19fac3d",
     "modified": "2026-10-22",
@@ -1370,8 +1375,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e7c21759a94217ec4e88d6ce64c20907094f06f16cd11dd6da71bb0e23602c4d",
-    "modified": "2026-12-12",
+    "digest": "0179f1bee617102935f6aefabe3f1b519970e48cc434e83a488be86225eb7cf2",
+    "modified": "2026-12-13",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
