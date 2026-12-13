@@ -460,7 +460,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d52fdad39a5d0fcca27f7051af364cc9daa99649d3ae5ac12cb9060a8cfb2527",
+    "digest": "8b81483b548f95276fd6dcd89adebc0bc4b05bcd2e69933c62c729ef05951c51",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -483,6 +483,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-renunciation-limited-acceptance-period-2026.html": {
+    "digest": "1d129faf5ff002dbca6ac8ed6eddb3047396abf413bc2f712e62398d6033c112",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
   },
   "blog/inheritance-tax-extended-installments-eligibility-2026.html": {
     "digest": "29e82932d272b1ea805d411f26599dcfe9429b47958c89779df2fe51306fc7c3",
@@ -1395,7 +1400,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "481f5dc1386981b799247145e1bc64d7c8981372890983ded17d6ed4160269bd",
+    "digest": "373fea08e1f1de07c210eb8539ba34020b0d05f90bf2bc5267c4ecd0ade26c59",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
