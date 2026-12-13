@@ -3161,6 +3161,7 @@ POSTS = [
     {'file': '국민연금_연기연금_부분연기_2026', 'slug': 'nps-partial-deferral-monthly-increase-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#income/pension-income', 'ctaLabel': '연금소득세 계산기로 예상 세액 확인하기', 'ctaHeading': '연기한 국민연금을 다시 받으면 연금소득세는 얼마일까?', 'ctaDescription': '공적연금의 연간 과세대상 수령액 등을 입력해 예상 세액을 살펴보세요. 이 계산기로는 국민연금 연기액이나 실제 계좌 입금액을 확정할 수 없습니다.', 'related': [['/blog/pension-early-claim-reduction-2026.html', '예정보다 일찍 연금이 필요하다면 조기노령연금을 2년 앞당겨 받을 때 월액이 얼마나 줄어드는지 비교해 보세요.'], ['/blog/national-pension-continued-coverage-2026.html', '60세 이후에도 국민연금 가입기간이 10년에 못 미친다면 임의계속가입으로 부족한 기간을 채울 수 있는지 확인해 보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
     {'file': '임신출산_진료비_다태아_추가신청_2026', 'slug': 'multiple-pregnancy-medical-voucher-extra-payment-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#income/employment', 'ctaLabel': '근로소득세 예상 세액 계산하기', 'ctaHeading': '출산을 앞두고 연말 가계 예산 세우기', 'ctaDescription': '급여와 공제 내역을 입력해 연말정산 예상 세액을 가늠해 보세요. 근로소득세 계산기에서는 임신·출산 진료비 지원금이나 국민행복카드 잔액을 조회할 수 없습니다.', 'related': [['/blog/first-meeting-voucher-expiry-2026.html', '출생신고 뒤 첫만남이용권을 늦게 받았다면 언제까지 쓸 수 있는지 확인하세요.'], ['/blog/postnatal-home-care-voucher-deadline-2026.html', '산모·신생아 건강관리 서비스를 이용할 계획이라면 신청 시기와 본인부담금을 미리 살펴보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
     {'file': '기초연금_통신비_감면_2026', 'slug': 'basic-pension-mobile-bill-discount-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#income/pension-income', 'ctaLabel': '연금소득세 계산기로 예상 세액 확인하기', 'ctaHeading': '은퇴 후 공적연금에서 세금을 떼면 얼마나 남을까?', 'ctaDescription': '은퇴 후 가계의 실수령액을 가늠할 때 과세 대상 공적연금의 예상 세액을 확인해 보세요. 기초연금액과 통신비 감면액은 계산하지 않습니다.', 'related': [['/blog/basic-pension-car-value-2026.html', '기초연금을 신청할 때 보유한 자동차의 차량가액이 소득인정액에 어떻게 반영되는지 살펴보세요.'], ['/blog/telecom-unclaimed-refund-2026.html', '통신사를 옮기거나 회선을 해지한 적이 있다면 이전 통신사에 남은 미환급금을 조회하는 방법을 확인해 보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
+    {'file': '연차수당_계산기_미사용_통상임금_기준월_2026', 'slug': 'unused-leave-pay-final-month-2026', 'category': 'labor', 'categoryLabel': '근로 세금', 'date': '2026-12-14', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#income/hourly-wage', 'ctaLabel': '시급 계산기로 예상 주급 확인하기', 'ctaHeading': '주휴수당을 포함하면 일주일 급여는 얼마일까?', 'ctaDescription': '시급과 근무시간으로 한 주의 급여를 따로 계산해 보세요. 주휴수당이 적용될 때 예상 주급이 얼마나 달라지는지 확인할 수 있습니다.', 'related': [['/blog/unused-annual-leave-promotion-pay-2026.html', '연차를 쓰라는 안내를 받았다면 사용촉진 절차에 따라 미사용 연차수당 지급 여부가 어떻게 달라지는지 확인해 보세요.'], ['/blog/annual-leave-monthly-accrual-under-one-year-2026.html', '입사한 지 1년이 안 됐다면 매달 연차가 생기는 조건과 사용기한을 확인해 보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False, 'inlineTool': 'unused-leave-pay'},
 ]
 
 # ---------------------------------------------------------------------------
@@ -3608,6 +3609,12 @@ def render_post(meta: dict, parsed: dict) -> str:
     import json
 
     body_html = canonical_calculator_links(md_to_html(parsed["body_md"]))
+    if tool := meta.get('inlineTool'):
+        # Place the estimate after the first section's introductory paragraph.
+        fragment = (ROOT / 'build' / 'templates' / f'{tool}.html').read_text(encoding='utf-8')
+        end = body_html.index('</p>', body_html.index('</h2>')) + len('</p>')
+        body_html = body_html[:end] + '\n' + fragment + body_html[end:]
+
     modified = meta.get('modified', meta['date'])
     existing = OUT_DIR / (meta['slug'] + '.html')
     if existing.exists():

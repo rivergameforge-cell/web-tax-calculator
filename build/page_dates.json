@@ -480,8 +480,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7aff3cf8ad317771ed0ea247876ffd0088a602db096194554c10f5f735736db0",
-    "modified": "2026-12-13",
+    "digest": "4fe2f512f39409183cda6ad1546eec620e7c007910c3d682b9c6b91046c46d2a",
+    "modified": "2026-12-14",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1169,6 +1169,11 @@
     "modified": "2026-12-08",
     "published": "2026-12-08"
   },
+  "blog/unused-leave-pay-final-month-2026.html": {
+    "digest": "91a2f092b2d6883d8d4591481788dc9bfca05cb627f403df3165cdbe24d8dcd0",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/used-car-income-deduction.html": {
     "digest": "fa308ab5c7a1abef2d43f362e010dda5bce692b875b7e0f8ac22522952edef6f",
     "modified": "2026-12-01",
@@ -1385,8 +1390,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "c74e59030a0ca753fea2a27e6568c91b7a0fd9bba0b2c7412399e57b716bb008",
-    "modified": "2026-12-13",
+    "digest": "970872eabc708fb642baace8cb2f991f6d6058f3d04d5824291c010dfebf9846",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1445,8 +1450,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "484eded771f40a21aecb8256e0f214023b60dacf02cfb916735229fce2619560",
-    "modified": "2026-12-13",
+    "digest": "5c07f6584c63c121ba1f98df4d45dc9deb76ec9513abfe899ebbffceabb5aded",
+    "modified": "2026-12-14",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {

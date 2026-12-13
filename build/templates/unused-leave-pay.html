@@ -1,0 +1,51 @@
+<section id="leave-estimate" hidden style="padding:20px;margin:16px 0 24px;border:1px solid #bfdbfe;border-radius:16px;background:#eff6ff;color:#1e3a8a;line-height:1.55;word-break:keep-all">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px">
+    <label style="min-width:0;font-weight:600;font-size:14px">통상시급(원)
+      <input id="leave-hourly" type="number" inputmode="decimal" min="0.01" step="any" value="14000" required style="display:block;width:100%;padding:12px;margin-top:4px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:17px;color:#0f172a;background:#fff">
+    </label>
+    <label style="min-width:0;font-weight:600;font-size:14px">1일 소정근로시간(시간)
+      <input id="leave-hours" type="number" inputmode="decimal" min="0.01" max="24" step="any" value="8" required style="display:block;width:100%;padding:12px;margin-top:4px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:17px;color:#0f172a;background:#fff">
+    </label>
+    <label style="min-width:0;font-weight:600;font-size:14px">정산 대상 미사용일수(일)
+      <input id="leave-days" type="number" inputmode="decimal" min="0" step="any" value="3" required style="display:block;width:100%;padding:12px;margin-top:4px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:17px;color:#0f172a;background:#fff">
+    </label>
+    <label style="min-width:0;font-weight:600;font-size:14px">해당 일수의 세전 선지급액(원)
+      <input id="leave-paid" type="number" inputmode="decimal" min="0" step="1" value="288000" required style="display:block;width:100%;padding:12px;margin-top:4px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:17px;color:#0f172a;background:#fff">
+    </label>
+  </div>
+  <div aria-live="polite" aria-atomic="true" style="margin:18px 0 12px;border-top:1px solid #bfdbfe;padding-top:12px">
+    <div data-results>
+      <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap">세전 연차수당 총액<strong data-total></strong></div>
+      <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:6px;color:#1e40af;font-size:18px;font-weight:700">
+        <span data-label data-normal="선지급액을 뺀 세전 차액" data-excess="선지급액 초과분 확인">선지급액을 뺀 세전 차액</span>
+        <strong data-difference></strong>
+      </div>
+    </div>
+    <div data-error hidden style="color:#991b1b">입력값을 확인하세요. 미리 받은 금액이 없으면 0을 입력하세요.</div>
+  </div>
+  <small style="display:block;color:#475569">통상임금 기준의 세전 추정치이며 원 단위로 반올림합니다. 선지급액이 총액보다 크면 정산 일수와 지급 내역을 확인하세요.</small>
+</section>
+<script src="/js/ui.js"></script>
+<script>
+(() => {
+  const panel = document.getElementById('leave-estimate');
+  const fields = Array.from(panel.querySelectorAll('input'));
+  const label = panel.querySelector('[data-label]');
+  function update() {
+    const [rate, hours, days, paid] = fields.map(field => field.valueAsNumber);
+    const total = Math.round(rate * hours * days);
+    const valid = fields.every(field => field.validity.valid) &&
+      Number.isSafeInteger(total) && Number.isSafeInteger(paid);
+    panel.querySelector('[data-results]').hidden = !valid;
+    panel.querySelector('[data-error]').hidden = valid;
+    if (!valid) return;
+    const balance = total - paid;
+    label.textContent = balance < 0 ? label.dataset.excess : label.dataset.normal;
+    panel.querySelector('[data-total]').textContent = UI.fmtWon(total);
+    panel.querySelector('[data-difference]').textContent = UI.fmtWon(Math.abs(balance));
+  }
+  panel.addEventListener('input', update);
+  update();
+  panel.hidden = false;
+})();
+</script>
