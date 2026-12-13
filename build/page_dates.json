@@ -455,7 +455,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a3d32263236219e81e2bdb2998f28841b3e0cb092fe95b43714e23557dafa6b5",
+    "digest": "cdf0af7f4aeeb41c57b65b0a12851e4c6cfd05a5c4f00c7cfa778a4f7eff4251",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -818,6 +818,11 @@
     "digest": "6609e0d44d4a443da3cf2a76f26cab2bcba744c8fb3f8c1cc91a20c5cb93130f",
     "modified": "2026-12-06",
     "published": "2026-12-06"
+  },
+  "blog/parental-leave-six-plus-six-sequential-2026.html": {
+    "digest": "09670798dc5b3e1e1cf717c8aec7b0dd95c33119573c4ba99d1e0d8140c83650",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
   },
   "blog/parental-leave-spouse-deduction.html": {
     "digest": "13741a13e6170d7e81d15e6f0f7d915586440d68831e3522d362f24c6659ac50",
@@ -1385,7 +1390,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "77fc67e3eb03ee0b33ebdedc02b282cf10aa54f5e9201de9b0ff7ece8284e1d0",
+    "digest": "3e84f526131fc54bd67eeaf5ba8cd7d0bd176d32b463ac9b89782fe7a239bfbe",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
