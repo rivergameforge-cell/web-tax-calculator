@@ -475,7 +475,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "23ba3f3dc4c98fdc014d8d88ff32f7f49ef8ba51c7043ce5774d5dde0d7b70a7",
+    "digest": "cee65e250a51c8506acfa6a83efeeafa911d37ebbee5b46176d0d26bb9b83288",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -708,6 +708,11 @@
     "digest": "3c34c09a6b12fd3f857dda87b6344724523cad92911e8fc0cea3daf7e90da27e",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/multiple-pregnancy-medical-voucher-extra-payment-2026.html": {
+    "digest": "22aff204a80f45bf68e1a83faa3059bbc507f199f208cc552607cc2db06cb111",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
   },
   "blog/national-health-checkup-extension-2026.html": {
     "digest": "8c6412df9cceb6d38b21bb379444f1a16cf2f861dca7bf63e59ea9563c60f7b1",
@@ -1435,7 +1440,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a477be08168c0a3c609e7f9d29a47a92362b95f4c4681356d48755a927ecd8e6",
+    "digest": "f583e0216b120d585a47fd0b0cbb0e89a2c7b9c39d9223a24155ebe8d84b06cc",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
