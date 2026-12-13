@@ -94,6 +94,11 @@
     "modified": "2026-11-06",
     "published": "2026-11-06"
   },
+  "blog/childcare-hourly-basic-comprehensive-cost-2026.html": {
+    "digest": "612a1dab39cf71a066a38552916852b32d18da5520da73099b0e9748963a1daf",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/city-gas-cashback-2026.html": {
     "digest": "fab8aff61959b649251de4f488cfc4ef98ec94a9f7d5af6cc5288f1456a8f964",
     "modified": "2026-10-06",
@@ -480,7 +485,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4fe2f512f39409183cda6ad1546eec620e7c007910c3d682b9c6b91046c46d2a",
+    "digest": "11991e9f662ddc8827f841e295f6bb53778f1d8f2e4b9a99f60b270992a0cd1d",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1435,8 +1440,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "0562571e0288bd8f35c8fa6c92feb5287f94f87d573d905f293e09a3d0794098",
-    "modified": "2026-12-13",
+    "digest": "c711df7b7997078ae95400cbeda23e294936f31f02eb9fce91daa049c96ed0c5",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1450,7 +1455,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5c07f6584c63c121ba1f98df4d45dc9deb76ec9513abfe899ebbffceabb5aded",
+    "digest": "089ba153943ff85cae26a94d2725a6cc47deaed284217a1db28626780f440e90",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
