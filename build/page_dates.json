@@ -475,7 +475,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "95fa3d149e6a92e1106732acfaa717a0e0047e311bf5a7ff00d395f4b5d74459",
+    "digest": "23ba3f3dc4c98fdc014d8d88ff32f7f49ef8ba51c7043ce5774d5dde0d7b70a7",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -801,6 +801,11 @@
   },
   "blog/nps-military-service-credit-end-date-2026.html": {
     "digest": "1409d4919014f3eeed44a7ecb4784861bd0ec0ad0819653b219b8cb9eed9b83f",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
+  "blog/nps-partial-deferral-monthly-increase-2026.html": {
+    "digest": "a4c6285349c55c0c0a485aa80e2039a2cca6778fbc34e9ff163721544b8e9933",
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
@@ -1395,7 +1400,7 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "94a4069e80f451c0ea7a18d6f401822cd6bb0d4c72956ff4e886e9b40be49621",
+    "digest": "3a46ff27bb8a736a981ec9a43b40b5c76015a979c6062864c95bccf5036f2fe7",
     "modified": "2026-12-13",
     "published": "2026-04-18"
   },
@@ -1430,7 +1435,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "67d5c9973d58c16c93b76198f511e53d888a979461e585487cbe19d15f40a33e",
+    "digest": "a477be08168c0a3c609e7f9d29a47a92362b95f4c4681356d48755a927ecd8e6",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
