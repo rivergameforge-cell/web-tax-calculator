@@ -3157,6 +3157,7 @@ POSTS = [
     {'file': '탄소중립포인트_녹색생활실천_전자영수증_누락_2026', 'slug': 'green-life-points-electronic-receipt-missing-2026', 'category': 'other', 'categoryLabel': '지원금', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://cpoint.or.kr/netzero/faq/nv_faqList.do?faqCl=FAQ_PT&p_faqCl=FAQ_PT&p_qestnCn=', 'ctaLabel': '녹색생활실천 포인트 공식 FAQ 보기', 'ctaHeading': '전자영수증 한 건만 실적에서 빠졌나요?', 'ctaDescription': '공식 FAQ에서 이용한 기업의 전자영수증 인정 조건과 카본페이 누락 실적 등록 방법을 확인하세요.', 'related': [['/blog/credit-point-refund-2026.html', '카드사가 적립해 준 포인트는 녹색생활실천과 별개입니다. 현금으로 바꿀 수 있는 금액과 계좌입금 시기를 확인하세요.'], ['/blog/cash-receipt-phone-registration.html', '연말정산 소득공제용 현금영수증은 녹색생활실천 전자영수증과 다른 제도입니다. 휴대전화번호 등록 방법과 빠진 내역을 찾는 순서를 살펴보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
     {'file': '국민연금_실버론_의료비_한도_2026', 'slug': 'nps-silver-loan-medical-expense-limit-2026', 'category': 'loan', 'categoryLabel': '대출', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#loan/calculator', 'ctaLabel': '대출금 계산기에서 원금균등상환액 확인하기', 'ctaHeading': '실버론 5년 상환 시 월별 원금과 이자 계산하기', 'ctaDescription': '예상 대부액과 금리를 입력하고 원금균등상환을 선택해 월별 납입액을 추정하세요. 거치기간과 분기별 금리 변동은 별도로 반영해야 합니다. 계산기는 실버론 신청 자격을 판정하지 않습니다.', 'related': [['/blog/catastrophic-medical-expense-support-2026.html', '병원비를 빌리기 전에 재난적의료비 지원 대상과 신청기한을 확인해 보세요.'], ['/blog/health-insurance-out-of-pocket-cap-2026.html', '한 해 동안 낸 진료비 중 본인부담상한제 적용 항목과 환급 대상 금액을 살펴보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
     {'file': '국민연금_군복무크레딧_전역일_2026', 'slug': 'nps-military-service-credit-end-date-2026', 'category': 'other', 'categoryLabel': '생활 경제', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#income/insurance', 'ctaLabel': '4대보험 계산기로 본인부담액 확인하기', 'ctaHeading': '월급에서 국민연금 보험료로 얼마를 낼까?', 'ctaDescription': '월급을 입력해 직장인이 부담하는 국민연금 등 4대보험료를 추정해 보세요. 이 계산기로는 군복무크레딧 인정 기간, 추납 보험료, 노령연금액을 계산할 수 없습니다.', 'related': [['/blog/national-pension-continued-coverage-2026.html', '군복무크레딧을 더해도 가입기간이 10년에 못 미친다면 임의계속가입으로 부족한 기간을 채울 수 있는지 살펴보세요.'], ['/blog/national-pension-catchup-tax-deduction.html', '군복무 추납을 계획한다면 실제 납부한 보험료를 어느 해에 소득공제받는지 확인해 보세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
+    {'file': '자녀_주식_증여_상장주식_평가_2026', 'slug': 'child-gift-listed-shares-valuation-2026', 'category': 'inherit', 'categoryLabel': '상속·증여', 'date': '2026-12-13', 'readMin': 5, 'showThumbnail': True, 'ctaHref': 'https://taxcalc.co.kr/#inherit/gift', 'ctaLabel': '증여세 계산기에 평가액 입력하기', 'ctaHeading': '상장주식 평가액으로 예상 증여세 계산하기', 'ctaDescription': '해당 종목의 종가 평균에 증여 수량을 곱한 금액을 직접 입력하세요. 증여세 계산기는 주가 평균을 산출하지 않습니다. 이전 증여 내역과 남은 공제 한도에 따라 실제 세액이 달라질 수 있습니다.', 'relatedImageAlt': {'/blog/parent-support-living-expenses-gift-tax.html': '‘부모님 생활비 증여세’ 문구 아래 장바구니 옆 식탁에서 딸이 어머니에게 봉투를 건네는 모습'}, 'normalizeRelatedAmounts': True, 'related': [['/blog/parent-support-living-expenses-gift-tax.html', '부모님께 드린 생활비와 용돈은 사용처에 따라 증여세 판단이 어떻게 달라지는지 살펴보세요.'], ['/blog/marriage-birth-gift-tax-deduction.html', '결혼이나 출산을 앞둔 자녀에게 주식을 증여한다면 추가 공제를 받을 수 있는 기간과 요건을 확인하세요.']], 'relatedHeading': '함께 읽으면 좋은 글', 'customHtml': False},
 ]
 
 # ---------------------------------------------------------------------------
@@ -3567,7 +3568,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 """
 
 
-def render_related_link(href: str, reason: str) -> str:
+def render_related_link(href: str, reason: str, fallback_alt: str = '', normalize_amounts: bool = False) -> str:
     link = html_escape(href)
     label = html_escape(reason)
     match = re.fullmatch(r'/blog/([a-z0-9-]+)\.html', href)
@@ -3588,6 +3589,10 @@ def render_related_link(href: str, reason: str) -> str:
                 draft = POST_DIR / f'{source["file"]}.md'
                 if draft.is_file():
                     alt = parse_post(draft)['thumbnail_alt']
+        alt = alt or fallback_alt
+        if normalize_amounts:
+            title = title.replace('만원', '만 원')
+            alt = alt.replace('만원', '만 원')
         thumbnail = (f'<img src="{html_escape(image)}" alt="{html_escape(alt)}" '
                      'width="1200" height="630" loading="lazy" decoding="async">')
     description = f'<small>{label}</small>' if reason != title else ''
@@ -3608,7 +3613,9 @@ def render_post(meta: dict, parsed: dict) -> str:
             modified = max(modified, match[1])
 
     related_html = "\n      ".join(
-        render_related_link(href, reason) for href, reason in meta.get("related", [])
+        render_related_link(href, reason, meta.get('relatedImageAlt', {}).get(href, ''),
+                            meta.get('normalizeRelatedAmounts', False))
+        for href, reason in meta.get("related", [])
     )
     if not related_html:
         related_html = '<a href="/blog/">다른 글 더 보기</a>'
