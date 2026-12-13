@@ -470,7 +470,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "afe89e89c24b88f7753bc6a96aa526d2a797925c39b30b6b7922ec991e6fc25b",
+    "digest": "02aebd2ae2815c365fa25c95dce1b45c8525662d40de70877061b4c2d601a40a",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -793,6 +793,11 @@
     "digest": "c8f284e7306bf7c4e549171fec74230744b8a66ee414f592594aa4b1af75fe98",
     "modified": "2026-11-10",
     "published": "2026-10-16"
+  },
+  "blog/nps-silver-loan-medical-expense-limit-2026.html": {
+    "digest": "cda0e4cef59a05bd30525073abf523d876fb31ce2d5f06c02f7aa1d0ebe10b74",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
   },
   "blog/october-vat-preliminary-notice.html": {
     "digest": "e0bbf6733556b8be35eb28ce1575b0dd6038065d60e1a65599e5ebb28b86a43e",
@@ -1415,7 +1420,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "519842f459c5c6dc267e04573afbde2c9c429e21d8f423a0ad3c0d2ecd519dbd",
+    "digest": "78ea6f64676439e2342b4a8e7d4edf73ab610b6eb6e187d527cd45bc40694f79",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
@@ -1430,7 +1435,7 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "39dc3ada087524058a9ddb9f9dae4cf5a0700226b877dd51db03151ada96ebde",
+    "digest": "5dd129e23df289aed89e0757b8a9ea1feb06d8cd64a104f4ce20450bd927765d",
     "modified": "2026-12-13",
     "published": "2026-04-18"
   },
