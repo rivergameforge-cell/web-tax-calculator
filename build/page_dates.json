@@ -369,6 +369,11 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/green-life-points-electronic-receipt-missing-2026.html": {
+    "digest": "6c229735d63ce869043256571e1963904052918a597ee8a2f0154601804f2ca3",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/gym-pt-culture-tax-deduction.html": {
     "digest": "3089f596b472607ceb8981793cf37ccde24cf0690dc1d0f50a4757c7b457269c",
     "modified": "2026-11-16",
@@ -465,7 +470,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f9651451be2119b77e8f44bf22f059a78ed4c010be6fcc6134306f2bb95a263a",
+    "digest": "afe89e89c24b88f7753bc6a96aa526d2a797925c39b30b6b7922ec991e6fc25b",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1410,7 +1415,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ad3b20cd6d3f9c3a3c26c29375729cbcb9f9fbbda2103524023b720770c437a0",
+    "digest": "519842f459c5c6dc267e04573afbde2c9c429e21d8f423a0ad3c0d2ecd519dbd",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
