@@ -314,6 +314,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/first-meeting-voucher-expiry-2026.html": {
+    "digest": "d7839ffddd6a296682118081632183c02d2de8e5bd9f783b30ba975642c49f04",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/foreign-stock-capital-gains-deduction.html": {
     "digest": "0cbfca367c193c8898cea59cd061f4f3d17279b6acd3c2b72a6f1d713d9d1fe1",
     "modified": "2026-10-22",
@@ -450,7 +455,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cd121bba9a9988dbaa47a005bda5a24d228c65e7ae5aee71b8d7bcb86631e169",
+    "digest": "a3d32263236219e81e2bdb2998f28841b3e0cb092fe95b43714e23557dafa6b5",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1380,7 +1385,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "03ccd9786cbeef1823d45ae46fd1a6643c9c3bb2fc64ab781ac617575bcb8679",
+    "digest": "77fc67e3eb03ee0b33ebdedc02b282cf10aa54f5e9201de9b0ff7ece8284e1d0",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
