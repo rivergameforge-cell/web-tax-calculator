@@ -14,6 +14,11 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/basic-pension-mobile-bill-discount-2026.html": {
+    "digest": "45741b707e89748e597cf8829fe4a9fdec7d4aa24160c05faaa86617dfef4aa6",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/birth-adoption-tax-credit-2026.html": {
     "digest": "a944c684faf80017159fc3f1747b8a33325590b3226fcf62198b01ae1909914b",
     "modified": "2026-11-29",
@@ -475,7 +480,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cee65e250a51c8506acfa6a83efeeafa911d37ebbee5b46176d0d26bb9b83288",
+    "digest": "7aff3cf8ad317771ed0ea247876ffd0088a602db096194554c10f5f735736db0",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1405,7 +1410,7 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "3a46ff27bb8a736a981ec9a43b40b5c76015a979c6062864c95bccf5036f2fe7",
+    "digest": "f8170d230307f89f6d7345879e374d0b718280394c14fe83832bbfc54edbc534",
     "modified": "2026-12-13",
     "published": "2026-04-18"
   },
@@ -1440,7 +1445,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f583e0216b120d585a47fd0b0cbb0e89a2c7b9c39d9223a24155ebe8d84b06cc",
+    "digest": "484eded771f40a21aecb8256e0f214023b60dacf02cfb916735229fce2619560",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
