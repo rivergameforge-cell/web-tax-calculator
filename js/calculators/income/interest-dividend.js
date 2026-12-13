@@ -1,4 +1,4 @@
-/* ===== 이자·배당소득세 계산기 (2026년 기준) ===== */
+/* ===== 이자·배당소득세 계산기 ===== */
 const CalcInterestDividend = (() => {
 
   const TAX_BRACKETS = [
@@ -40,6 +40,7 @@ const CalcInterestDividend = (() => {
 
     if (financialTotal <= 0) return null;
 
+    if (params.isa) return { isa: true, interest, dividend, financialTotal, totalTax: 0 };
     // 원천징수세액 (금융기관에서 이미 원천징수)
     const withheldTax      = Math.floor(financialTotal * WITHHOLDING_RATE);
     const withheldLocal    = Math.floor(financialTotal * WITHHOLDING_LOCAL);
@@ -112,6 +113,12 @@ const CalcInterestDividend = (() => {
     }
 
     const r = result;
+    if (r.isa) {
+      container.innerHTML = `<div class="breakdown-title">생산적금융 ISA</div>
+        <div class="breakdown-row"><span class="br-label">비과세 수익</span><span class="br-value">${UI.fmtWon(r.financialTotal ?? r.dividendAmount)}</span></div>
+        <div class="breakdown-row total"><span class="br-label">국내 소득세 및 지방소득세</span><span class="br-value">0원</span></div>`;
+      return;
+    }
 
     if (!r.isComprehensive) {
       container.innerHTML = `
@@ -220,6 +227,7 @@ const CalcInterestDividend = (() => {
     function getParams() {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       return {
+        isa: view.querySelector('#intdiv-isa').checked,
         interestAmount: getVal('intdiv-interest'),
         dividendAmount: getVal('intdiv-dividend'),
         otherIncome:    getVal('intdiv-other'),
@@ -231,7 +239,7 @@ const CalcInterestDividend = (() => {
       renderResult(result, resultContainer);
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => el.addEventListener('change', doCalc));
+    view.querySelectorAll('input, select').forEach(el => el.addEventListener('change', doCalc));
     view.querySelectorAll('input[type="text"]').forEach(el => el.addEventListener('input', doCalc));
 
     if (btnCopy) {
@@ -240,7 +248,7 @@ const CalcInterestDividend = (() => {
         if (!r) return;
         await UI.copyText(UI.formatResultForCopy('이자·배당소득세 계산', [
           { label: '금융소득 합계',   value: UI.fmtWon(r.financialTotal) },
-          { label: '종합과세 여부',   value: r.isComprehensive ? '종합과세' : '분리과세' },
+          { label: '종합과세 여부',   value: r.isa ? '생산적금융 ISA 비과세' : r.isComprehensive ? '종합과세' : '분리과세' },
           { label: '최종 세액',       value: UI.fmtWon(r.totalTax) },
         ]));
         UI.toast('복사되었습니다', 'success');
@@ -249,6 +257,7 @@ const CalcInterestDividend = (() => {
     if (btnPrint) btnPrint.addEventListener('click', () => UI.printCalc());
     if (btnReset) {
       btnReset.addEventListener('click', () => {
+        view.querySelector('#intdiv-isa').checked = false;
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
         renderResult(null, resultContainer);
       });

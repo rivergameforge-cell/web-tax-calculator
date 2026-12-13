@@ -17,132 +17,86 @@ const CalcCapitalGains = (() => {
     if (taxBase <= 0) return 0;
     for (const bracket of TAX_BRACKETS) {
       if (taxBase <= bracket.limit) {
-        return Math.floor(taxBase * bracket.rate - bracket.deduction);
+        return Math.floor(taxBase * Math.round(bracket.rate * 100) / 100) - bracket.deduction;
       }
     }
     return 0;
   }
 
-  // 장기보유특별공제율
-  function getLtcRate(holdYears, residYears, isOneHousehold) {
-    // 1세대1주택 고가주택: 보유+거주 각 최대 40%, 합계 최대 80%
-    if (isOneHousehold) {
-      // 보유기간 공제
-      const holdRates = [0, 0, 0, 0.12, 0.16, 0.20, 0.24, 0.28, 0.32, 0.36, 0.40, 0.40, 0.40, 0.40, 0.40, 0.40];
-      const holdRate = holdRates[Math.min(Math.floor(holdYears), 15)] || 0;
-
-      // 거주기간 공제 (2년 이상, 연 4%, 최대 40%)
-      const residYearsInt = Math.min(Math.floor(residYears), 10);
-      const residRate = residYearsInt >= 2 ? Math.min(residYearsInt * 0.04, 0.40) : 0;
-
-      return Math.min(holdRate + residRate, 0.80);
+  // 소득세법 제95조 경과 규정. 2028년에는 일반주택만 보유·거주 중 큰 쪽을 쓴다.
+  function deductionPercent(year, held, lived, single) {
+    if (held < 3) return 0;
+    if (year <= 2027) {
+      if (single && lived >= 2) return 4 * (Math.min(10, held) + Math.min(10, lived));
+      return 2 * Math.min(15, held);
     }
-
-    // 일반 장기보유특별공제 (3년 이상, 연 2% ~ 최대 30%)
-    if (holdYears < 3) return 0;
-    const rate = Math.min(Math.floor(holdYears) * 0.02, 0.30);
-    return rate;
+    if (single && lived >= 2) {
+      if (year === 2028) return 6 * Math.min(10, lived) + 2 * Math.min(10, held);
+      return 8 * Math.min(10, lived);
+    }
+    const residence = lived >= 2 ? 2 * Math.min(15, lived) : 0;
+    return Math.max(residence, year === 2028 ? Math.min(15, held) : 0);
   }
 
   function calculate(params) {
-    const {
-      salePrice,
-      buyPrice,
-      expenses,
-      holdYears,
-      holdMonths,
-      residYears,
-      isOneHousehold, // 1세대1주택
-      isHighPrice,    // 고가주택 여부 (12억 초과)
-      isShortTerm,    // 단기 양도 (보유 2년 미만)
-      houseCount,
-      isAdjusted,
-    } = params;
-
-    if (!salePrice || !buyPrice) return null;
-
-    const totalHoldYears = holdYears + (holdMonths / 12);
-    const gain = salePrice - buyPrice - (expenses || 0);
-
-    if (gain <= 0) {
-      return { gain, taxBase: 0, taxAmount: 0, localTax: 0, total: 0, isExempt: false, params };
+    const { salePrice, buyPrice, expenses = 0, holdYears = 0, holdMonths = 0,
+      residYears = 0, year = 2026, houseCount = 1, isAdjusted, isOneHousehold,
+      related, relocation, filing2027 } = params;
+    if (!(salePrice > 0 && buyPrice > 0)) return null;
+    if (![salePrice, buyPrice, expenses].every(Number.isSafeInteger)) {
+      return { error: '금액을 원 단위 정수로 입력해 주세요.' };
     }
-
-    const isOneHouseExemptionEligible =
-      isOneHousehold && houseCount === 1 && totalHoldYears >= 2 &&
-      (!isAdjusted || (residYears || 0) >= 2);
-
-    // 1세대1주택 비과세: 12억 이하, 2년 이상 보유(취득 당시 조정대상지역은 2년 거주)
-    if (isOneHouseExemptionEligible && !isHighPrice && salePrice <= 1_200_000_000) {
-      return { gain, taxBase: 0, taxAmount: 0, localTax: 0, total: 0, isExempt: true, params };
+    if (![holdYears, holdMonths, residYears].every(n => Number.isInteger(n) && n >= 0)
+        || holdMonths > 11 || residYears > holdYears) {
+      return { error: '보유·거주 기간은 만 연수로 입력하고, 거주기간은 보유기간 이내로 입력해 주세요.' };
     }
-
-    // 다주택자 중과 판단 (2026.5.10. 이후 조정대상지역 주택)
-    // - 조정지역 3주택 이상: +30%p, 조정지역 2주택: +20%p
-    // - 중과 시 장기보유특별공제 배제
-    let surchargeRate = 0;
-    let isHeavy = false;
-    if (isAdjusted && houseCount >= 3) {
-      surchargeRate = 0.30;
-      isHeavy = true;
-    } else if (isAdjusted && houseCount === 2) {
-      surchargeRate = 0.20;
-      isHeavy = true;
-    }
-
-    // 단기 양도세율 (중과보다 우선)
-    let specialRate = null;
-    if (totalHoldYears < 1) specialRate = 0.70;
-    else if (totalHoldYears < 2) specialRate = 0.60;
-
-    // 장기보유특별공제 (중과 시 배제)
-    const ltcRate = isHeavy ? 0 : getLtcRate(totalHoldYears, residYears || 0, isOneHousehold && houseCount === 1);
-    // 고가주택(12억 초과) 1세대1주택은 12억 초과 비율만 과세
-    const taxableGainBeforeLtc = (isOneHouseExemptionEligible && isHighPrice)
-      ? Math.floor(gain * (salePrice - 1_200_000_000) / salePrice)
-      : gain;
-    const ltcAmount = Math.floor(taxableGainBeforeLtc * ltcRate);
+    const single = isOneHousehold && houseCount === 1;
+    const eligible = single && holdYears >= 2 && (!isAdjusted || residYears >= 2);
+    const gain = salePrice - buyPrice - expenses;
+    const isExempt = eligible && salePrice <= 1_200_000_000;
+    const taxableGainBeforeLtc = gain <= 0 || isExempt ? 0 : eligible
+      ? Number(BigInt(gain) * BigInt(salePrice - 1_200_000_000) / BigInt(salePrice)) : gain;
+    const isHeavy = Boolean(isAdjusted && houseCount >= 2);
+    const interim = holdYears >= 2 && (year === 2027 || (year === 2026 && filing2027));
+    const surchargePercent = !isHeavy ? 0 : (interim ? [5, 10] :
+      year === 2028 && holdYears >= 2 ? [10, 15] : [20, 30])[houseCount >= 3 ? 1 : 0];
+    const percent = isHeavy ? 0 : deductionPercent(year, holdYears, residYears, single);
+    const limit = year <= 2027 ? Infinity : year === 2028 ? 2_000_000_000 : 1_000_000_000;
+    const rawDeduction = Math.floor(taxableGainBeforeLtc * percent / 100);
+    const ltcAmount = Math.min(limit, rawDeduction);
     const netGain = taxableGainBeforeLtc - ltcAmount;
-
-    // 기본공제
-    const basicDeduction = 2_500_000;
+    const basicDeduction = year >= 2027 && single && residYears >= 10 && salePrice <= 3_000_000_000
+      && !related ? 25_000_000 : 2_500_000;
     const taxBase = Math.max(0, netGain - basicDeduction);
-
-    let taxAmount;
-    let surchargeAmount = 0;
-    if (specialRate !== null) {
-      // 단기양도: 단기세율 우선 적용
-      taxAmount = Math.floor(taxBase * specialRate);
-    } else if (isHeavy) {
-      // 중과: 누진세액 + 과세표준 × 가산세율
-      const baseTax = calcProgressiveTax(taxBase);
-      surchargeAmount = Math.floor(taxBase * surchargeRate);
-      taxAmount = baseTax + surchargeAmount;
-    } else {
-      taxAmount = calcProgressiveTax(taxBase);
+    const surcharge = Math.floor(taxBase * surchargePercent / 100);
+    const progressive = calcProgressiveTax(taxBase) + surcharge;
+    const shortPercent = holdYears < 1 ? 70 : holdYears < 2 ? 60 : 0;
+    const shortTax = Math.floor(taxBase * shortPercent / 100);
+    const beforeRelief = Math.max(progressive, shortTax);
+    let relief = 0;
+    if (single && !related && residYears >= 5 && [2027, 2028].includes(year)
+        && ['senior', 'buyer'].includes(relocation)) {
+      const senior = relocation === 'senior';
+      const [rate, cap] = year === 2027 ? (senior ? [50, 5] : [25, 2]) : (senior ? [30, 3] : [15, 1]);
+      relief = Math.min(Math.floor(beforeRelief * rate / 100), cap * 100_000_000);
     }
+    const taxAmount = beforeRelief - relief;
+    const localTax = Math.floor(taxAmount / 10);
+    return { year, gain, taxableGainBeforeLtc, ltcRate: percent / 100, ltcAmount, capped: rawDeduction > limit,
+      netGain, basicDeduction, taxBase, taxAmount, relief, surchargeRate: surchargePercent / 100,
+      surchargeAmount: progressive >= shortTax ? surcharge : 0, isHeavy, localTax, total: taxAmount + localTax,
+      specialRate: shortTax > progressive ? shortPercent / 100 : null, isExempt, params };
+  }
 
-    // 지방소득세 10%
-    const localTax = Math.floor(taxAmount * 0.1);
-    const total = taxAmount + localTax;
-
+  function options(view, prefix) {
+    const field = key => view.querySelector(`#${prefix}-${key}`);
     return {
-      gain,
-      taxableGainBeforeLtc,
-      ltcRate,
-      ltcAmount,
-      netGain,
-      basicDeduction,
-      taxBase,
-      taxAmount,
-      surchargeRate,
-      surchargeAmount,
-      isHeavy,
-      localTax,
-      total,
-      specialRate,
-      isExempt: false,
-      params,
+      year: Number(field('year').value),
+      related: field('related').checked,
+      filing2027: field('filing').checked,
+      relocation: field('move').value,
+      isAdjusted: field('adjusted').checked,
+      residYears: Number(field('resid-years').value),
     };
   }
 
@@ -152,9 +106,10 @@ const CalcCapitalGains = (() => {
       return;
     }
 
+    if (result.error) { container.textContent = result.error; return; }
     if (result.isExempt) {
       container.innerHTML = `
-        <div class="breakdown-title">양도소득세 계산 결과</div>
+        <div class="breakdown-title">${result.year}년 양도소득세 추정</div>
         <div style="padding:24px 16px;text-align:center">
           <div class="exempt-badge">✅ 1세대1주택 비과세</div>
           <p style="margin-top:12px;font-size:13px;color:var(--text-secondary)">양도가액 12억 이하 1세대1주택으로 양도소득세가 비과세됩니다.</p>
@@ -175,15 +130,16 @@ const CalcCapitalGains = (() => {
     }
 
     container.innerHTML = `
-      <div class="breakdown-title">양도소득세 계산 결과</div>
-      ${isHeavy ? `<div class="notice-box warning" style="margin-bottom:8px;font-size:12px">⚠️ 다주택자 중과세율 적용 — 기본세율 +${(surchargeRate*100).toFixed(0)}%p, 장기보유특별공제 배제</div>` : ''}
+      <div class="breakdown-title">${result.year}년 양도소득세 추정</div>
+      ${isHeavy && !specialRate ? `<div class="notice-box warning" style="margin-bottom:8px;font-size:12px">⚠️ 다주택자 중과세율 적용 — 기본세율 +${(surchargeRate*100).toFixed(0)}%p, 장기보유특별공제 배제</div>` : ''}
       <div class="breakdown-row">
         <span class="br-label">양도차익</span>
         <span class="br-value">${UI.fmtWon(gain)}</span>
       </div>
+      ${gain !== result.taxableGainBeforeLtc ? `<div class="breakdown-row"><span class="br-label">과세 대상 차익</span><span class="br-value">${UI.fmtWon(result.taxableGainBeforeLtc)}</span></div>` : ''}
       ${ltcRate > 0 ? `
       <div class="breakdown-row">
-        <span class="br-label">장기보유특별공제 (${(ltcRate*100).toFixed(0)}%)</span>
+        <span class="br-label">${result.year >= 2028 ? "장기거주 소득공제" : "장기보유특별공제"} (${(ltcRate*100).toFixed(0)}%${result.capped ? " · 한도 적용" : ""})</span>
         <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(ltcAmount)}</span>
       </div>` : ''}
       ${isHeavy ? `
@@ -203,13 +159,14 @@ const CalcCapitalGains = (() => {
         <span class="br-label">과세표준</span>
         <span class="br-value">${UI.fmtWon(taxBase)}</span>
       </div>
+      ${result.relief ? `<div class="breakdown-row"><span class="br-label">비수도권 이주 감면</span><span class="br-value">- ${UI.fmtWon(result.relief)}</span></div>` : ''}
       <div class="breakdown-row">
         <span class="br-label">양도소득세 (${rateLabel})</span>
         <span class="br-value">${UI.fmtWon(taxAmount)}</span>
       </div>
       ${isHeavy && surchargeAmount > 0 ? `
       <div class="breakdown-row" style="padding-left:16px;font-size:12px">
-        <span class="br-label" style="color:var(--text-muted)">└ 중과 가산세 (${(surchargeRate*100).toFixed(0)}%p)</span>
+        <span class="br-label" style="color:var(--text-muted)">└ 중과 추가세액 (${(surchargeRate*100).toFixed(0)}%p)</span>
         <span class="br-value" style="color:var(--danger)">${UI.fmtWon(surchargeAmount)}</span>
       </div>` : ''}
       <div class="breakdown-row">
@@ -217,7 +174,7 @@ const CalcCapitalGains = (() => {
         <span class="br-value">${UI.fmtWon(localTax)}</span>
       </div>
       <div class="breakdown-row total">
-        <span class="br-label">최종 납부세액</span>
+        <span class="br-label">예상 합계</span>
         <span class="br-value">${UI.fmtWon(total)}</span>
       </div>
     `;
@@ -245,11 +202,9 @@ const CalcCapitalGains = (() => {
         expenses: getVal('cg-expenses'),
         holdYears: getNum('cg-hold-years'),
         holdMonths: getNum('cg-hold-months'),
-        residYears: getNum('cg-resid-years'),
+        ...options(view, 'cg'),
         isOneHousehold: getCheck('cg-one-household'),
-        isHighPrice: getVal('cg-sale-price') > 1_200_000_000,
         houseCount: parseInt(view.querySelector('input[name="cg-house-count"]:checked')?.value || '1'),
-        isAdjusted: getCheck('cg-adjusted'),
       };
     }
 
@@ -260,22 +215,22 @@ const CalcCapitalGains = (() => {
     }, 200);
 
     view.querySelectorAll('input').forEach(el => el.addEventListener('change', doCalc));
-    view.querySelectorAll('input[type="text"]').forEach(el => el.addEventListener('input', doCalc));
+    view.querySelectorAll('input[type="text"], input[type="number"]').forEach(el => el.addEventListener('input', doCalc));
     view.querySelectorAll('select').forEach(el => el.addEventListener('change', doCalc));
 
     if (btnCopy) {
       btnCopy.addEventListener('click', async () => {
         const result = calculate(getParams());
-        if (!result) return;
+        if (!result || result.error) return;
         const rows = result.isExempt
           ? [{ label: '과세 여부', value: '1세대1주택 비과세' }]
           : [
             { label: '양도차익', value: UI.fmtWon(result.gain) },
             { label: '양도소득세', value: UI.fmtWon(result.taxAmount) },
             { label: '지방소득세', value: UI.fmtWon(result.localTax) },
-            { label: '최종 납부세액', value: UI.fmtWon(result.total) },
+            { label: '예상 합계', value: UI.fmtWon(result.total) },
           ];
-        await UI.copyText(UI.formatResultForCopy('양도소득세 계산', rows));
+        await UI.copyText(UI.formatResultForCopy(`${result.year}년 양도소득세 계산`, rows));
         UI.toast('복사되었습니다', 'success');
       });
     }
@@ -287,6 +242,8 @@ const CalcCapitalGains = (() => {
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
         view.querySelectorAll('input[type="number"]').forEach(el => el.value = '');
         view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
+        view.querySelectorAll('select').forEach(el => el.selectedIndex = 0);
+        view.querySelector('input[name="cg-house-count"][value="1"]').checked = true;
         renderResult(null, resultContainer);
       });
     }
@@ -294,5 +251,5 @@ const CalcCapitalGains = (() => {
     doCalc();
   }
 
-  return { init, calculate };
+  return { init, calculate, options };
 })();

@@ -1,4 +1,4 @@
-/* ===== 프리랜서 3.3% 세금 계산기 (2026년 기준) ===== */
+/* ===== 프리랜서 세금 계산기 ===== */
 const CalcFreelancer = (() => {
 
   // 종합소득세 세율 (8단계)
@@ -46,9 +46,10 @@ const CalcFreelancer = (() => {
     const { revenue, expenseType, customRate, familyCount } = params;
     if (!revenue || revenue <= 0) return null;
 
-    // 원천징수 3.3% (소득세 3% + 지방소득세 0.3%)
-    const withholdingIncome = Math.floor(revenue * 0.03);
-    const withholdingLocal = Math.floor(revenue * 0.003);
+    const year = params.year || 2026;
+    const percent = year >= 2027 && !params.yearEnd ? 2 : 3;
+    const withholdingIncome = Math.floor(revenue * percent / 100);
+    const withholdingLocal = Math.floor(withholdingIncome / 10);
     const totalWithholding = withholdingIncome + withholdingLocal;
 
     // 경비율
@@ -65,8 +66,9 @@ const CalcFreelancer = (() => {
 
     // 소득공제
     const personalDeduction = Math.max(1, familyCount) * 1_500_000; // 인적공제
-    const flPensionCap = new Date() >= new Date(2026, 6, 1) ? 6_590_000 : 6_370_000;
-    const pensionDeduction = Math.floor(Math.min(income / 12, flPensionCap) * 0.095 * 12); // 국민연금 (자영업자 9.5% 전액)
+    // 실제 납입액을 알면 보험료율·상한 변경에 관계없이 해당 금액을 우선한다.
+    const pensionDeduction = params.paidPension ?? Math.floor(Math.min(income / 12, 6_590_000)
+      * (year === 2027 ? 0.10 : 0.095) * 12);
     const standardDeduction = 70_000; // 표준세액공제
 
     // 과세표준
@@ -93,7 +95,7 @@ const CalcFreelancer = (() => {
     const effectiveRate = revenue > 0 ? (totalTax / revenue * 100).toFixed(1) : '0.0';
 
     return {
-      revenue,
+      year, percent, revenue,
       expenseRateLabel, expenseRate,
       expenses, income,
       personalDeduction, pensionDeduction, standardDeduction,
@@ -120,18 +122,18 @@ const CalcFreelancer = (() => {
     const diffIcon = r.isRefund ? '💰' : '⚠️';
 
     container.innerHTML = `
-      <div class="breakdown-title">프리랜서 세금 비교</div>
+      <div class="breakdown-title">${r.year}년 프리랜서 세금 비교</div>
 
       <div class="breakdown-row" style="border-bottom:2px solid var(--border);padding-bottom:12px;margin-bottom:8px">
-        <span class="br-label" style="font-weight:700">📋 원천징수 (3.3%)</span>
+        <span class="br-label" style="font-weight:700">📋 원천징수 (${r.percent === 2 ? "2.2" : "3.3"}%)</span>
         <span class="br-value"></span>
       </div>
       <div class="breakdown-row indent">
-        <span class="br-label">소득세 (3%)</span>
+        <span class="br-label">소득세 (${r.percent}%)</span>
         <span class="br-value">${UI.fmtWon(r.withholdingIncome)}</span>
       </div>
       <div class="breakdown-row indent">
-        <span class="br-label">지방소득세 (0.3%)</span>
+        <span class="br-label">지방소득세 (0.${r.percent}%)</span>
         <span class="br-value">${UI.fmtWon(r.withholdingLocal)}</span>
       </div>
       <div class="breakdown-row indent" style="font-weight:700">
@@ -233,6 +235,9 @@ const CalcFreelancer = (() => {
     function getParams() {
       const getVal = id => UI.parseNum(view.querySelector(`#${id}`)?.value || '');
       return {
+        year: Number(view.querySelector('#fl-year').value),
+        yearEnd: view.querySelector('#fl-exception').checked,
+        paidPension: view.querySelector('#fl-paid').value ? getVal('fl-paid') : undefined,
         revenue: getVal('fl-revenue'),
         expenseType: expenseSelect?.value || 'it',
         customRate: parseFloat(view.querySelector('#fl-custom-rate')?.value) || 0,
@@ -256,16 +261,19 @@ const CalcFreelancer = (() => {
       const r = calculate(getParams());
       if (!r) return;
       const rows = [
+        { label: '기준 연도', value: `${r.year}년` },
         { label: '수입금액', value: UI.fmtWon(r.revenue) },
-        { label: '원천징수 (3.3%)', value: UI.fmtWon(r.totalWithholding) },
+        { label: '원천징수 합계', value: UI.fmtWon(r.totalWithholding) },
         { label: '종합소득세', value: UI.fmtWon(r.totalTax) },
         { label: r.isRefund ? '예상 환급액' : '추가 납부액', value: UI.fmtWon(r.diff) },
       ];
-      await UI.copyText(UI.formatResultForCopy('프리랜서 3.3% 세금', rows));
+      await UI.copyText(UI.formatResultForCopy('프리랜서 세금', rows));
       UI.toast('복사되었습니다', 'success');
     });
     view.querySelector('#freelancer-print')?.addEventListener('click', () => UI.printCalc());
     view.querySelector('#freelancer-reset')?.addEventListener('click', () => {
+      view.querySelector('#fl-year').selectedIndex = 0;
+      view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
       view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
       if (expenseSelect) expenseSelect.value = 'it';
       const familyInput = view.querySelector('#fl-family');
@@ -278,5 +286,5 @@ const CalcFreelancer = (() => {
     doCalc();
   }
 
-  return { init };
+  return { init, calculate };
 })();

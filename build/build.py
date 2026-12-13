@@ -20,7 +20,7 @@ from html import escape, unescape
 from datetime import date
 from pathlib import Path
 
-from page_metadata import LIMITS, PAGE_LIMITS, REFERENCES, REVIEW_DATE
+from page_metadata import LIMITS, PAGE_LIMITS, REFERENCES, REVIEW_DATE, REFORM_ROUTES
 from site_html import SiteHTML
 
 # ---------------------------------------------------------------------------
@@ -109,6 +109,14 @@ def render_runtime(route):
     module = MODULES.get(view_id)
     scripts = [src for src in SPA.scripts if src.split('?')[0] in
                {'js/ui.js', 'js/theme.js', 'js/app.js', 'js/ads.js'}]
+    # Standalone pages share the same formulas as the SPA without initializing other views.
+    dependencies = {
+        'real-estate/total-cost': ['real-estate-capital-gains'],
+        'vehicle/buying': ['vehicle-excise', 'vehicle-acquisition'],
+        'income/employment': ['income-rent-credit', 'income-pension-saving'],
+    }
+    shared = [MODULES['view-' + key] for key in dependencies.get(route, [])]
+    scripts.extend(src for src, _, _ in shared)
     if module:
         scripts.append(module[0])
     tags = '\n'.join(f'<script src="/{escape(src, quote=True)}"></script>' for src in scripts)
@@ -121,7 +129,7 @@ def render_runtime(route):
     tags += (f'\n<script>document.addEventListener("DOMContentLoaded", () => {{'
              f'{symbol}.init(); document.body.dataset.calculatorReady = "true";'
              '});</script>')
-    return f'<section id="calculator" class="static-calculator" aria-label="계산 입력과 결과">{view}</section>', tags, view + code
+    return f'<section id="calculator" class="static-calculator" aria-label="계산 입력과 결과">{view}</section>', tags, view + code + "".join(dep[2] for dep in shared)
 
 
 def render_directory(pages):
@@ -359,7 +367,7 @@ def render_page(meta: dict, template: str, all_pages: dict) -> str:
         '{{RUNTIME_SCRIPTS}}': scripts,
         '{{PUBLISHED_DATE}}': dates['published'],
         '{{MODIFIED_DATE}}': dates['modified'],
-        '{{REVIEW_DATE}}': REVIEW_DATE,
+        '{{REVIEW_DATE}}': '2026-12-13' if meta['id'] in REFORM_ROUTES else REVIEW_DATE,
         '{{LIMITS}}': escape(limits),
         '{{SOURCES}}': ''.join(f'<li><a href="{escape(url, quote=True)}" rel="noopener" target="_blank">{escape(label)}</a></li>' for label, url in sources),
         '{{GUIDE_LINKS}}': guides,

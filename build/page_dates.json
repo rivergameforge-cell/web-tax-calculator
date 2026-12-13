@@ -465,8 +465,8 @@
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
-    "digest": "a76c52cb5721ac52cd596f1adc504effb8380a9458f814a57426552129211d53",
-    "modified": "2026-12-11",
+    "digest": "9f6f66844e51d6e57002777132fab3042dc359da4e9a7194a329cdb7e0f2cbe6",
+    "modified": "2026-12-13",
     "published": "2026-12-11"
   },
   "blog/industrial-accident-temporary-disability-wage-2026.html": {
@@ -555,8 +555,8 @@
     "published": "2026-12-09"
   },
   "blog/kepco-energy-cashback-december-2026.html": {
-    "digest": "76669f65d999e86049207386eb1ab554d5fa53da31d096a6cb46b476f357cef6",
-    "modified": "2026-12-04",
+    "digest": "0cbab05286a9a5e929b0bbe40d27cd6fc364f9914faa1152ecec7b00d790bbe5",
+    "modified": "2026-12-13",
     "published": "2026-12-04"
   },
   "blog/late-clock-in-childcare-2026.html": {
@@ -1290,188 +1290,188 @@
     "published": "2026-05-05"
   },
   "fines/living.html": {
-    "digest": "15424153cb4795f52c37e60bf380c34fcdbffbab2e914bd135123e2e27dad197",
-    "modified": "2026-10-16",
+    "digest": "225f62164318325242a7d50207a457f644170ac88acedd0d0fc1acae3f071f97",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "fines/parking.html": {
-    "digest": "2597f9d6e76eaa82f9cd5eb5e0a7c8a056ad1751499ac2d8cda2038ecd10c75c",
-    "modified": "2026-10-16",
+    "digest": "ec3cfd66dcc00e4b3de70a1a89745f24743ae9d66c4b92e73d3fd70269db1ab7",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "fines/traffic.html": {
-    "digest": "2648ce321c4913ee5f30726172c37d2f7cf163d528fc09dc77aadc564be41d5f",
-    "modified": "2026-10-16",
+    "digest": "a713b8313589756a75f652d59dd8755b32c6d6cc14e7a0b9b68f412fc575e204",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/business.html": {
-    "digest": "c91b3598ce31958b58cd532f1bc4c94098d46efe4246ce43ff64623fdca4e196",
-    "modified": "2026-10-16",
+    "digest": "bb0d8f685980e481c18a386e53c8a31f83df5cbeff0404cc6eab7ea0f48653d2",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/comprehensive.html": {
-    "digest": "c828ab2aae6ce68b521d971c1440029892a41bfdfed8239f2f334b931952a444",
-    "modified": "2026-11-16",
+    "digest": "84c0152f90536a31984af7e279e36aee2bffd57c56b9681ded7e6a3f716cda3c",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/corporate.html": {
-    "digest": "76d960b1e505d11e894a5844c4628597d535728ae7d16f758e666134e611be14",
-    "modified": "2026-10-16",
+    "digest": "4cf04e445fcfb5f94e5a05d74ecb5b8c44a7a8cd44b5c6b38c971b5cdde85d29",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/customs.html": {
-    "digest": "550ba4f4ba8bf10619487d33ecac4a695851f79f02feb8d1ac799a37acb803e2",
-    "modified": "2026-11-17",
+    "digest": "3f70f74293d930a8494ecd7122658fbed7777a87e8420ebf329b6da200152338",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/daily-worker.html": {
-    "digest": "41c22ece3ea1c344afe0173730115222e40ca128f6cc52b864a0af1aa78f1abc",
-    "modified": "2026-10-16",
+    "digest": "176454c099e88028e1afc25feb057fa5a74b99bcf8201c627165b7e4983ae728",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/employment.html": {
-    "digest": "794a6bcc6c81c537b0fea7df2539d172e99ba0e985ea33a355305dc1a416339f",
-    "modified": "2026-11-30",
+    "digest": "b496e14268d3efb007abc0fbb2b1d44b693bc5b527fedd89d88da4f249db8fdd",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/freelancer.html": {
-    "digest": "24c7e11ee4dbd1b2b7f9c1d8164f3ad9b2e65bca645b2697c3bd77668733f593",
-    "modified": "2026-12-05",
+    "digest": "2123f8b6e200b97fbfb89c314d79ba0c872506d51262ef7fbc9737576c8d4e67",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "11f44650d539fc65d5cbfa33e10f1cac4213979dd31c11908531a197015fcace",
-    "modified": "2026-11-30",
+    "digest": "c74e59030a0ca753fea2a27e6568c91b7a0fd9bba0b2c7412399e57b716bb008",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "7c8507c06084f2625e0922a8981df1cf28876e7bebe9eb3d6b1f66522abfa383",
-    "modified": "2026-12-06",
+    "digest": "0af80b4f0d37db9187c677f36e1610040b1cd033478f95f15e9263c9f156a203",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
-    "digest": "0dec606f6e13b80d2a8fd34eaa947aca812876073b5a779e73e307d7eaf9a4e7",
-    "modified": "2026-12-05",
+    "digest": "340c82aa1221de8ec85023e075eece8b48b4913b16202fcbd820d86a74036086",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/other-income.html": {
-    "digest": "e8b7152dcfe8d230d77e0a273ea82add51b5f5772a44ece42435a0c8a27d1d81",
-    "modified": "2026-10-16",
+    "digest": "22c5e3cb99d630de0cc403c0ea062373c10e5451157107fd6300b00fcf377333",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/penalty.html": {
-    "digest": "939b58d3ebced7734beb76eed7e02ab2136042304d0e55b387e01246a1f88948",
-    "modified": "2026-10-16",
+    "digest": "34cc90d5621fe31a86423d906999c54f3e9dae499425fe0a231cc3de24cf5447",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "2fdda09bd394201d24fed67664814db430c455a9e57e986f64d2b2e594777dc7",
-    "modified": "2026-12-06",
+    "digest": "94a4069e80f451c0ea7a18d6f401822cd6bb0d4c72956ff4e886e9b40be49621",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
-    "digest": "994284ecfe8b2d164a57b4e8bf4d5b9fc31fecd978db7f34c61f2d58abb2edd3",
-    "modified": "2026-11-10",
+    "digest": "c7d47f04b61016b569c4b2288353b1d3718f95c14af8510e941394c67015e8fe",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/rent-credit.html": {
-    "digest": "04a17e1859d6b80c9462861ef9d3023ac43cc939cd123c6edb562d4f58ff78b4",
-    "modified": "2026-11-10",
+    "digest": "b0f5c01cc7ce9cf9ac9fafbff92741f69e810f291f4dce359a73540f53586025",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/retirement.html": {
-    "digest": "a93a705d25be873a75468f3f8d2cb3979827dc24d5fbeb257865f52dcfcc3db7",
-    "modified": "2026-12-05",
+    "digest": "ebd55e5cf96e175aed1e3db7b6c639e68f0775aff4286dbb87facbfafcb7d674",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "d9553cb209c3d712b993b3091da65e0ca2ec7bdd9c2973143f5858b6dbfb78f4",
-    "modified": "2026-12-06",
+    "digest": "0562571e0288bd8f35c8fa6c92feb5287f94f87d573d905f293e09a3d0794098",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "b12ce3d4c75ddb6aa90928fc80cb758062bb074ebe800d48966f0292fc12dc1d",
-    "modified": "2026-12-02",
+    "digest": "f5df866f85756b65c60001b810e8110b6796bb00fd2b34e3002461ff92d7e2d2",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "dd31d9c792e916cc6714c6d64642d67bda42c8129cae81b70366df6d3626d9d6",
-    "modified": "2026-12-02",
+    "digest": "3b71c16efe4de32de93ce9c412e91b5c4fe1f4c6bcb54e6d9fbc1c669e571cb5",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "373fea08e1f1de07c210eb8539ba34020b0d05f90bf2bc5267c4ecd0ade26c59",
+    "digest": "9385cc0865f8b51042cfd26da03cffd4450c3cbcd80522b31dd8234cc096dcdf",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "f6e11ab7427e1ce4e769c68b3ee1eb620c8189e47d72cd9af81e16bbb1ec6405",
-    "modified": "2026-11-17",
+    "digest": "c059a39d99b376f2c0d64ea3cba187167c48249f3e873fb6f855f0f326c7dccf",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "da4eb567966b287d0aa403c45f2b7e945c67bd480602a6ee829ce7036398935e",
-    "modified": "2026-12-07",
+    "digest": "1f4fe9ac60f3fb3c030318798286e78722f6e620438fbc9751c175f9953150da",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "46d83afeed164599afd41738cee6bc4834ea09cb437c79b8dda77bd9cc7b2738",
-    "modified": "2026-11-22",
+    "digest": "f8cd7727ed80c46b7716bbb3291649cb185a0316338cdc86c1b4ca8e12ceb9e3",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
-    "digest": "dfbcdba3c0f0ddf1fc99f717c2bb6838c9b9ac73b85ae017437fbaf130d685fb",
-    "modified": "2026-10-16",
+    "digest": "6bf22e9e74d3117d1c59792a7a195311c0793882ad97b8859924bbf2d0cfc8a2",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "loan/ltv.html": {
-    "digest": "c4e744d9753b6def089df46c299b1d9fc2044cb130a50fba4270a97c2634c009",
-    "modified": "2026-10-16",
+    "digest": "d7284a3739ac30b713792ae910d41cb6240d47a8deca1034d3feaee05d5371ff",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/customs-info.html": {
-    "digest": "2ed3fa862abcc4be4d0ef76c66f2ecb43bf14129fa8936b91e750747f04a3c79",
-    "modified": "2026-10-16",
+    "digest": "3f4e88a8a09c960b30269d5f0285e291556bf9cdb9bed638726f37133a73cc50",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/excise-info.html": {
-    "digest": "1e19fbfec8a2b2b8a057fc599e838a72762f4fa39a7777dc1c11b1067d20a065",
-    "modified": "2026-10-16",
+    "digest": "3377d21a6814a2bbb46a3e94f6bbe66d0bf8e1b7693b4fc11b074b9d0ae2c7ac",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/fuel.html": {
-    "digest": "930cfff6ffe86665db1dd4ba6f025800b430219ac5cd830f9629849d021abb23",
-    "modified": "2026-10-16",
+    "digest": "36dd240e9f22a755174ed70c53acee67e2cfb403a2dc2dbe6d5bfc5e7168c7eb",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/leisure.html": {
-    "digest": "a40e5dbf6a1936d53fc278b4dface88d32ac733a4f7090162199ad8d0991368a",
-    "modified": "2026-10-16",
+    "digest": "51fb9135ea6e925a8c5effa540f86f6c272058b0e4ea5ef7e2f9170ca2ee01d5",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/liquor.html": {
-    "digest": "42b6fbc75e5952ae0b306d796be08721c6c2f1df5a4233f39d6e8f2e7bcbd190",
-    "modified": "2026-10-16",
+    "digest": "2df7db7285c83c0b053002e96749f36253f9410afb3ef54138fec1044be191f3",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/no-son-day.html": {
-    "digest": "ed85269a5d661216a5adaf3e32c118cdbc2e2717c126c05347f5f2f65edd7a5b",
-    "modified": "2026-10-16",
+    "digest": "c77c8be54d8e986fa5bb732be366894e43800c3dd2a71b951a14f3b1adbdcb2b",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/progressive-tax.html": {
-    "digest": "48cb276930028c73259a41aec760816e3db33353448d51f9f00cf2831534b35f",
-    "modified": "2026-10-16",
+    "digest": "1fe35683185bb7d68a7afb2b90539ae33118df0cf877fd0cb4cdb7bf9c499499",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/resident.html": {
-    "digest": "6b20695798fd6e6b9ace3a5644c7d255e7bf02a01bba9df09b805f7e01a6f062",
-    "modified": "2026-10-16",
+    "digest": "aba045ded972eaae987182aba8f0fcd840a056008bb93cada9a5a63a718b67b0",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "other/tobacco.html": {
-    "digest": "e857bbd9f4d800a70b333ccdbfe82494010d644570e2295901c393c9797dde36",
-    "modified": "2026-10-16",
+    "digest": "7563ea2f474c3b0d6b6c07c36bcc7caf63157c444a5d57cac24cddf9e90f83a9",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "privacy.html": {
@@ -1480,103 +1480,103 @@
     "published": "2026-04-07"
   },
   "real-estate/acquisition.html": {
-    "digest": "ffedf8af454aa71f78fc4e6a50590356ae9b10446d25905d8801c8e988c6cbfb",
-    "modified": "2026-12-12",
+    "digest": "8ed714e46d9489648cadeac45d66c2917d1e1d63208d5b9872a3542e57db1a31",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/capital-gains.html": {
-    "digest": "27b38cfc669b6aa9cb80ccd57935ede34c105d0d0ad249cb53b0f1f7c50bc2bf",
-    "modified": "2026-12-03",
+    "digest": "9b0ce1861d603014449c5bcc8d9485c022ef681463a098354785d90c9579c55e",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "23d745b2354060929f4129f9c0061ed1a471a47b58f349a154feec51f6b73ba0",
-    "modified": "2026-12-05",
+    "digest": "feb955c5bf7ad395e8c1233b2b5bd649a5d3491c3bf99b5db1ef3135f3833639",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
-    "digest": "f23b073acfa18487933bd3c8c2354c045a7ba6d5f68206b28eaaed2c1e52ebb8",
-    "modified": "2026-11-29",
+    "digest": "d50fbfaeb48e13bb0e8c9a7cadf6bdecb7b88ae048dadf1d0d26e330fce31e2f",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/officetel-acquisition.html": {
-    "digest": "76815db2a7452fbb6b6989ee6aeafe4955a6a39763c72b46ae9ce895672a94d4",
-    "modified": "2026-11-10",
+    "digest": "687848177a067283ebf0efd98c968438c12b87d043f9b6e4f780a787539a8b7f",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/property-tax.html": {
-    "digest": "02af6727dcae06ba57ac4059a69f02e760e7ae7c876653c5f89de87251d1d687",
-    "modified": "2026-10-16",
+    "digest": "91b4706a7db6ff2f468cf4611b36cb2bdc35920a67a616c2a5a3f10b870e98a4",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/registration.html": {
-    "digest": "4c325a28c47c5436bf3c9602b4a350110f4b2388dcf221be6afd67afb4b2b5fa",
-    "modified": "2026-10-16",
+    "digest": "84ae4d55506d535d9a8ec235f066aa39bb5799f6718ee481fd00cf67fb24851f",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/rental-income.html": {
-    "digest": "0762236d647ca8a2b5b502c8d92172c54b51452f5e0cb5fdd3b59005850dd6b9",
-    "modified": "2026-10-16",
+    "digest": "0728173f9818381a5041704dfa4423d428632819d0fccb3dff333d1990ed895a",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/stamp.html": {
-    "digest": "6ae5b864d20b89034f8b629303045518997b65928564cc6257099369a07563a0",
-    "modified": "2026-11-10",
+    "digest": "5d28988e26bd9e80e931ead6a002389e5e9e7db304afa92847b04d4f126440dc",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "real-estate/total-cost.html": {
-    "digest": "31a5dbcc1fb94aa0b83990bf1fd2fc5cc8c4aa6c686a1c2ef89bd07db0670755",
-    "modified": "2026-11-10",
+    "digest": "681467bda50cca422861ec4f683eedab879c52121029c5f56a011b02815b93b9",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "stocks/dividend.html": {
-    "digest": "b6bfc3ca8e781aaac9eebb8858a7ed3fd2ac41b4f4d3211d2d19ad924e4a1261",
-    "modified": "2026-11-30",
+    "digest": "0af7c7aecbf4c9a52abbf97e2f0c2d7ca86afccf6c4f2ee44f7a9422f8b5f6e7",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "stocks/domestic.html": {
-    "digest": "145b3bde8f8ac0f3416635eaa256c60841c0516e0e486d5e77bbd86f43bfbda4",
-    "modified": "2026-10-16",
+    "digest": "aac893e13bc9a6ce9853fc76769561e27fe3567ceab87db79828443791f04144",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "stocks/foreign.html": {
-    "digest": "014cda25b50c0ccd9cad435229332ec38e570b001b13e8f4be4f1d8e89e45380",
-    "modified": "2026-10-22",
+    "digest": "d4c2812b7272cb1eace0b643c88bd933d053fecf4fa7bbf5bc93294de85a7e40",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "stocks/transaction.html": {
-    "digest": "86e8877e8dd9f6f37d867896c72e7fb0b14bbcabae823b298dda6e42aff7f526",
-    "modified": "2026-10-16",
+    "digest": "c43a783ab101c13796d85a7a8f54a8dba395cba75b36aab179a1da464f3ce9bc",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/acquisition.html": {
-    "digest": "0ddf308bc032c8c1b909c99061a8298925c56368276fa4b5c4710063a72e6a6c",
-    "modified": "2026-11-19",
+    "digest": "3c093261f57ccb96326fd92734aade9336175d2845c48d1c925788c401a26089",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/buying.html": {
-    "digest": "be008f6a8c0cb6ab6bdc591555aab50a3a015c0d232895b62cc2be23d6274dbd",
-    "modified": "2026-12-02",
+    "digest": "aee44e831a28bef1fdbd71789bebcdeda0bda2c89725b95c5d7099ba44e8d6af",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/excise.html": {
-    "digest": "c435b71237c6789252591473259bd3b764c6aa93c3e8edf65122a7e2e620743a",
-    "modified": "2026-10-16",
+    "digest": "2170a89d808bd1f522bdc20fbffc70fb5da86607c83a0d4059313cb74fa5f536",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/installment.html": {
-    "digest": "81261395471e3d4f7be25ed4f4fa7476afaf43b78ad1c01470dd2fd1179dbd1a",
-    "modified": "2026-10-16",
+    "digest": "85986cd8853c5aef9d54a26f8eb7c111ccd91cadb144cd030c62b1783b7d8371",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/overdue.html": {
-    "digest": "34f5f0383156f7bf835de4f4d9d3da3e965eb747ef071fa37591cdd5032c32e4",
-    "modified": "2026-10-16",
+    "digest": "70c0ff96fe15251748b4e88570bc9350224a8224a92a94ad8589d73048096c79",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "bb87359a0551f2ba6a2e2613f890bf630f0c1894f0f5410fb9f22dfa698c090b",
-    "modified": "2026-12-06",
+    "digest": "d0bdf14beb67dc16ca554505d69ce786e1cce86e06ebfa5349a6216f00ec63d2",
+    "modified": "2026-12-13",
     "published": "2026-04-18"
   }
 }

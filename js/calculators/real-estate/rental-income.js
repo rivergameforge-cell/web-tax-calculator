@@ -1,4 +1,4 @@
-/* ===== 임대소득세 계산기 (2026년 기준) ===== */
+/* ===== 임대소득세 계산기 ===== */
 const CalcRentalIncome = (() => {
 
   // 종합소득세 누진세율표
@@ -34,6 +34,9 @@ const CalcRentalIncome = (() => {
 
     if (!rentalIncome || rentalIncome <= 0) return null;
 
+    if (params.singleExempt && !(params.year >= 2027 && params.nonresident)) {
+      return { exempt: true, rentalIncome, netIncome: 0, incomeTax: 0, localTax: 0, totalTax: 0, params };
+    }
     const expenseRate    = isRegistered ? 0.60 : 0.50; // 필요경비율
     const expenseAmount  = Math.floor(rentalIncome * expenseRate);
     const netIncome      = rentalIncome - expenseAmount; // 임대소득금액
@@ -84,6 +87,10 @@ const CalcRentalIncome = (() => {
       return;
     }
 
+    if (result.exempt) {
+      container.innerHTML = '<div class="exempt-badge">국내 1주택 월세 비과세 · 0원</div>';
+      return;
+    }
     const { rentalIncome, expenseRate, expenseAmount, netIncome, taxMethod, taxBase, incomeTax, localTax, totalTax } = result;
 
     container.innerHTML = `
@@ -143,6 +150,9 @@ const CalcRentalIncome = (() => {
     function getParams() {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       return {
+        year: Number(view.querySelector('#rental-year').value),
+        singleExempt: view.querySelector('#rental-single').checked,
+        nonresident: view.querySelector('#rental-abroad').checked,
         rentalIncome:      getVal('rental-income'),
         taxMethod:         [...view.querySelectorAll('input[name="rental-method"]')].find(r => r.checked)?.value || 'separate',
         isRegistered:      view.querySelector('#rental-registered')?.checked || false,
@@ -165,7 +175,7 @@ const CalcRentalIncome = (() => {
       if (compSection) compSection.style.display = !isSeparate ? '' : 'none';
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => el.addEventListener('change', doCalc));
+    view.querySelectorAll('input, select').forEach(el => el.addEventListener('change', doCalc));
     view.querySelectorAll('input[type="text"]').forEach(el => el.addEventListener('input', doCalc));
 
     if (btnCopy) {
@@ -188,6 +198,7 @@ const CalcRentalIncome = (() => {
       btnReset.addEventListener('click', () => {
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
         view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
+        view.querySelector('#rental-year').selectedIndex = 0;
         const firstMethod = view.querySelector('input[name="rental-method"][value="separate"]');
         if (firstMethod) firstMethod.checked = true;
         renderResult(null, resultContainer);

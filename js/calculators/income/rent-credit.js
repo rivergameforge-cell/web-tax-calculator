@@ -1,57 +1,23 @@
-/* ===== 월세 세액공제 계산기 (2026년 기준) ===== */
+/* ===== 월세 세액공제 계산기 ===== */
 const CalcRentCredit = (() => {
 
-  // 총급여 기준 공제율
-  // 5,500만원 이하: 17%
-  // 5,500만원 초과 ~ 8,000만원 이하: 15%
-  // 8,000만원 초과: 공제 불가
-  // 종합소득금액 7,000만원 이하 요건
-  const SALARY_LOW = 55_000_000;
-  const SALARY_HIGH = 80_000_000;
-  const RATE_LOW = 0.17;
-  const RATE_MID = 0.15;
-  const ANNUAL_LIMIT = 10_000_000; // 연 1,000만원 한도
-
+  // 조세특례제한법 제95조의2. 종합소득 미입력은 근로소득만 있는 경우.
   function calculate(params) {
-    const { annualSalary, monthlyRent, months } = params;
-    if (!annualSalary || annualSalary <= 0 || !monthlyRent || monthlyRent <= 0) return null;
-
+    const { annualSalary, monthlyRent, months = 12, year = 2026, youth, income = 0 } = params;
+    if (!(annualSalary > 0 && monthlyRent > 0)) return null;
     const annualRent = monthlyRent * months;
-
-    // 공제 대상 여부
-    if (annualSalary > SALARY_HIGH) {
-      return {
-        annualSalary, monthlyRent, months, annualRent,
-        eligible: false,
-        reason: '총급여 8,000만원 초과 시 월세 세액공제를 받을 수 없습니다.',
-      };
+    if (annualSalary > 80_000_000 || income > 70_000_000) {
+      return { year, annualSalary, monthlyRent, months, annualRent, eligible: false, taxCredit: 0,
+        reason: '총급여 8천만 원 또는 종합소득금액 7천만 원을 초과합니다.' };
     }
-
-    // 공제율 결정
-    const rate = annualSalary <= SALARY_LOW ? RATE_LOW : RATE_MID;
-    const rateLabel = annualSalary <= SALARY_LOW ? '17%' : '15%';
-
-    // 공제 대상액 (한도 1,000만원)
-    const eligibleAmount = Math.min(annualRent, ANNUAL_LIMIT);
-    const excessAmount = Math.max(0, annualRent - ANNUAL_LIMIT);
-
-    // 세액공제
-    const taxCredit = Math.floor(eligibleAmount * rate);
-
-    // 월 환산
-    const monthlyCredit = Math.floor(taxCredit / 12);
-
-    // 최대 공제 시뮬레이션
-    const maxCredit = Math.floor(ANNUAL_LIMIT * rate);
-
-    return {
-      annualSalary, monthlyRent, months, annualRent,
-      eligible: true,
-      rate, rateLabel,
-      eligibleAmount, excessAmount,
-      taxCredit, monthlyCredit,
-      maxCredit,
-    };
+    const preferential = youth && year >= 2027 && year <= 2029;
+    const percent = preferential || (annualSalary <= 55_000_000 && income <= 45_000_000) ? 17 : 15;
+    const limit = year >= 2027 ? 14_000_000 : 10_000_000;
+    const eligibleAmount = Math.min(annualRent, limit);
+    const taxCredit = Math.floor(eligibleAmount * percent / 100);
+    return { year, annualSalary, monthlyRent, months, annualRent, eligible: true,
+      limit, rate: percent / 100, rateLabel: `${percent}%`, eligibleAmount, excessAmount: annualRent - eligibleAmount,
+      taxCredit, monthlyCredit: Math.floor(taxCredit / 12), maxCredit: limit * percent / 100 };
   }
 
   function renderResult(r, container) {
@@ -66,7 +32,7 @@ const CalcRentCredit = (() => {
 
     if (!r.eligible) {
       container.innerHTML = `
-        <div class="breakdown-title">월세 세액공제 결과</div>
+        <div class="breakdown-title">${r.year}년 월세 세액공제</div>
         <div class="breakdown-row">
           <span class="br-label">총급여</span>
           <span class="br-value">${UI.fmtWon(r.annualSalary)}</span>
@@ -82,7 +48,7 @@ const CalcRentCredit = (() => {
     }
 
     container.innerHTML = `
-      <div class="breakdown-title">월세 세액공제 결과</div>
+      <div class="breakdown-title">${r.year}년 월세 세액공제</div>
 
       <div class="breakdown-row">
         <span class="br-label">총급여 (연봉)</span>
@@ -115,7 +81,7 @@ const CalcRentCredit = (() => {
         <span class="br-value"></span>
       </div>
       <div class="breakdown-row indent">
-        <span class="br-label">공제 대상액 (한도 1,000만원)</span>
+        <span class="br-label">공제 대상액 (한도 ${UI.fmtWon(r.limit)})</span>
         <span class="br-value">${UI.fmtWon(r.eligibleAmount)}</span>
       </div>
       ${r.excessAmount > 0 ? `
@@ -133,7 +99,7 @@ const CalcRentCredit = (() => {
         <span class="br-value">약 ${UI.fmtWon(r.monthlyCredit)}/월</span>
       </div>
       <div class="breakdown-row">
-        <span class="br-label" style="color:var(--text-muted)">최대 공제 가능액 (1,000만원 납입 시)</span>
+        <span class="br-label" style="color:var(--text-muted)">최대 공제 가능액 (${UI.fmtWon(r.limit)} 납입 시)</span>
         <span class="br-value" style="color:var(--text-muted)">${UI.fmtWon(r.maxCredit)}</span>
       </div>
 
@@ -153,6 +119,9 @@ const CalcRentCredit = (() => {
     function getParams() {
       const getVal = id => UI.parseNum(view.querySelector(`#${id}`)?.value || '');
       return {
+        year: Number(view.querySelector('#rc-year').value),
+        income: getVal('rc-income'),
+        youth: view.querySelector('#rc-youth').checked,
         annualSalary: getVal('rc-salary'),
         monthlyRent: getVal('rc-rent'),
         months: Math.max(1, Math.min(12, parseInt(view.querySelector('#rc-months')?.value) || 12)),
@@ -164,7 +133,7 @@ const CalcRentCredit = (() => {
       renderResult(result, resultContainer);
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => {
+    view.querySelectorAll('input, select').forEach(el => {
       el.addEventListener('input', doCalc);
       el.addEventListener('change', doCalc);
     });
@@ -173,6 +142,7 @@ const CalcRentCredit = (() => {
       const r = calculate(getParams());
       if (!r || !r.eligible) return;
       const rows = [
+        { label: '기준 연도', value: `${r.year}년` },
         { label: '총급여', value: UI.fmtWon(r.annualSalary) },
         { label: '연간 월세', value: UI.fmtWon(r.annualRent) },
         { label: '공제율', value: r.rateLabel },
@@ -183,6 +153,8 @@ const CalcRentCredit = (() => {
     });
     view.querySelector('#rent-credit-print')?.addEventListener('click', () => UI.printCalc());
     view.querySelector('#rent-credit-reset')?.addEventListener('click', () => {
+      view.querySelector('#rc-year').selectedIndex = 0;
+      view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
       view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
       const monthsInput = view.querySelector('#rc-months');
       if (monthsInput) monthsInput.value = '12';
@@ -192,5 +164,5 @@ const CalcRentCredit = (() => {
     doCalc();
   }
 
-  return { init };
+  return { init, calculate };
 })();

@@ -1,4 +1,4 @@
-/* ===== 근로소득세·연말정산 계산기 (2026년 기준) ===== */
+/* ===== 근로소득세·연말정산 계산기 ===== */
 const CalcEmployment = (() => {
 
   // 종합소득세 누진세율표
@@ -44,7 +44,7 @@ const CalcEmployment = (() => {
       selfCount,        // 본인 (항상 1)
       spouseDeduction,  // 배우자 공제 여부
       dependents,       // 부양가족 수
-      childCount,       // 7세 이상 자녀 수 (자녀세액공제)
+      childCount,       // 공제 대상 자녀 수 (자녀세액공제)
       insurance,        // 보험료 공제 (원)
       medical,          // 의료비 공제 (원)
       education,        // 교육비 공제 (원)
@@ -60,14 +60,19 @@ const CalcEmployment = (() => {
     const earnedIncome = annualPay - earnedDeduction; // 근로소득금액
 
     // 2) 인적공제
-    const personalCount = (selfCount || 1) + (spouseDeduction ? 1 : 0) + (dependents || 0);
+    const year = params.year || 2026;
+    const spouseLimit = params.wagesOnly ? (year >= 2027 ? 7_500_000 : 5_000_000)
+      : (year >= 2027 ? 3_000_000 : 1_000_000);
+    const spouseEligible = spouseDeduction && (params.spouseIncome || 0) <= spouseLimit;
+    const personalCount = (selfCount || 1) + (spouseEligible ? 1 : 0) + Math.max(0, dependents || 0);
     const personalDeduction = personalCount * 1_500_000;
 
     // 3) 특별소득공제 (보험료 + 주택자금)
     const specialDeduction = (insurance || 0) + (housing || 0);
 
     // 4) 기타 소득공제
-    const otherDeduction = 0;
+    const otherDeduction = year >= 2027 && params.youth && annualPay <= 75_000_000
+      ? Math.min(2_000_000, Math.floor((params.isa || 0) / 10)) : 0;
 
     // 총 소득공제
     const totalDeduction = personalDeduction + specialDeduction + otherDeduction;
@@ -84,7 +89,7 @@ const CalcEmployment = (() => {
     else if (annualPay <= 70_000_000) earnedTaxCredit = Math.min(earnedTaxCredit, 660_000);
     else earnedTaxCredit = Math.min(earnedTaxCredit, 500_000);
 
-    // 자녀세액공제 (7세 이상 자녀, 2026년 개정)
+    // 자녀세액공제 (공제 대상 자녀, 2026년 개정)
     let childCredit = 0;
     if (childCount === 1) childCredit = 250_000;
     else if (childCount === 2) childCredit = 550_000;
@@ -106,7 +111,13 @@ const CalcEmployment = (() => {
       else donationCredit = 1_500_000 + Math.floor((donation - 10_000_000) * 0.30);
     }
 
-    const totalCredit = earnedTaxCredit + childCredit + medicalCredit + educationCredit + donationCredit;
+    const rentCredit = params.rent ? CalcRentCredit.calculate({
+      year, youth: params.youth, annualSalary: annualPay, monthlyRent: params.rent, months: 1,
+    }).taxCredit : 0;
+    const pensionCredit = (params.pensionAmount || params.irpAmount) ? CalcPensionSaving.calculate({
+      ...params, year, annualSalary: annualPay,
+    }).nationalCredit : 0;
+    const totalCredit = rentCredit + pensionCredit + earnedTaxCredit + childCredit + medicalCredit + educationCredit + donationCredit;
     const determinedTax = Math.max(0, calcTax - totalCredit);
 
     // 지방소득세 10%
@@ -119,7 +130,7 @@ const CalcEmployment = (() => {
 
     return {
       annualPay, earnedDeduction, earnedIncome,
-      personalDeduction, personalCount,
+      year, spouseEligible, rentCredit, pensionCredit, otherDeduction, personalDeduction, personalCount,
       specialDeduction, totalDeduction, taxBase,
       calcTax,
       earnedTaxCredit, childCredit, medicalCredit, educationCredit, donationCredit,
@@ -142,7 +153,10 @@ const CalcEmployment = (() => {
     const r = result;
 
     container.innerHTML = `
-      <div class="breakdown-title">근로소득세 계산 결과</div>
+      <div class="breakdown-title">${r.year}년 근로소득세 추정</div>
+      ${r.params.spouseDeduction && !r.spouseEligible ? '<div class="notice-box">배우자 소득 기준 초과로 기본공제에서 제외했습니다.</div>' : ''}
+      ${r.otherDeduction ? `<div class="breakdown-row"><span class="br-label">청년 ISA 소득공제</span><span class="br-value">${UI.fmtWon(r.otherDeduction)}</span></div>` : ''}
+      ${r.rentCredit || r.pensionCredit ? `<div class="breakdown-row"><span class="br-label">월세 / 연금 세액공제</span><span class="br-value">${UI.fmtWon(r.rentCredit)} / ${UI.fmtWon(r.pensionCredit)}</span></div>` : ''}
       <div class="breakdown-row">
         <span class="br-label">연간 총급여</span>
         <span class="br-value">${UI.fmtWon(r.annualPay)}</span>
@@ -218,6 +232,14 @@ const CalcEmployment = (() => {
       return {
         annualPay:       getVal('emp-annual-pay'),
         selfCount:       1,
+        year: getNum('emp-year'),
+        spouseIncome: getVal('emp-income'),
+        wagesOnly: view.querySelector('#emp-wages').checked,
+        youth: view.querySelector('#emp-youth').checked,
+        pensionAmount: getVal('emp-pension'),
+        irpAmount: getVal('emp-irp'),
+        rent: getVal('emp-rent'),
+        isa: getVal('emp-isa'),
         spouseDeduction: view.querySelector('#emp-spouse')?.checked || false,
         dependents:      getNum('emp-dependents'),
         childCount:      getNum('emp-child-count'),
@@ -235,7 +257,7 @@ const CalcEmployment = (() => {
       renderResult(result, resultContainer);
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => el.addEventListener('change', doCalc));
+    view.querySelectorAll('input, select').forEach(el => el.addEventListener('change', doCalc));
     view.querySelectorAll('input[type="text"], input[type="number"]').forEach(el => el.addEventListener('input', doCalc));
 
     if (btnCopy) {
@@ -243,6 +265,7 @@ const CalcEmployment = (() => {
         const r = calculate(getParams());
         if (!r) return;
         const rows = [
+          { label: '기준 연도', value: `${r.year}년` },
           { label: '연간 총급여', value: UI.fmtWon(r.annualPay) },
           { label: '과세표준',   value: UI.fmtWon(r.taxBase) },
           { label: '결정세액',   value: UI.fmtWon(r.determinedTax) },
@@ -257,6 +280,7 @@ const CalcEmployment = (() => {
     if (btnReset) {
       btnReset.addEventListener('click', () => {
         view.querySelectorAll('input[type="text"], input[type="number"]').forEach(el => el.value = '');
+        view.querySelector('#emp-year').selectedIndex = 0;
         view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
         renderResult(null, resultContainer);
       });

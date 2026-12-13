@@ -1,4 +1,4 @@
-/* ===== 증여세 계산기 (2026년 7월 기준) ===== */
+/* ===== 증여세 계산기 ===== */
 const CalcGift = (() => {
 
   // 상속·증여세 기본세율표 (국세청 현행 안내 기준)
@@ -50,7 +50,9 @@ const CalcGift = (() => {
     let dedKey = donorType;
     if (donorType === 'lineal' && isMinor) dedKey = 'lineal-minor';
     const maxDeduction  = GIFT_DEDUCTIONS[dedKey] ?? 0;
-    const totalGift     = giftAmount + (priorGift || 0);
+    const trustLimit = params.year >= 2027 ? 1_000_000_000 : 500_000_000;
+    const trustExcluded = Math.min(giftAmount, params.trust || 0, Math.max(0, trustLimit - (params.trustUsed || 0)));
+    const totalGift     = giftAmount - trustExcluded + (priorGift || 0);
     const deduction     = Math.min(totalGift, maxDeduction);
 
     // 혼인·출산 공제는 직계존속으로부터 받은 적격 증여에 한해 평생 1억원 한도다.
@@ -65,7 +67,7 @@ const CalcGift = (() => {
     );
     const remainSpecial = Math.max(0, MARRIAGE_BIRTH_DEDUCTION - usedSpecialLifetime);
     const specialDeduction = specialEligible && canUseSpecial
-      ? Math.min(giftAmount, remainSpecial)
+      ? Math.min(giftAmount - trustExcluded, remainSpecial)
       : 0;
     const totalSpecialDeduction = usedSpecialInAggregation + specialDeduction;
 
@@ -84,7 +86,7 @@ const CalcGift = (() => {
     const finalTax       = Math.max(0, giftTax - discountAmount);
 
     return {
-      giftAmount, donorType, deduction, maxDeduction,
+      trustExcluded, giftAmount, donorType, deduction, maxDeduction,
       priorGift: priorGift || 0,
       specialDeduction, usedSpecialLifetime, usedSpecialInAggregation, totalSpecialDeduction,
       totalGift, taxBase, giftTax, discountAmount, finalTax,
@@ -114,6 +116,7 @@ const CalcGift = (() => {
         <span class="br-label">이번 증여가액</span>
         <span class="br-value">${UI.fmtWon(giftAmount)}</span>
       </div>
+      ${result.trustExcluded ? `<div class="breakdown-row"><span class="br-label">장애인 신탁 불산입</span><span class="br-value">- ${UI.fmtWon(result.trustExcluded)}</span></div>` : ''}
       ${priorGift > 0 ? `
       <div class="breakdown-row">
         <span class="br-label">10년 내 기증여액 합산</span>
@@ -176,6 +179,9 @@ const CalcGift = (() => {
     function getParams() {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       return {
+        year: Number(view.querySelector('#gift-year').value),
+        trust: getVal('gift-trust'),
+        trustUsed: getVal('gift-used'),
         giftAmount:     getVal('gift-amount'),
         donorType:      view.querySelector('#gift-donor-type')?.value || 'lineal',
         isMinor:        false,
@@ -213,6 +219,7 @@ const CalcGift = (() => {
     if (btnPrint) btnPrint.addEventListener('click', () => UI.printCalc());
     if (btnReset) {
       btnReset.addEventListener('click', () => {
+        view.querySelector('#gift-year').selectedIndex = 0;
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
         view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
         const reportDisc = view.querySelector('#gift-report-disc');

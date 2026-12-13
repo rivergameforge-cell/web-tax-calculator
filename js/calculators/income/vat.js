@@ -23,16 +23,24 @@ const CalcVat = (() => {
     if (salesAmount === 0 && !(purchaseAmount > 0)) return null;
     if (!['general', 'simplified'].includes(taxType)) return null;
 
+    // 제46조 발행세액공제. 적격 공급대가만 입력하며 환급액을 늘리지 않는다.
+    const year = params.year || 2026;
+    const cap = year <= 2027 ? 10_000_000 : 5_000_000;
+    const gross = taxType === 'general' ? salesAmount + Math.floor(salesAmount / 10) : salesAmount;
+    const qualified = Math.min(gross, params.cardSales || 0);
+    const credit = Math.min(Math.max(0, cap - (params.usedCredit || 0)),
+      Math.floor(qualified * (year <= 2027 ? 13 : 10) / 1000));
     if (taxType === 'general') {
       // 일반과세자
       const outputTax = Math.floor(salesAmount * 0.10);      // 매출세액
       const inputTax  = Math.floor((purchaseAmount || 0) * 0.10); // 매입세액
-      const vatPayable = outputTax - inputTax;
+      const cardCredit = Math.min(credit, Math.max(0, outputTax - inputTax));
+      const vatPayable = outputTax - inputTax - cardCredit;
 
       return {
         taxType, salesAmount,
         purchaseAmount: purchaseAmount || 0,
-        outputTax, inputTax, vatPayable,
+        outputTax, inputTax, vatPayable, cardCredit, year,
         params,
       };
     }
@@ -44,12 +52,13 @@ const CalcVat = (() => {
     const inputTax  = Math.floor((purchaseAmount || 0) * 0.005);
     // 간이과세 납부면제: 연 공급대가 4,800만원 미만
     const isExempt = salesAmount < 48_000_000;
-    const vatPayable = isExempt ? 0 : Math.max(0, outputTax - inputTax);
+    const cardCredit = isExempt ? 0 : Math.min(credit, Math.max(0, outputTax - inputTax));
+    const vatPayable = isExempt ? 0 : Math.max(0, outputTax - inputTax - cardCredit);
 
     return {
       taxType, salesAmount,
       purchaseAmount: purchaseAmount || 0,
-      bvRate, outputTax, inputTax, vatPayable,
+      bvRate, outputTax, inputTax, vatPayable, cardCredit, year,
       isExempt,
       params,
     };
@@ -66,10 +75,11 @@ const CalcVat = (() => {
     }
 
     const r = result;
+    const creditRow = r.cardCredit ? `<div class="breakdown-row"><span class="br-label">발행세액공제</span><span class="br-value">- ${UI.fmtWon(r.cardCredit)}</span></div>` : '';
 
     if (r.taxType === 'general') {
       container.innerHTML = `
-        <div class="breakdown-title">부가가치세 계산 결과 (일반과세자)</div>
+        <div class="breakdown-title">${r.year}년 부가가치세 계산 결과 (일반과세자)</div>
         <div class="breakdown-row">
           <span class="br-label">매출(공급)액</span>
           <span class="br-value">${UI.fmtWon(r.salesAmount)}</span>
@@ -86,6 +96,7 @@ const CalcVat = (() => {
           <span class="br-label">매입세액 (10%)</span>
           <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(r.inputTax)}</span>
         </div>
+        ${creditRow}
         <div class="breakdown-row total">
           <span class="br-label">${r.vatPayable < 0 ? '환급 추정 부가가치세' : '납부할 부가가치세'}</span>
           <span class="br-value">${UI.fmtWon(Math.abs(r.vatPayable))}</span>
@@ -96,7 +107,7 @@ const CalcVat = (() => {
 
     // 간이과세자
     container.innerHTML = `
-      <div class="breakdown-title">부가가치세 계산 결과 (간이과세자)</div>
+      <div class="breakdown-title">${r.year}년 부가가치세 계산 결과 (간이과세자)</div>
       <div class="breakdown-row">
         <span class="br-label">연간 공급대가</span>
         <span class="br-value">${UI.fmtWon(r.salesAmount)}</span>
@@ -121,7 +132,8 @@ const CalcVat = (() => {
           연 공급대가 4,800만원 미만 간이과세자는 부가세 <strong>납부가 면제</strong>됩니다.
         </p>
       </div>` : `
-      <div class="breakdown-row total">
+      ${creditRow}
+        <div class="breakdown-row total">
         <span class="br-label">납부할 부가가치세</span>
         <span class="br-value">${UI.fmtWon(r.vatPayable)}</span>
       </div>`}
@@ -143,6 +155,9 @@ const CalcVat = (() => {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       return {
         taxType:        [...view.querySelectorAll('input[name="vat-tax-type"]')].find(r => r.checked)?.value || 'general',
+        year: Number(view.querySelector('#vat-year').value),
+        cardSales: getVal('vat-card'),
+        usedCredit: getVal('vat-used'),
         salesAmount:    getVal('vat-sales'),
         purchaseAmount: getVal('vat-purchase'),
         industryType:   view.querySelector('#vat-industry')?.value || 'retail',
@@ -172,6 +187,8 @@ const CalcVat = (() => {
         const r = calculate(getParams());
         if (!r) return;
         await UI.copyText(UI.formatResultForCopy('부가가치세 계산', [
+          { label: '기준 연도', value: `${r.year}년` },
+          { label: '발행세액공제', value: UI.fmtWon(r.cardCredit) },
           { label: '과세유형', value: r.taxType === 'general' ? '일반과세자' : '간이과세자' },
           { label: '매출액', value: UI.fmtWon(r.salesAmount) },
           { label: r.vatPayable < 0 ? '환급 추정 부가가치세' : '납부할 부가가치세', value: r.isExempt ? '면제' : UI.fmtWon(Math.abs(r.vatPayable)) },
@@ -183,6 +200,7 @@ const CalcVat = (() => {
     if (btnReset) {
       btnReset.addEventListener('click', () => {
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
+        view.querySelector('#vat-year').selectedIndex = 0;
         const firstType = view.querySelector('input[name="vat-tax-type"][value="general"]');
         if (firstType) firstType.checked = true;
         renderResult(null, resultContainer);

@@ -75,7 +75,7 @@ const NAV_CONFIG = [
       { id: 'income/hourly-wage', label: '시급 계산기', badge: null },
       { id: 'income/daily-worker', label: '일용직 소득세', badge: null },
       // 사업·프리랜서
-      { id: 'income/freelancer', label: '프리랜서 3.3%', badge: '인기' },
+      { id: 'income/freelancer', label: '프리랜서 원천징수', badge: '인기' },
       { id: 'income/business', label: '사업소득세', badge: null },
       { id: 'income/vat', label: '부가가치세', badge: null },
       { id: 'income/corporate', label: '법인세', badge: null },

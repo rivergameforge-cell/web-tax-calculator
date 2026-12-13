@@ -1,4 +1,4 @@
-/* ===== 연금저축·IRP 세액공제 계산기 (2026년 기준) ===== */
+/* ===== 연금저축·IRP 세액공제 계산기 ===== */
 const CalcPensionSaving = (() => {
 
   // 세액공제 한도
@@ -7,58 +7,30 @@ const CalcPensionSaving = (() => {
   const PENSION_LIMIT = 6_000_000;
   const TOTAL_LIMIT   = 9_000_000;
 
-  // 공제율: 총급여 5,500만원 이하 16.5%, 초과 13.2%
-  const HIGH_RATE = 0.165;
-  const LOW_RATE  = 0.132;
-  const SALARY_THRESHOLD = 55_000_000;
-
+  // 소득세법 제59조의3. 2027년 청년 우대는 퇴직연금 납입분에만 적용한다.
   function calculate(params) {
-    const { annualSalary, pensionAmount, irpAmount } = params;
-    if ((!pensionAmount && !irpAmount) || annualSalary <= 0) return null;
-
-    const pension = Math.max(0, pensionAmount || 0);
-    const irp = Math.max(0, irpAmount || 0);
-
-    // 연금저축 공제 대상: 최대 600만원
+    const { annualSalary, pensionAmount = 0, irpAmount = 0, year = 2026, youth, income = 0 } = params;
+    if ((!pensionAmount && !irpAmount) || !(annualSalary > 0)) return null;
+    const pension = Math.max(0, pensionAmount);
+    const irp = Math.max(0, irpAmount);
+    const pensionPercent = (income ? income <= 45_000_000 : annualSalary <= 55_000_000) ? 15 : 12;
+    const irpPercent = youth && year >= 2027 ? 15 : pensionPercent;
     const pensionEligible = Math.min(pension, PENSION_LIMIT);
-
-    // IRP 공제 대상: 연금저축+IRP 합산 900만원 한도에서 연금저축분 차감
     const irpEligible = Math.min(irp, TOTAL_LIMIT - pensionEligible);
-
-    // 합산 공제 대상액
     const totalEligible = pensionEligible + irpEligible;
-
-    // 초과 납입액 (공제 못 받는 금액)
     const pensionExcess = pension - pensionEligible;
     const irpExcess = irp - irpEligible;
-    const totalExcess = pensionExcess + irpExcess;
-
-    // 공제율 결정
-    const rate = annualSalary <= SALARY_THRESHOLD ? HIGH_RATE : LOW_RATE;
-    const rateLabel = annualSalary <= SALARY_THRESHOLD ? '16.5%' : '13.2%';
-
-    // 세액공제 금액
-    const pensionCredit = Math.floor(pensionEligible * rate);
-    const irpCredit = Math.floor(irpEligible * rate);
-    const totalCredit = Math.floor(totalEligible * rate);
-
-    // 월 환산
-    const monthlyCredit = Math.floor(totalCredit / 12);
-
-    // 최대 공제 시뮬레이션
-    const maxTotalEligible = TOTAL_LIMIT;
-    const maxCredit = Math.floor(maxTotalEligible * rate);
-    const remainingRoom = Math.max(0, TOTAL_LIMIT - pension - irp);
-
-    return {
-      annualSalary, pension, irp,
-      pensionEligible, irpEligible, totalEligible,
-      pensionExcess, irpExcess, totalExcess,
-      rate, rateLabel,
-      pensionCredit, irpCredit, totalCredit,
-      monthlyCredit,
-      maxCredit, remainingRoom,
-    };
+    const pensionNational = Math.floor(pensionEligible * pensionPercent / 100);
+    const irpNational = Math.floor(irpEligible * irpPercent / 100);
+    const nationalCredit = pensionNational + irpNational;
+    const pensionCredit = pensionNational + Math.floor(pensionNational / 10);
+    const totalCredit = nationalCredit + Math.floor(nationalCredit / 10);
+    const label = percent => percent === 15 ? '16.5%' : '13.2%';
+    return { year, annualSalary, pension, irp, pensionEligible, irpEligible, totalEligible,
+      pensionExcess, irpExcess, totalExcess: pensionExcess + irpExcess,
+      rateLabel: label(pensionPercent), irpLabel: label(irpPercent), nationalCredit,
+      pensionCredit, irpCredit: totalCredit - pensionCredit, totalCredit, monthlyCredit: Math.floor(totalCredit / 12),
+      maxCredit: TOTAL_LIMIT * irpPercent * 11 / 1000, remainingRoom: TOTAL_LIMIT - totalEligible };
   }
 
   function renderResult(r, container) {
@@ -72,14 +44,14 @@ const CalcPensionSaving = (() => {
     }
 
     container.innerHTML = `
-      <div class="breakdown-title">세액공제 계산 결과</div>
+      <div class="breakdown-title">${r.year}년 세액공제 (지방세 포함)</div>
       <div class="breakdown-row">
         <span class="br-label">총급여 (연봉)</span>
         <span class="br-value">${UI.fmtWon(r.annualSalary)}</span>
       </div>
       <div class="breakdown-row">
-        <span class="br-label">적용 공제율</span>
-        <span class="br-value" style="font-weight:700;color:var(--accent)">${r.rateLabel}</span>
+        <span class="br-label">연금저축 / IRP</span>
+        <span class="br-value" style="font-weight:700;color:var(--accent)">${r.rateLabel} / ${r.irpLabel}</span>
       </div>
 
       <div class="breakdown-row" style="border-top:2px solid var(--border);padding-top:12px;margin-top:8px">
@@ -122,7 +94,7 @@ const CalcPensionSaving = (() => {
         <span class="br-value" style="color:var(--danger)">${UI.fmtWon(r.irpExcess)}</span>
       </div>` : ''}
       <div class="breakdown-row indent">
-        <span class="br-label" style="color:var(--success)">세액공제 (${r.rateLabel})</span>
+        <span class="br-label" style="color:var(--success)">세액공제 (${r.irpLabel})</span>
         <span class="br-value" style="color:var(--success);font-weight:700">${UI.fmtWon(r.irpCredit)}</span>
       </div>
 
@@ -140,7 +112,7 @@ const CalcPensionSaving = (() => {
         <span class="br-value" style="color:var(--text-muted)">${UI.fmtWon(r.remainingRoom)}</span>
       </div>` : ''}
       <div class="breakdown-row">
-        <span class="br-label" style="color:var(--text-muted)">최대 공제 시 (900만원 납입)</span>
+        <span class="br-label" style="color:var(--text-muted)">IRP만 900만 원 납입 시</span>
         <span class="br-value" style="color:var(--text-muted)">${UI.fmtWon(r.maxCredit)}</span>
       </div>
     `;
@@ -156,6 +128,9 @@ const CalcPensionSaving = (() => {
     function getParams() {
       const getVal = id => UI.parseNum(view.querySelector(`#${id}`)?.value || '');
       return {
+        year: Number(view.querySelector('#ps-year').value),
+        income: getVal('ps-income'),
+        youth: view.querySelector('#ps-youth').checked,
         annualSalary: getVal('ps-salary'),
         pensionAmount: getVal('ps-pension'),
         irpAmount: getVal('ps-irp'),
@@ -167,7 +142,7 @@ const CalcPensionSaving = (() => {
       renderResult(result, resultContainer);
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => {
+    view.querySelectorAll('input, select').forEach(el => {
       el.addEventListener('input', doCalc);
       el.addEventListener('change', doCalc);
     });
@@ -176,6 +151,7 @@ const CalcPensionSaving = (() => {
       const r = calculate(getParams());
       if (!r) return;
       const rows = [
+        { label: '기준 연도', value: `${r.year}년` },
         { label: '총급여', value: UI.fmtWon(r.annualSalary) },
         { label: '연금저축 공제', value: UI.fmtWon(r.pensionCredit) },
         { label: 'IRP 공제', value: UI.fmtWon(r.irpCredit) },
@@ -186,6 +162,8 @@ const CalcPensionSaving = (() => {
     });
     view.querySelector('#ps-print')?.addEventListener('click', () => UI.printCalc());
     view.querySelector('#ps-reset')?.addEventListener('click', () => {
+      view.querySelector('#ps-year').selectedIndex = 0;
+      view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
       view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
       renderResult(null, resultContainer);
     });
@@ -193,5 +171,5 @@ const CalcPensionSaving = (() => {
     doCalc();
   }
 
-  return { init };
+  return { init, calculate };
 })();

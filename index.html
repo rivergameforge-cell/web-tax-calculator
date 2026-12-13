@@ -4,7 +4,7 @@
   <script defer src="/js/analytics.js?v=1"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <meta name="description" content="TaxCalc Korea(taxcalc.co.kr) 공식 대한민국 세금계산기. 2026년 최신 세율 기준 취득세, 양도소득세, 재산세, 자동차세, 종합소득세, 상속·증여세, 주식 양도세를 무료 계산하세요.">
+  <meta name="description" content="TaxCalc Korea(taxcalc.co.kr) 공식 대한민국 세금계산기. 2026년 세제개편 국회 의결분 반영. 취득세, 양도소득세, 재산세, 자동차세, 종합소득세, 상속·증여세, 주식 양도세를 무료 계산하세요.">
   <meta name="keywords" content="TaxCalc Korea,taxcalc.co.kr,세금계산기,2026세금계산기,취득세계산기,양도소득세계산기,재산세계산기,종합소득세계산기,자동차세계산기,증여세계산기,상속세계산기,종합부동산세,부동산세금,주식양도세,연말정산,2026년세율">
   <meta name="author" content="TaxCalc Korea - 세금계산기">
   <meta name="application-name" content="TaxCalc Korea">
@@ -49,7 +49,7 @@
     "name": "TaxCalc Korea 세금계산기",
     "alternateName": ["taxcalc.co.kr", "대한민국 세금 계산기", "세금계산기"],
     "url": "https://taxcalc.co.kr/",
-    "description": "부동산, 자동차, 주식, 소득 등 31종 세금을 2026년 최신 세율로 정확하게 계산",
+    "description": "부동산, 자동차, 주식, 소득 등 31종 세금을 귀속연도와 거래 시점에 따라 계산",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
@@ -335,7 +335,7 @@
             <div class="welcome-screen">
               <div class="welcome-icon">₩</div>
               <h1 class="welcome-title">대한민국 세금 계산기 — 2026년 최신 세율</h1>
-              <p class="welcome-desc">부동산, 자동차, 주식, 소득 등 대한민국의 모든 세금을 한 곳에서 정확하게 계산하세요.<br>2026년 최신 세율 기준, 회원가입 없이 무료로 이용할 수 있습니다.</p>
+              <p class="welcome-desc">부동산, 자동차, 주식, 소득 등 대한민국의 모든 세금을 한 곳에서 정확하게 계산하세요.<br>2026년 12월 2일 국회 의결분을 반영했습니다. 개정 대상 계산기에서 적용 연도를 선택하세요.</p>
 
               <!-- 카테고리별 개별 계산기 카드 (JS 렌더링) -->
               <div class="welcome-catalog" id="welcome-catalog"></div>
@@ -367,7 +367,7 @@
                       <li><a href="/income/salary.html">연봉 실수령액 계산기</a></li>
                       <li><a href="/income/comprehensive.html">종합소득세 계산기</a></li>
                       <li><a href="/income/business.html">사업소득세 계산기</a></li>
-                      <li><a href="/income/freelancer.html">프리랜서 3.3% 세금 계산기</a></li>
+                      <li><a href="/income/freelancer.html">프리랜서 3.3%·2.2% 세금 계산기</a></li>
                       <li><a href="/income/retirement.html">퇴직소득세 계산기</a></li>
                       <li><a href="/income/severance.html">퇴직금 계산기</a></li>
                       <li><a href="/income/vat.html">부가가치세 계산기</a></li>
@@ -419,7 +419,7 @@
 
                 <h2>왜 taxcalc.co.kr인가?</h2>
                 <ul class="welcome-points">
-                  <li><strong>2026년 최신 세율 즉시 반영</strong> — 매년 1월·7월 정기 업데이트 + 긴급 개정 시 24시간 내 패치</li>
+                  <li><strong>세법 적용 시기</strong> — 종부세·양도세·월세·연금 등은 조회할 연도를 선택해 비교하세요.</li>
                   <li><strong>실전 예외 규정 자동 적용</strong> — 다주택 중과, 일시적 2주택, 생애최초 감면, 1억 이하 오피스텔 예외 등</li>
                   <li><strong>완전 무료, 회원가입 불필요</strong> — 광고 수익만으로 운영되며 모든 계산기 영구 무료</li>
                   <li><strong>개인정보 비수집</strong> — 모든 계산은 브라우저 내부 처리, 입력값 서버 전송 없음</li>
@@ -813,6 +813,16 @@
                 </div>
                 <div class="card-body">
                   <div class="form-group">
+                    <label class="form-label" for="cg-year">주택 양도연도</label>
+                    <select id="cg-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">단독 소유 주택 한 채를 양도하고 연간 공제 한도를 사용하지 않은 경우입니다. 2026년은 5월 10일 이후 일반 거래 기준입니다. 거주 인정 특례는 자동 판정하지 않습니다.</div>
+                  </div>
+                  <div class="form-group">
                     <label class="form-label" for="cg-sale-price">양도가액 <span class="required">*</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="cg-sale-price" class="input" placeholder="0" inputmode="numeric" data-korean>
@@ -852,7 +862,7 @@
                   <div class="form-group">
                     <label class="form-label" for="cg-resid-years">거주기간 <span style="font-weight:400;color:var(--text-muted)">(년, 고가주택 장특공제)</span></label>
                     <div class="num-input-wrap">
-                      <input type="number" id="cg-resid-years" class="input" placeholder="0" min="0" max="20">
+                      <input type="number" id="cg-resid-years" class="input" placeholder="0" min="0" max="50">
                       <span class="num-input-unit">년</span>
                     </div>
                   </div>
@@ -876,6 +886,17 @@
                       </label>
                     </div>
                   </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="cg-filing"><div><div class="cb-label">2026년 양도분으로 2027년 이후 신고 특례 적용</div><div class="cb-desc">5월 10일 이후 양도하고 2027년 이후 예정·확정신고하는 중과 대상 주택</div></div></label></div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="cg-related"><div><div class="cb-label">특수관계인에게 양도</div></div></label></div>
+                  <div class="form-group">
+                    <label class="form-label" for="cg-move">비수도권 이주 감면 (2027~2028년)</label>
+                    <select id="cg-move" class="select">
+                      <option value="none">해당 없음</option>
+                      <option value="senior">만 60세 이상 · 이주 요건 충족</option>
+                      <option value="buyer">만 60세 미만 · 취득 및 이주 요건 충족</option>
+                    </select>
+                    <div class="form-hint">수도권 1세대 1주택에 총 5년 이상, 양도일 현재 2년 연속 거주하고 6개월 이내 이주 등 요건을 확인한 경우만 선택하세요. 사후 추징·농특세는 제외합니다.</div>
+                  </div>
                   <div class="form-group">
                     <div class="checkbox-group">
                       <label class="checkbox-item">
@@ -888,7 +909,7 @@
                       <label class="checkbox-item">
                         <input type="checkbox" id="cg-adjusted">
                         <div>
-                          <div class="cb-label">조정대상지역</div>
+                          <div class="cb-label">조정대상지역</div><div class="cb-desc">1주택은 취득 시 거주 요건, 다주택은 양도 시 중과 대상인 경우 선택</div>
                         </div>
                       </label>
                     </div>
@@ -924,10 +945,10 @@
               <div class="tip-content">
                 <ul>
                   <li><strong>1세대 1주택 비과세</strong> — 2년 이상 보유(조정지역은 2년 거주) + 매도가 12억 이하 → <span class="tip-highlight">양도세 0원</span></li>
-                  <li><strong>장기보유특별공제</strong> — 1주택은 연 8%(최대 80%), 일반은 연 2%(최대 30%). 오래 보유할수록 유리</li>
+                  <li><strong>장기보유특별공제</strong> — 2028년에는 보유·거주 경과규정과 20억 원 한도, 2029년부터 거주기간 기준과 10억 원 한도를 적용합니다.</li>
                   <li><strong>필요경비 챙기기</strong> — 취득세, 중개수수료, 인테리어비, 소송비 등 증빙 보관하면 양도차익에서 공제</li>
                   <li><strong>연도 쪼개기</strong> — 여러 부동산 양도 시 연도를 나누면 누진세율 부담 감소</li>
-                  <li><strong>배우자 증여 후 양도</strong> — 배우자에게 6억 비과세 증여 후 5년 뒤 매도 시 취득가 상승 효과 (세무사 상담 권장)</li>
+                  <li><strong>배우자 증여 후 양도</strong> — 취득가액 이월과세 여부를 따로 확인하세요.</li>
                 </ul>
               </div>
             </details>
@@ -941,10 +962,19 @@
                   <span>🏠</span>
                   <div>
                     <div class="card-title">종합부동산세 계산</div>
-                    <div class="card-subtitle">공시가격 합산 기준 종부세 (2026년)</div>
+                    <div class="card-subtitle">주택·토지 공시가격 기준 추정</div>
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group">
+                    <label class="form-label" for="comp-year">과세연도 · 6월 1일 기준</label>
+                    <select id="comp-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">개인별 합산액을 입력하세요. 공동명의 특례와 개별 납부는 각각 계산하세요.</div>
+                  </div>
 
                   <!-- 자산 유형 -->
                   <div class="form-group">
@@ -976,6 +1006,11 @@
                     <a href="https://www.realtyprice.kr/notice/gsindividual/search.htm" target="_blank" class="external-help-link" onclick="Ads.markExternalClick()">📋 내 부동산 공시가격 확인하기 →</a>
                   </div>
 
+                  <div class="form-group">
+                    <label class="form-label" for="comp-property">공제할 재산세액 (선택)</label>
+                    <div class="num-input-wrap"><input type="text" id="comp-property" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">고지서상 중복분만 입력하세요. 미입력 시 0원으로 추정하며 세부담 상한은 반영하지 않습니다.</div>
+                  </div>
                   <!-- 주택 전용 옵션 -->
                   <div class="comp-house-only">
                     <div class="section-divider"><span>주택 옵션</span></div>
@@ -1004,12 +1039,36 @@
                           <input type="checkbox" id="comp-one-house">
                           <div>
                             <div class="cb-label">1세대1주택자</div>
-                            <div class="cb-desc">기본공제 12억 적용</div>
+                            <div class="cb-desc">단독명의 또는 1주택 특례를 적용할 때 선택</div>
                           </div>
                         </label>
                       </div>
                     </div>
 
+                    <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="comp-joint"><div><div class="cb-label">부부 공동명의 1주택 · 각자 계산</div><div class="cb-desc">한 사람의 지분 가액만 입력합니다.</div></div></label></div>
+                    <div id="comp-reform" hidden>
+                    <div id="comp-live-kind" hidden>
+                    <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="comp-live"><div><div class="cb-label">과세기준일 거주 요건 충족</div></div></label></div>
+                    </div>
+                    <div id="comp-proportion" hidden>
+                    <div class="form-group">
+                      <label class="form-label" for="comp-live-price">합산액 중 거주주택 공시가격</label>
+                      <div class="num-input-wrap"><input type="text" id="comp-live-price" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                      <div class="form-hint">거주주택이 없으면 0원입니다.</div>
+                    </div>
+                    </div>
+                    <div id="comp-residence" hidden>
+                    <div class="form-group">
+                      <label class="form-label" for="comp-resid">인정 거주기간 (만 연수)</label>
+                      <input type="number" id="comp-resid" class="input" min="0" max="100" placeholder="0">
+                    </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="comp-ratio">공정시장가액비율 가정 (%)</label>
+                      <input type="number" id="comp-ratio" class="input" value="70" min="70" max="100">
+                      <div class="form-hint">법정 하한 70%로 시작합니다. 구체 비율은 시행령에서 정하며 2028년 중과 대상 등은 80% 가정도 비교할 수 있습니다.</div>
+                    </div>
+                    </div>
                     <div class="section-divider"><span>세액공제 (1세대1주택자)</span></div>
 
                     <div class="form-group">
@@ -1059,9 +1118,8 @@
               <summary>💡 종합부동산세 절세 팁</summary>
               <div class="tip-content">
                 <ul>
-                  <li><strong>1세대 1주택자</strong> — 공시가격 <span class="tip-highlight">12억까지 비과세</span> (일반 9억)</li>
-                  <li><strong>고령자·장기보유 세액공제</strong> — 60세 이상 최대 40%, 5년 이상 보유 최대 50%, 합산 최대 80% 공제</li>
-                  <li><strong>부부 공동명의</strong> — 각각 9억씩 총 18억 공제 vs 1주택자 12억+고령자공제 → 비교 필요</li>
+                  <li>2027년부터 1세대 1주택은 14억 원, 그 외 개인은 9억 원 이하까지 과세에서 제외합니다. 기준을 초과하면 거주 여부에 따라 공제액이 달라집니다.</li>
+                  <li>1주택 세액공제는 합계 80% 이내에서 2027년 800만 원, 2028년 600만 원까지입니다. 2027년에는 보유공제와 거주공제 중 유리한 쪽을 적용합니다.</li>
                   <li><strong>임대사업 등록</strong> — 합산배제 혜택으로 종부세 부담 완화 (요건 확인 필수)</li>
                 </ul>
               </div>
@@ -1070,7 +1128,7 @@
               <summary>📋 세율 상세 안내</summary>
               <div class="tip-content" style="padding:0">
 
-                <div style="padding:12px 16px 6px;font-size:12px;font-weight:700;color:var(--text-secondary)">① 주택 종합부동산세율 (2026년)</div>
+                <div style="padding:12px 16px 6px;font-size:12px;font-weight:700;color:var(--text-secondary)">① 주택 종합부동산세율 (2026년)<br>2027년은 6억~12억 원 구간이 1.3%이며, 2주택 이하의 다음 네 구간은 1.5%·2%·2.7%·3.5%입니다. 2028년부터는 2027년 3주택 이상 세율로 통일됩니다.</div>
                 <div style="overflow-x:auto">
                   <table style="width:100%;border-collapse:collapse;font-size:12px;min-width:420px">
                     <thead>
@@ -1135,28 +1193,28 @@
                     <tbody>
                       <tr style="border-top:1px solid var(--border)">
                         <td style="padding:6px 10px;text-align:center;color:var(--text-secondary)" rowspan="3">종합합산<br><span style="font-size:11px">(나대지 등)</span></td>
-                        <td style="padding:6px 10px;text-align:center">1.5억 이하</td>
+                        <td style="padding:6px 10px;text-align:center">15억 이하</td>
                         <td style="padding:6px 10px;text-align:center">1.0%</td>
                       </tr>
                       <tr style="border-top:1px solid var(--border)">
-                        <td style="padding:6px 10px;text-align:center">1.5억 ~ 10억</td>
+                        <td style="padding:6px 10px;text-align:center">15억 ~ 45억</td>
                         <td style="padding:6px 10px;text-align:center">2.0%</td>
                       </tr>
                       <tr style="border-top:1px solid var(--border)">
-                        <td style="padding:6px 10px;text-align:center">10억 초과</td>
+                        <td style="padding:6px 10px;text-align:center">45억 초과</td>
                         <td style="padding:6px 10px;text-align:center">3.0%</td>
                       </tr>
                       <tr style="border-top:1px solid var(--border)">
                         <td style="padding:6px 10px;text-align:center;color:var(--text-secondary)" rowspan="3">별도합산<br><span style="font-size:11px">(상업용 토지 등)</span></td>
-                        <td style="padding:6px 10px;text-align:center">2억 이하</td>
+                        <td style="padding:6px 10px;text-align:center">200억 이하</td>
                         <td style="padding:6px 10px;text-align:center">0.5%</td>
                       </tr>
                       <tr style="border-top:1px solid var(--border)">
-                        <td style="padding:6px 10px;text-align:center">2억 ~ 14억</td>
+                        <td style="padding:6px 10px;text-align:center">200억 ~ 400억</td>
                         <td style="padding:6px 10px;text-align:center">0.6%</td>
                       </tr>
                       <tr style="border-top:1px solid var(--border)">
-                        <td style="padding:6px 10px;text-align:center">14억 초과</td>
+                        <td style="padding:6px 10px;text-align:center">400억 초과</td>
                         <td style="padding:6px 10px;text-align:center">0.7%</td>
                       </tr>
                     </tbody>
@@ -1164,7 +1222,7 @@
                 </div>
 
                 <div style="padding:10px 16px;font-size:11px;color:var(--text-muted);border-top:1px solid var(--border);margin-top:4px">
-                  과세표준 = (공시가격 합산 − 기본공제) × 공정시장가액비율(주택 60%, 토지 100%) ·
+                  과세표준 = (공시가격 합산 − 기본공제) × 공정시장가액비율(2026년 주택 60%, 토지 100%) ·
                   농어촌특별세 20% 추가 · 기본공제: 1주택 12억, 일반 9억, 종합합산 토지 5억, 별도합산 토지 80억 · 2026년 7월 기준
                 </div>
               </div>
@@ -1289,12 +1347,24 @@
                   <span>🏠</span>
                   <div>
                     <div class="card-title">임대소득세 계산</div>
-                    <div class="card-subtitle">주택 임대수입 세금 (2026년)</div>
+                    <div class="card-subtitle">주택 임대수입 세금</div>
                   </div>
                 </div>
                 <div class="card-body">
 
                   <!-- 연간 임대수입 -->
+                  <div class="form-group">
+                    <label class="form-label" for="rental-year">임대소득 귀속연도</label>
+                    <select id="rental-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">2027년부터 소득세법상 비거주자는 1주택 월세 비과세 대상에서 제외됩니다.</div>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="rental-single"><div><div class="cb-label">부부 합산 국내 1주택 · 기준시가 12억 원 이하</div></div></label></div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="rental-abroad"><div><div class="cb-label">소득세법상 비거주자</div><div class="cb-desc">거주자 여부는 임대주택에 실제로 사는지와 별개입니다.</div></div></label></div>
                   <div class="form-group">
                     <label class="form-label" for="rental-income">연간 임대수입금액 <span class="required">*</span> <span style="font-weight:400;color:var(--text-muted)">(월세×12 또는 전세 간주임대료)</span></label>
                     <div class="num-input-wrap">
@@ -1397,12 +1467,20 @@
                   <span>📋</span>
                   <div>
                     <div class="card-title">상속세 계산</div>
-                    <div class="card-subtitle">공제 반영 상속세 추정 (2026년)</div>
+                    <div class="card-subtitle">공제 반영 상속세 추정</div>
                   </div>
                 </div>
                 <div class="card-body">
 
                   <!-- 상속재산 총액 -->
+                  <div class="form-group">
+                    <label class="form-label" for="inh-period">상속 개시 시기</label>
+                    <select id="inh-period" class="select">
+                      <option value="old">2027년 6월 30일까지</option>
+                      <option value="new">2027년 7월 1일부터 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">가업상속공제 적용 시기에만 사용합니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="inh-total-asset">상속재산 총액 <span class="required">*</span></label>
                     <div class="num-input-wrap">
@@ -1465,6 +1543,15 @@
                   <div class="section-divider"><span>기타 공제</span></div>
 
                   <!-- 금융재산 -->
+                  <div class="form-group">
+                    <label class="form-label" for="inh-business">총재산 중 가업상속공제 적격 가액 (선택)</label>
+                    <div class="num-input-wrap"><input type="text" id="inh-business" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">업종·상속인·심사 등 별도 요건을 충족한 재산만 입력하세요. 개정 기준은 20년 이상, 경영연수당 20억 원씩 최대 1천억 원입니다.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="inh-years">피상속인 계속 경영기간 (만 연수)</label>
+                    <input type="number" id="inh-years" class="input" min="0" max="100" placeholder="0">
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="inh-financial">순 금융재산 가액 <span style="font-weight:400;color:var(--text-muted)">(금융재산 20% 공제, 최대 2억)</span></label>
                     <div class="num-input-wrap">
@@ -1558,12 +1645,20 @@
                   <span>🎁</span>
                   <div>
                     <div class="card-title">증여세 계산</div>
-                    <div class="card-subtitle">증여재산공제 반영 증여세 (2026년)</div>
+                    <div class="card-subtitle">증여재산공제 반영 증여세</div>
                   </div>
                 </div>
                 <div class="card-body">
 
                   <!-- 증여가액 -->
+                  <div class="form-group">
+                    <label class="form-label" for="gift-year">증여연도</label>
+                    <select id="gift-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">적격 장애인 신탁의 불산입 한도를 적용합니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="gift-amount">이번 증여가액 <span class="required">*</span></label>
                     <div class="num-input-wrap">
@@ -1618,6 +1713,15 @@
                   </div>
 
                   <!-- 10년 내 기증여액 -->
+                  <div class="form-group">
+                    <label class="form-label" for="gift-trust">이번 증여액 중 적격 장애인 신탁액 (선택)</label>
+                    <div class="num-input-wrap"><input type="text" id="gift-trust" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="gift-used">이전에 적용받은 신탁 불산입액</label>
+                    <div class="num-input-wrap"><input type="text" id="gift-used" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">수증자 기준 누적 한도는 2026년 5억 원, 2027년부터 10억 원입니다. 아래 기증여액에는 불산입분을 제외하세요.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="gift-prior">10년 내 동일인 기증여액 <span style="font-weight:400;color:var(--text-muted)">(동일인으로부터 10년 내 증여 합산)</span></label>
                     <div class="num-input-wrap">
@@ -2079,6 +2183,16 @@
                   <!-- 집 팔 때 입력 -->
                   <div id="tc-sell-panel" style="display:none">
                     <div class="form-group">
+                      <label class="form-label" for="tc-year">주택 양도연도</label>
+                      <select id="tc-year" class="select">
+                        <option value="2026">2026년</option>
+                        <option value="2027">2027년 · 국회 의결</option>
+                        <option value="2028">2028년 · 국회 의결</option>
+                        <option value="2029">2029년 · 국회 의결</option>
+                      </select>
+                      <div class="form-hint">단독 소유 주택 한 채를 양도하고 연간 공제 한도를 사용하지 않은 경우입니다. 2026년은 5월 10일 이후 일반 거래 기준입니다. 거주 인정 특례는 자동 판정하지 않습니다.</div>
+                    </div>
+                    <div class="form-group">
                       <label class="form-label" for="tc-sell-price">매도가격 <span class="required">*</span></label>
                       <div class="num-input-wrap">
                         <input type="text" id="tc-sell-price" class="input" placeholder="0" inputmode="numeric" data-korean>
@@ -2098,7 +2212,7 @@
                         <input type="number" id="tc-sell-years" class="input" value="0" min="0" max="50">
                         <span class="num-input-unit">년</span>
                       </div>
-                      <div class="form-hint">장기보유특별공제 적용 (1주택 연 8%, 일반 연 2%)</div>
+                      <div class="form-hint">거주기간을 별도로 입력하세요.</div>
                     </div>
                     <div class="form-group">
                       <label class="form-label" for="tc-sell-houses">보유 주택 수</label>
@@ -2107,7 +2221,23 @@
                         <option value="2">2주택</option>
                         <option value="3">3주택 이상</option>
                       </select>
-                      <div class="form-hint">1주택 + 2년 보유 + 매도가 12억 이하 → 비과세</div>
+                      <div class="form-hint">1주택을 선택하면 1세대 1주택으로 가정합니다.</div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="tc-resid-years">거주기간 (만 연수)</label>
+                      <input type="number" id="tc-resid-years" class="input" min="0" max="100" placeholder="0">
+                    </div>
+                    <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="tc-adjusted"><div><div class="cb-label">조정대상지역 요건 해당</div><div class="cb-desc">1주택은 취득 시 거주 요건, 다주택은 양도 시 중과 대상으로 계산합니다.</div></div></label></div>
+                    <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="tc-filing"><div><div class="cb-label">2026년 양도분으로 2027년 이후 신고 특례 적용</div><div class="cb-desc">5월 10일 이후 양도하고 2027년 이후 예정·확정신고하는 중과 대상 주택</div></div></label></div>
+                    <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="tc-related"><div><div class="cb-label">특수관계인에게 양도</div></div></label></div>
+                    <div class="form-group">
+                      <label class="form-label" for="tc-move">비수도권 이주 감면 (2027~2028년)</label>
+                      <select id="tc-move" class="select">
+                        <option value="none">해당 없음</option>
+                        <option value="senior">만 60세 이상 · 이주 요건 충족</option>
+                        <option value="buyer">만 60세 미만 · 취득 및 이주 요건 충족</option>
+                      </select>
+                      <div class="form-hint">수도권 1세대 1주택에 총 5년 이상, 양도일 현재 2년 연속 거주하고 6개월 이내 이주 등 요건을 확인한 경우만 선택하세요. 사후 추징·농특세는 제외합니다.</div>
                     </div>
                     <div class="form-group">
                       <label class="form-label" for="tc-sell-expenses">필요경비 (수리비 등)</label>
@@ -2302,6 +2432,16 @@
                 </div>
                 <div class="card-body">
                   <div class="form-group">
+                    <label class="form-label" for="vacq-year">취득연도</label>
+                    <select id="vacq-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">부가세 제외 취득가액 기준입니다. 현행법상 전기차는 2026년, 수소승용차·경차는 2027년까지 감면을 반영합니다.</div>
+                  </div>
+                  <div class="form-group">
                     <label class="form-label">차종</label>
                     <select id="vacq-type" class="select">
                       <option value="passenger">비영업용 승용차 (7%)</option>
@@ -2323,9 +2463,9 @@
                     <label class="form-label">친환경차 감면</label>
                     <select id="vacq-eco" class="select">
                       <option value="none">해당 없음</option>
-                      <option value="hybrid">하이브리드 (최대 140만원)</option>
-                      <option value="electric">전기차 (최대 140만원)</option>
-                      <option value="hydrogen">수소차 (최대 140만원)</option>
+                      <option value="hybrid">하이브리드 (감면 종료)</option>
+                      <option value="electric">전기차 (2026년까지)</option>
+                      <option value="hydrogen">수소승용차 (2027년까지)</option>
                     </select>
                   </div>
                   <div class="calc-action-bar">
@@ -2342,8 +2482,8 @@
                 </div>
                 <div class="notice-box info" style="margin:16px">
                   <strong>취득세율:</strong> 비영업용 승용 7%, 영업용 4%, 경차 4%, 화물 5%<br>
-                  <strong>부가세:</strong> 지방교육세 30%, 농어촌특별세 10% (경차·영업용 면제)<br>
-                  <strong>친환경차:</strong> 하이브리드·전기·수소차 취득세 감면 (2026년 기준)
+                  <strong>부가세:</strong> 자동차 취득세에는 지방교육세·농어촌특별세를 더하지 않습니다.<br>
+                  <strong>친환경차:</strong> 전기차·수소차는 해당 연도 감면 기한 확인
                 </div>
               </div>
             </div>
@@ -2356,7 +2496,7 @@
                 <li><strong>일반 자동차</strong> — 취득가액의 7%</li>
                 <li><strong>경차</strong> — 취득가액의 4% (단, 취득가액 기준 상이)</li>
                 <li><strong>전기차·수소차</strong> — 최대 140만원 감면</li>
-                <li><strong>하이브리드</strong> — 최대 40만원 감면</li>
+                <li><strong>하이브리드</strong> — 취득세 감면 종료</li>
                 <li><strong>신고 기한</strong> — 취득일로부터 60일 이내 관할 시·군·구에 신고·납부</li>
                 <li><strong>취득가액 기준</strong> — 신차는 차량 구매 영수증 금액, 중고차는 시가표준액과 실거래가 중 높은 금액</li>
               </ul>
@@ -2375,6 +2515,16 @@
                 </div>
                 <div class="card-body">
                   <div class="form-group">
+                    <label class="form-label" for="vexcise-year">반출·수입신고 연도</label>
+                    <select id="vexcise-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">감면 후 세금 포함 가격을 입력합니다. 개별소비세 기본세율 5% 기준입니다.</div>
+                  </div>
+                  <div class="form-group">
                     <label class="form-label">차량 구매가격 <span style="font-weight:400;color:var(--text-muted)">(출고가 + 세금 포함)</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="vexcise-price" class="input" inputmode="numeric" placeholder="예: 45,000,000" data-korean>
@@ -2385,9 +2535,9 @@
                     <label class="form-label">친환경차 감면</label>
                     <select id="vexcise-eco" class="select">
                       <option value="none">해당 없음</option>
-                      <option value="hybrid">하이브리드 (최대 100만원)</option>
-                      <option value="electric">전기차 (최대 300만원)</option>
-                      <option value="hydrogen">수소차 (최대 400만원)</option>
+                      <option value="hybrid">하이브리드 (2026년 한도 70만 원)</option>
+                      <option value="electric">전기차</option>
+                      <option value="hydrogen">수소차</option>
                     </select>
                   </div>
                   <div class="calc-action-bar">
@@ -2407,7 +2557,7 @@
                   <strong>개별소비세:</strong> 출고가의 5%<br>
                   <strong>교육세:</strong> 개별소비세의 30%<br>
                   <strong>부가가치세:</strong> (출고가 + 개소세 + 교육세)의 10%<br>
-                  <strong>친환경차:</strong> 전기차 최대 300만원, 수소차 최대 400만원 감면
+                  <strong>친환경차:</strong> 전기차는 2026~2028년 순서로 300만·200만·100만 원, 수소차는 400만·300만·150만 원 한도
                 </div>
               </div>
             </div>
@@ -2420,7 +2570,7 @@
                 <li><strong>개별소비세</strong> — 출고가의 5% (최초 500만원 공제 후)</li>
                 <li><strong>교육세</strong> — 개별소비세의 30%</li>
                 <li><strong>부가가치세</strong> — (출고가 + 개소세 + 교육세) × 10%</li>
-                <li><strong>전기차 감면</strong> — 개소세 300만원 한도 (하이브리드 100만원 한도)</li>
+                <li><strong>전기차 감면</strong> — 2029년부터 현행 일몰에 따라 감면 제외</li>
                 <li><strong>자동 부과</strong> — 차량 구매 시 자동으로 포함되므로 별도 신고 불필요</li>
                 <li><strong>확인 방법</strong> — 차량 견적서의 세금 항목에서 개소세·교육세·부가세 확인 가능</li>
               </ul>
@@ -2440,6 +2590,16 @@
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group">
+                    <label class="form-label" for="vbuy-year">반출·취득연도</label>
+                    <select id="vbuy-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">같은 해 반출·취득을 가정합니다. 신차는 친환경차 감면 후 부가세 포함 가격을 입력하세요. 취득세 감면은 현행 일몰 기준입니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="vbuy-price">차량 가격 <span class="required">*</span> <span style="font-size:11px;font-weight:400;color:var(--text-muted)">신차: 판매가격 (개소세·부가세 포함) / 중고차: 매입가</span></label>
                     <div class="num-input-wrap">
@@ -2472,7 +2632,7 @@
                         <input type="checkbox" id="vbuy-excise-cut">
                         <div>
                           <div class="cb-label">개별소비세 한시 인하 적용 (5% → 3.5%)</div>
-                          <div class="cb-desc">정부 한시 인하 기간 중이면 체크</div>
+                          <div class="cb-desc">2026년 한시 인하 대상 출고분만 선택 (100만 원 한도)</div>
                         </div>
                       </label>
                     </div>
@@ -2514,8 +2674,8 @@
               <div class="tip-content">
                 <ul>
                   <li><strong>경차 선택</strong> — 취득세 4%, 교육세·농특세 면제로 <span class="tip-highlight">등록비용 대폭 절감</span></li>
-                  <li><strong>전기차·수소차</strong> — 개소세 최대 300~400만원 + 취득세 최대 140만원 감면</li>
-                  <li><strong>하이브리드</strong> — 개소세 최대 100만원 + 취득세 최대 140만원 감면</li>
+                  <li><strong>전기차·수소차</strong> — 개소세 감면은 2028년까지 단계적으로 축소합니다.</li>
+                  <li><strong>하이브리드</strong> — 개소세는 2026년 최대 70만 원, 2027년부터 감면 종료</li>
                   <li><strong>개소세 인하 시기</strong> — 정부 한시 인하(5%→3.5%) 기간에 구매하면 추가 절감</li>
                   <li><strong>중고차</strong> — 개소세·부가세 없이 취득세만 부과. 실질 등록비 부담 적음</li>
                 </ul>
@@ -2761,7 +2921,7 @@
                     </div>
                   </div>
                   <div class="form-group">
-                    <label class="form-label" for="sal-child">20세 이하 자녀 수</label>
+                    <label class="form-label" for="sal-child">세액공제 대상 자녀·손자녀 수 (2026년은 2016년생까지)</label>
                     <div class="num-input-wrap">
                       <input type="number" id="sal-child" class="input" value="0" min="0" max="10">
                       <span class="num-input-unit">명</span>
@@ -2813,10 +2973,20 @@
                   <span>💼</span>
                   <div>
                     <div class="card-title">근로소득세·연말정산</div>
-                    <div class="card-subtitle">예상 환급/추가납부 계산 (2026년)</div>
+                    <div class="card-subtitle">근로소득만 있는 경우의 예상 환급·추가납부</div>
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group">
+                    <label class="form-label" for="emp-year">급여 귀속연도</label>
+                    <select id="emp-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="emp-youth"><div><div class="cb-label">2027년부터 청년 우대 요건 충족</div><div class="cb-desc">시행령상 대상에 해당할 때만 선택합니다. 2026년에는 적용되지 않습니다.</div></div></label></div>
                   <div class="form-group">
                     <label class="form-label" for="emp-annual-pay">연간 총급여 <span class="required">*</span> <span style="font-size:11px;font-weight:400;color:var(--text-muted)">비과세 소득 제외 (식대·자가운전보조금 등)</span></label>
                     <div class="num-input-wrap">
@@ -2833,11 +3003,17 @@
                         <input type="checkbox" id="emp-spouse">
                         <div>
                           <div class="cb-label">배우자 공제</div>
-                          <div class="cb-desc">연소득 100만원 이하 배우자</div>
+                          <div class="cb-desc">배우자·부양가족의 소득금액은 2026년 100만 원, 2027년부터 300만 원 이하입니다. 근로소득만 있으면 총급여 500만 원에서 750만 원으로 확대됩니다.</div>
                         </div>
                       </label>
                     </div>
                   </div>
+                  <div class="form-group">
+                    <label class="form-label" for="emp-income">배우자 연간 소득금액</label>
+                    <div class="num-input-wrap"><input type="text" id="emp-income" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">배우자 공제 선택 시 적용합니다. 미입력은 0원으로 봅니다.</div>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="emp-wages"><div><div class="cb-label">배우자는 근로소득만 있어 총급여를 입력함</div></div></label></div>
                   <div class="form-group">
                     <label class="form-label" for="emp-dependents">부양가족 수</label>
                     <div class="num-input-wrap">
@@ -2846,7 +3022,7 @@
                     </div>
                   </div>
                   <div class="form-group">
-                    <label class="form-label" for="emp-child-count">7세 이상 자녀 수 <span style="font-weight:400;color:var(--text-muted)">(자녀세액공제)</span></label>
+                    <label class="form-label" for="emp-child-count">공제 대상 자녀·손자녀 수 (2026~2029년은 2016년생까지) <span style="font-weight:400;color:var(--text-muted)">(자녀세액공제)</span></label>
                     <div class="num-input-wrap">
                       <input type="number" id="emp-child-count" class="input" placeholder="0" min="0" max="10">
                       <span class="num-input-unit">명</span>
@@ -2863,7 +3039,12 @@
                     </div>
                   </div>
                   <div class="form-group">
-                    <label class="form-label" for="emp-housing">주택자금 (월세·청약저축 등)</label>
+                    <label class="form-label" for="emp-isa">청년형 생산적금융 ISA 적격 납입액</label>
+                    <div class="num-input-wrap"><input type="text" id="emp-isa" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">2027년부터 가입·공제 요건을 충족한 청년 근로자만 입력하세요. 납입액의 10%, 연 200만 원 한도입니다.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="emp-housing">주택자금 소득공제액 (월세 제외)</label>
                     <div class="num-input-wrap">
                       <input type="text" id="emp-housing" class="input" placeholder="0" inputmode="numeric">
                       <span class="num-input-unit">원</span>
@@ -2872,6 +3053,19 @@
 
                   <div class="section-divider"><span>세액공제 (연간 지출액)</span></div>
 
+                  <div class="form-group">
+                    <label class="form-label" for="emp-rent">공제 요건을 충족한 연간 월세</label>
+                    <div class="num-input-wrap"><input type="text" id="emp-rent" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">근로소득만 있는 무주택 근로자를 가정합니다. 현금영수증 소득공제와 중복하지 마세요.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="emp-pension">연금저축 본인 납입액</label>
+                    <div class="num-input-wrap"><input type="text" id="emp-pension" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="emp-irp">IRP 본인 납입액</label>
+                    <div class="num-input-wrap"><input type="text" id="emp-irp" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="emp-medical">의료비 지출</label>
                     <div class="num-input-wrap">
@@ -2930,7 +3124,7 @@
                 <ul>
                   <li><strong>연금저축·IRP</strong> — 연간 최대 900만원 납입 시 <span class="tip-highlight">세액공제 최대 148.5만원</span> (총급여 5,500만원 이하 16.5%)</li>
                   <li><strong>신용카드 vs 체크카드</strong> — 총급여 25% 초과분부터 공제. 체크카드·현금영수증(30%)이 신용카드(15%)보다 공제율 2배</li>
-                  <li><strong>월세 세액공제</strong> — 무주택 근로자, 총급여 8천만원 이하 → 월세의 15~17% 세액공제 (연 월세 1,000만원 한도)</li>
+                  <li><strong>월세 세액공제</strong> — 무주택 근로자, 총급여 8천만원 이하 → 월세의 15~17% 세액공제 (2026년 1천만 원, 2027년부터 1,400만 원 한도)</li>
                   <li><strong>의료비·교육비</strong> — 본인 의료비는 한도 없이 공제. 대학원 교육비도 본인분 전액 공제</li>
                   <li><strong>기부금</strong> — 종교단체 소득 10%, 지정기부금 소득 30% 한도. 이월 가능(10년)</li>
                 </ul>
@@ -3258,16 +3452,44 @@
                   <span>🏢</span>
                   <div>
                     <div class="card-title">법인세 계산</div>
-                    <div class="card-subtitle">법인 과세소득에 대한 세금 계산 (2026년)</div>
+                    <div class="card-subtitle">일반 법인세율 및 지방우대 공제 비교</div>
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group">
+                    <label class="form-label" for="corp-year">사업연도 개시연도</label>
+                    <select id="corp-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">일반 법인세율을 적용합니다. 최저한세·이월공제·농특세는 별도입니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="corp-income">과세표준 <span class="required">*</span> <span style="font-weight:400;color:var(--text-muted)">(소득 - 이월결손금 - 비과세 - 소득공제)</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="corp-income" class="input" placeholder="0" inputmode="numeric" data-korean>
                       <span class="num-input-unit">원</span>
                     </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="corp-region">R&D·투자 공제 적용 권역</label>
+                    <select id="corp-region" class="select">
+                      <option value="10">1권역 · 1배</option>
+                      <option value="11">2권역 · 1.1배</option>
+                      <option value="13">3권역 · 1.3배</option>
+                      <option value="15">4권역 · 1.5배</option>
+                    </select>
+                    <div class="form-hint">2027년부터 지방우대 대상 기본공제액에만 계수를 적용합니다.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="corp-base">지방우대 대상 기본공제액 (우대 전)</label>
+                    <div class="num-input-wrap"><input type="text" id="corp-base" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">지출액 대신 요건과 한도를 확인한 세액공제액을 입력하세요.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="corp-extra">그 밖의 적용 가능 세액공제액</label>
+                    <div class="num-input-wrap"><input type="text" id="corp-extra" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">추가공제 및 국내생산 등 개별 요건과 한도를 확인한 금액만 입력하세요.</div>
                   </div>
                   <div class="form-group">
                     <div class="checkbox-group">
@@ -3295,7 +3517,7 @@
                   </div>
                 </div>
                 <div class="notice-box info" style="margin:16px">
-                  법인세 신고·납부 기한: 사업연도 종료일 후 <strong>3개월 이내</strong>. 지방소득세는 법인세의 10%가 추가됩니다.
+                  법인세 신고·납부 기한: 사업연도 종료일 후 <strong>3개월 이내</strong>. 법인지방소득세는 세액공제 전 과세표준을 기준으로 계산합니다.
                 </div>
               </div>
             </div>
@@ -3304,8 +3526,8 @@
               <div class="tip-content">
                 <ul>
                   <li><strong>중소기업 특별세액감면</strong> — 업종별 <span class="tip-highlight">5~30% 세액감면</span> (수도권 외 제조업 최대 30%)</li>
-                  <li><strong>연구·인력개발비 세액공제</strong> — 중소기업 25%, 일반기업 증가분의 40~50% 공제</li>
-                  <li><strong>고용증대 세액공제</strong> — 청년 정규직 1인당 연 1,100만원(수도권 외), 중소기업 우대</li>
+                  <li><strong>연구·인력개발비 세액공제</strong> — 적격 비용과 기업 규모를 확인하세요.</li>
+                  <li><strong>고용증대 세액공제</strong> — 기업 규모·소재지·고용 조건에 따라 달라집니다.</li>
                   <li><strong>투자세액공제</strong> — 시설투자 금액의 1~12% 세액공제 (통합투자세액공제)</li>
                   <li><strong>이월결손금</strong> — 발생 연도별 이월 기간과 한도 확인 필요. 과세표준을 직접 입력하며 결손금은 자동 차감하지 않습니다.</li>
                 </ul>
@@ -3399,7 +3621,17 @@
                 </div>
                 <div class="card-body">
                   <div class="form-group">
-                    <label class="form-label" for="ps-salary">총급여 (연봉) <span class="required">*</span> <span style="font-size:11px;font-weight:400;color:var(--text-muted)">5,500만원 이하 16.5% / 초과 13.2%</span></label>
+                    <label class="form-label" for="ps-year">연금 납입연도</label>
+                    <select id="ps-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="ps-youth"><div><div class="cb-label">2027년부터 청년 우대 요건 충족</div><div class="cb-desc">시행령상 대상에 해당할 때만 선택합니다. 2026년에는 적용되지 않습니다.</div></div></label></div>
+                  <div class="form-group">
+                    <label class="form-label" for="ps-salary">총급여 (연봉) <span class="required">*</span> <span style="font-size:11px;font-weight:400;color:var(--text-muted)">근로소득만 있는 경우 일반 공제율 16.5% 또는 13.2%</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="ps-salary" class="input" placeholder="0" inputmode="numeric" data-korean>
                       <span class="num-input-unit">원</span>
@@ -3408,6 +3640,11 @@
 
                   <div class="section-divider"><span>연간 납입액</span></div>
 
+                  <div class="form-group">
+                    <label class="form-label" for="ps-income">종합소득금액 (근로 외 소득이 있다면 입력)</label>
+                    <div class="num-input-wrap"><input type="text" id="ps-income" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">2027년부터 청년은 IRP에만 소득 무관 16.5%를 적용합니다. 합산 한도 초과 시 연금저축부터 반영합니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="ps-pension">연금저축 납입액 (연간) <span style="font-weight:400;color:var(--text-muted)">(한도 600만원)</span></label>
                     <div class="num-input-wrap">
@@ -3444,8 +3681,8 @@
               <div class="tip-content">
                 <ul>
                   <li><strong>최대 공제 전략</strong> — 연금저축 600만원 + IRP 300만원 = <span class="tip-highlight">900만원 납입이 최적</span></li>
-                  <li><strong>연봉 5,500만원 이하</strong> — 공제율 16.5%로 최대 <span class="tip-highlight">148.5만원 환급</span></li>
-                  <li><strong>연봉 5,500만원 초과</strong> — 공제율 13.2%로 최대 118.8만원 환급</li>
+                  <li><strong>연봉 5,500만원 이하</strong> — 공제율 16.5%로 최대 <span class="tip-highlight">148.5만 원 공제</span></li>
+                  <li><strong>연봉 5,500만원 초과</strong> — 일반 공제율 13.2%, 2027년부터 청년 IRP는 16.5% 공제</li>
                   <li><strong>12월 막판 납입</strong> — 연말정산 전 12월에 몰아서 납입해도 해당 연도 공제 가능</li>
                   <li><strong>55세 이후 수령</strong> — 연금으로 수령 시 3.3~5.5% 저율 과세 (일시금은 16.5%)</li>
                   <li><strong>중도 인출 주의</strong> — 세액공제 받은 금액 인출 시 16.5% 기타소득세 부과</li>
@@ -3461,11 +3698,25 @@
                 <div class="card-header">
                   <span>📝</span>
                   <div>
-                    <div class="card-title">프리랜서 3.3% 세금 계산</div>
+                    <div class="card-title">프리랜서 3.3%·2.2% 세금 계산</div>
                     <div class="card-subtitle">원천징수 vs 종합소득세 비교</div>
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group">
+                    <label class="form-label" for="fl-year">지급연도</label>
+                    <select id="fl-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">일반 인적용역 기준입니다. 외국인 직업운동가 등 별도 세율 대상은 제외합니다.</div>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="fl-exception"><div><div class="cb-label">연말정산 대상 인적용역 (3.3% 유지)</div></div></label></div>
+                  <div class="form-group">
+                    <label class="form-label" for="fl-paid">실제 납부한 연간 국민연금 (선택)</label>
+                    <div class="num-input-wrap"><input type="text" id="fl-paid" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">미입력 시 소득과 월 상한 659만 원, 2026년 9.5%·2027년 10%를 적용한 단순 추정입니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="fl-revenue">연간 수입금액 <span class="required">*</span> <span style="font-weight:400;color:var(--text-muted)">(원천징수 전 금액)</span></label>
                     <div class="num-input-wrap">
@@ -3483,7 +3734,7 @@
                       <option value="education">교육/강의 (72.4%)</option>
                       <option value="custom">직접 입력</option>
                     </select>
-                    <div class="form-hint">단순경비율 기준 (수입 2,400만원 이하 적용)</div>
+                    <div class="form-hint">업종별 예시 경비율입니다. 적용 가능 여부와 실제 경비율은 따로 확인하세요.</div>
                   </div>
                   <div class="form-group" id="fl-custom-rate-group" style="display:none">
                     <label class="form-label" for="fl-custom-rate">경비율 (%)</label>
@@ -3613,6 +3864,16 @@
                 </div>
                 <div class="card-body">
                   <div class="form-group">
+                    <label class="form-label" for="rc-year">월세 지급연도</label>
+                    <select id="rc-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                      <option value="2029">2029년 · 국회 의결</option>
+                    </select>
+                  </div>
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="rc-youth"><div><div class="cb-label">2027년부터 청년 우대 요건 충족</div><div class="cb-desc">시행령상 대상에 해당할 때만 선택합니다. 2026년에는 적용되지 않습니다.</div></div></label></div>
+                  <div class="form-group">
                     <label class="form-label" for="rc-salary">총급여 (연봉) <span class="required">*</span> <span style="font-size:11px;font-weight:400;color:var(--text-muted)">5,500만 이하 17% / 8,000만 이하 15% / 초과 불가</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="rc-salary" class="input" inputmode="numeric" placeholder="0" data-korean>
@@ -3620,6 +3881,11 @@
                     </div>
                   </div>
                   <div class="section-divider"><span>월세 납입</span></div>
+                  <div class="form-group">
+                    <label class="form-label" for="rc-income">종합소득금액 (근로 외 소득이 있다면 입력)</label>
+                    <div class="num-input-wrap"><input type="text" id="rc-income" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">총급여 8천만 원·종합소득금액 7천만 원 이하가 대상입니다. 청년 17%는 2027~2029년 지급분에 적용됩니다.</div>
+                  </div>
                   <div class="form-group">
                     <label class="form-label" for="rc-rent">월 임대료 <span class="required">*</span></label>
                     <div class="num-input-wrap">
@@ -3654,7 +3920,7 @@
               <summary class="tip-header">💡 월세 공제 팁</summary>
               <div class="tip-content">
                 <ul class="tip-list">
-                  <li><span class="tip-highlight">현금영수증 발급</span>을 받으면 월세 세액공제와 별도로 소득공제도 가능합니다.</li>
+                  <li><span class="tip-highlight">현금영수증 발급</span>을 받아도 동일한 월세에 세액공제와 소득공제를 중복 적용할 수 없습니다.</li>
                   <li>세액공제를 못 받는 경우 <span class="tip-highlight">월세 현금영수증</span>(소득공제 30%)을 대안으로 활용하세요.</li>
                   <li><span class="tip-highlight">전입신고</span>와 <span class="tip-highlight">임대차계약서</span>가 반드시 필요합니다.</li>
                   <li>총급여 8,000만원 초과 시에도 <span class="tip-highlight">현금영수증</span>으로 소득공제는 가능합니다.</li>
@@ -3672,10 +3938,11 @@
                   <span>💰</span>
                   <div>
                     <div class="card-title">이자·배당소득세 계산</div>
-                    <div class="card-subtitle">금융소득종합과세 판단 (2026년)</div>
+                    <div class="card-subtitle">금융소득종합과세 판단</div>
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="intdiv-isa"><div><div class="cb-label">2027년 이후 생산적금융 ISA 적격 비과세분만 계산</div><div class="cb-desc">일반 ISA·일반계좌와 섞지 말고 비과세 요건을 충족한 국내 투자 수익만 입력하세요.</div></div></label></div>
                   <div class="form-group">
                     <label class="form-label" for="intdiv-interest">연간 이자소득 <span style="font-weight:400;color:var(--text-muted)">(예금·적금, 채권 이자 등)</span></label>
                     <div class="num-input-wrap">
@@ -3722,7 +3989,7 @@
                 <ul>
                   <li><strong>2,000만원 관리</strong> — 금융소득 합계를 <span class="tip-highlight">2,000만원 이하로 유지</span>하면 14% 분리과세로 종결</li>
                   <li><strong>가족 분산</strong> — 배우자·자녀 명의로 예금·펀드를 분산하면 각각 2,000만원 기준 적용</li>
-                  <li><strong>ISA 계좌</strong> — 비과세 한도(일반 200만원, 서민 400만원) + 초과분 9.9% 분리과세</li>
+                  <li><strong>일반 ISA 계좌</strong> — 비과세 한도(일반 200만원, 서민 400만원) + 초과분 9.9% 분리과세</li>
                   <li><strong>배당 시기 조정</strong> — 배당일 직전 매도→배당 후 재매수로 배당소득 회피 가능 (주가 변동 리스크 있음)</li>
                 </ul>
               </div>
@@ -3806,7 +4073,7 @@
                   <span>💼</span>
                   <div>
                     <div class="card-title">부가가치세 계산</div>
-                    <div class="card-subtitle">일반/간이과세자 부가세 (2026년)</div>
+                    <div class="card-subtitle">일반·간이과세자 부가세 및 발행공제</div>
                   </div>
                 </div>
                 <div class="card-body">
@@ -3825,6 +4092,15 @@
                   </div>
 
                   <div class="form-group">
+                    <label class="form-label" for="vat-year">공급연도</label>
+                    <select id="vat-year" class="select">
+                      <option value="2026">2026년</option>
+                      <option value="2027">2027년 · 국회 의결</option>
+                      <option value="2028">2028년 · 국회 의결</option>
+                    </select>
+                    <div class="form-hint">적격 카드·현금영수증 발행분은 2027년까지 1.3%·연 1천만 원, 2028년은 1%·연 500만 원 한도입니다.</div>
+                  </div>
+                  <div class="form-group">
                     <label class="form-label" for="vat-sales">매출(공급)액 <span class="required">*</span> <span style="font-weight:400;color:var(--text-muted)">(부가세 제외 공급가액)</span></label>
                     <div class="num-input-wrap">
                       <input type="text" id="vat-sales" class="input" placeholder="0" inputmode="numeric" data-korean>
@@ -3841,6 +4117,15 @@
                   </div>
 
                   <!-- 간이과세 전용 -->
+                  <div class="form-group">
+                    <label class="form-label" for="vat-card">매출 중 발행공제 대상 결제액 (부가세 포함)</label>
+                    <div class="num-input-wrap"><input type="text" id="vat-card" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                    <div class="form-hint">해당 업종의 적격 개인사업자만 입력하세요. 법인과 직전 연도 해당 사업장 공급가액 10억 원 초과자는 제외합니다.</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="vat-used">올해 이미 받은 발행세액공제</label>
+                    <div class="num-input-wrap"><input type="text" id="vat-used" class="input" inputmode="numeric" placeholder="0"><span class="num-input-unit">원</span></div>
+                  </div>
                   <div id="vat-simplified-section" style="display:none">
                     <div class="form-group">
                       <label class="form-label" for="vat-industry">업종 (부가가치율)</label>
@@ -4467,6 +4752,7 @@
                   </div>
                 </div>
                 <div class="card-body">
+                  <div class="form-group"><label class="checkbox-item"><input type="checkbox" id="sdiv-isa"><div><div class="cb-label">2027년 이후 생산적금융 ISA 적격 비과세분만 계산</div><div class="cb-desc">일반 ISA·일반계좌와 섞지 말고 비과세 요건을 충족한 국내 투자 수익만 입력하세요.</div></div></label></div>
                   <div class="form-group">
                     <label class="form-label">배당 출처</label>
                     <div class="radio-group">
@@ -4527,7 +4813,7 @@
                 <li><strong>종합과세</strong> — 2,000만원 초과: 다른 소득과 합산하여 6~45% 누진세율 적용</li>
                 <li><strong>Gross-up 제도</strong> — 국내 법인 배당: 배당액의 11% 가산 후 세액공제 (이중과세 조정)</li>
                 <li><strong>해외 배당</strong> — 외국납부세액공제로 이중과세 방지 (현지 원천징수세 공제)</li>
-                <li><strong>절세 계좌</strong> — ISA 계좌(연 200만원 비과세), 연금계좌 활용 시 세금 절감 가능</li>
+                <li><strong>절세 계좌</strong> — 일반 ISA 계좌(일반형 순이익 200만 원 비과세), 연금계좌 활용 시 세금 절감 가능</li>
               </ul>
             </div>
           </details>
@@ -5595,7 +5881,7 @@
           <li><a href="/income/rent-credit.html">월세 세액공제</a></li>
           <li><a href="/income/hourly-wage.html">시급 계산기</a></li>
           <li><a href="/income/daily-worker.html">일용직 소득세</a></li>
-          <li><a href="/income/freelancer.html">프리랜서 3.3%</a></li>
+          <li><a href="/income/freelancer.html">프리랜서 원천징수</a></li>
           <li><a href="/income/business.html">사업소득세</a></li>
           <li><a href="/income/vat.html">부가가치세</a></li>
           <li><a href="/income/corporate.html">법인세</a></li>
@@ -5659,32 +5945,32 @@
 <script src="js/calculators/real-estate/acquisition.js?v=7"></script>
 <script src="js/calculators/real-estate/officetel-acquisition.js?v=1"></script>
 <script src="js/calculators/real-estate/commission.js?v=5"></script>
-<script src="js/calculators/real-estate/capital-gains.js?v=5"></script>
-<script src="js/calculators/real-estate/comprehensive.js?v=4"></script>
+<script src="js/calculators/real-estate/capital-gains.js?v=6"></script>
+<script src="js/calculators/real-estate/comprehensive.js?v=5"></script>
 <script src="js/calculators/real-estate/property-tax.js?v=3"></script>
-<script src="js/calculators/real-estate/rental-income.js?v=1"></script>
-<script src="js/calculators/inherit/inheritance.js?v=5"></script>
-<script src="js/calculators/inherit/gift.js?v=6"></script>
+<script src="js/calculators/real-estate/rental-income.js?v=2"></script>
+<script src="js/calculators/inherit/inheritance.js?v=6"></script>
+<script src="js/calculators/inherit/gift.js?v=7"></script>
 <script src="js/calculators/real-estate/stamp.js?v=2"></script>
 <script src="js/calculators/real-estate/registration.js?v=1"></script>
-<script src="js/calculators/real-estate/total-cost.js?v=5"></script>
-<script src="js/calculators/vehicle/buying.js?v=4"></script>
+<script src="js/calculators/real-estate/total-cost.js?v=6"></script>
+<script src="js/calculators/vehicle/buying.js?v=5"></script>
 <script src="js/calculators/vehicle/installment.js?v=1"></script>
 <script src="js/calculators/vehicle/overdue.js?v=4"></script>
 <script src="js/calculators/income/salary.js?v=5"></script>
-<script src="js/calculators/income/employment.js?v=3"></script>
+<script src="js/calculators/income/employment.js?v=4"></script>
 <script src="js/calculators/income/business.js?v=1"></script>
 <script src="js/calculators/income/comprehensive.js?v=1"></script>
 <script src="js/calculators/income/penalty.js?v=1"></script>
-<script src="js/calculators/income/corporate.js?v=2"></script>
+<script src="js/calculators/income/corporate.js?v=3"></script>
 <script src="js/calculators/income/insurance.js?v=5"></script>
-<script src="js/calculators/income/pension-saving.js?v=1"></script>
-<script src="js/calculators/income/freelancer.js?v=4"></script>
+<script src="js/calculators/income/pension-saving.js?v=2"></script>
+<script src="js/calculators/income/freelancer.js?v=5"></script>
 <script src="js/calculators/income/severance.js?v=1"></script>
-<script src="js/calculators/income/rent-credit.js?v=1"></script>
-<script src="js/calculators/income/interest-dividend.js?v=1"></script>
+<script src="js/calculators/income/rent-credit.js?v=2"></script>
+<script src="js/calculators/income/interest-dividend.js?v=2"></script>
 <script src="js/calculators/income/retirement.js?v=1"></script>
-<script src="js/calculators/income/vat.js?v=3"></script>
+<script src="js/calculators/income/vat.js?v=4"></script>
 <script src="js/calculators/income/customs.js?v=1"></script>
 <script src="js/calculators/income/hourly-wage.js?v=2"></script>
 <script src="js/calculators/income/daily-worker.js?v=2"></script>
@@ -5693,13 +5979,13 @@
 <script src="js/calculators/stocks/foreign.js?v=4"></script>
 <script src="js/calculators/stocks/transaction.js?v=5"></script>
 <script src="js/calculators/vehicle/vehicle-tax.js?v=3"></script>
-<script src="js/calculators/vehicle/acquisition.js?v=4"></script>
-<script src="js/calculators/vehicle/excise.js?v=4"></script>
+<script src="js/calculators/vehicle/acquisition.js?v=5"></script>
+<script src="js/calculators/vehicle/excise.js?v=5"></script>
 <script src="js/calculators/stocks/domestic.js?v=3"></script>
-<script src="js/calculators/stocks/dividend.js?v=2"></script>
+<script src="js/calculators/stocks/dividend.js?v=3"></script>
 <script src="js/calculators/other/resident.js?v=4"></script>
 <script src="js/calculators/other/no-son-day.js?v=2"></script>
-<script src="js/app.js?v=24"></script>
+<script src="js/app.js?v=25"></script>
 
 <script>
   // Initialize calculators after DOM ready

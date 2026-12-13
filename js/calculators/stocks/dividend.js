@@ -1,4 +1,4 @@
-/* ===== 배당소득세 계산기 (2026년 7월 기준) ===== */
+/* ===== 배당소득세 계산기 ===== */
 const CalcStockDividend = (() => {
 
   const WITHHOLDING_RATE = 0.14;       // 원천징수세율 14%
@@ -41,6 +41,9 @@ const CalcStockDividend = (() => {
     if (!dividendAmount || dividendAmount <= 0) return null;
 
     const isDomestic = source === 'domestic';
+    if (params.isa && isDomestic) {
+      return { isa: true, dividendAmount, totalTax: 0, netAmount: dividendAmount, source };
+    }
 
     const financialTotal = dividendAmount + (otherIncome || 0);
 
@@ -113,6 +116,12 @@ const CalcStockDividend = (() => {
     }
 
     const r = result;
+    if (r.isa) {
+      container.innerHTML = `<div class="breakdown-title">생산적금융 ISA</div>
+        <div class="breakdown-row"><span class="br-label">비과세 수익</span><span class="br-value">${UI.fmtWon(r.financialTotal ?? r.dividendAmount)}</span></div>
+        <div class="breakdown-row total"><span class="br-label">국내 소득세 및 지방소득세</span><span class="br-value">0원</span></div>`;
+      return;
+    }
 
     if (r.isSeparate) {
       container.innerHTML = `
@@ -233,6 +242,7 @@ const CalcStockDividend = (() => {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       return {
         source:         [...view.querySelectorAll('input[name="sdiv-source"]')].find(r => r.checked)?.value || 'domestic',
+        isa: view.querySelector('#sdiv-isa').checked,
         dividendAmount: getVal('sdiv-amount'),
         otherIncome:    getVal('sdiv-other-income'),
         foreignTaxPaid: getVal('sdiv-foreign-tax'),
@@ -245,6 +255,9 @@ const CalcStockDividend = (() => {
       renderResult(result, resultContainer);
 
       // 해외배당 전용 필드 토글
+      const isa = view.querySelector('#sdiv-isa');
+      isa.disabled = params.source === 'foreign';
+      if (isa.disabled) isa.checked = false;
       const foreignSection = view.querySelector('#sdiv-foreign-section');
       if (foreignSection) foreignSection.style.display = params.source === 'foreign' ? '' : 'none';
     }, 200);
@@ -258,7 +271,7 @@ const CalcStockDividend = (() => {
         if (!r) return;
         await UI.copyText(UI.formatResultForCopy('배당소득세 계산', [
           { label: '배당금 총액', value: UI.fmtWon(r.dividendAmount) },
-          { label: '과세 방식', value: r.isSeparate ? '분리과세' : '종합과세' },
+          { label: '과세 방식', value: r.isa ? '생산적금융 ISA 비과세' : r.isSeparate ? '분리과세' : '종합과세' },
           { label: '세금 합계', value: UI.fmtWon(r.totalTax) },
           { label: '세후 수령액', value: UI.fmtWon(r.netAmount) },
         ]));
@@ -268,6 +281,8 @@ const CalcStockDividend = (() => {
     if (btnPrint) btnPrint.addEventListener('click', () => UI.printCalc());
     if (btnReset) {
       btnReset.addEventListener('click', () => {
+        view.querySelector('#sdiv-isa').disabled = false;
+        view.querySelector('#sdiv-isa').checked = false;
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
         const firstSource = view.querySelector('input[name="sdiv-source"][value="domestic"]');
         if (firstSource) firstSource.checked = true;

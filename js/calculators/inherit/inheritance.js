@@ -1,4 +1,4 @@
-/* ===== 상속세 계산기 (2026년 7월 기준) ===== */
+/* ===== 상속세 계산기 ===== */
 const CalcInheritance = (() => {
 
   // 상속세 누진세율표
@@ -49,11 +49,11 @@ const CalcInheritance = (() => {
     deductions.push({ label: '기초공제', amount: basicDeduction });
 
     // 자녀공제: 1인당 5천만원
-    const childDeduction = childCount * 50_000_000;
+    const childDeduction = (childCount || 0) * 50_000_000;
     if (childDeduction > 0) deductions.push({ label: `자녀공제 (${childCount}명)`, amount: childDeduction });
 
     // 직계존속 공제: 65세 이상 1인당 5천만원 (단순 처리)
-    const ancestorDeduction = directAncestor * 50_000_000;
+    const ancestorDeduction = (directAncestor || 0) * 50_000_000;
     if (ancestorDeduction > 0) deductions.push({ label: `직계존속공제 (${directAncestor}명)`, amount: ancestorDeduction });
 
     // 장애인 공제: 1000만원 × 기대여명
@@ -103,7 +103,13 @@ const CalcInheritance = (() => {
       deductions.push({ label: '동거주택 상속공제', amount: cohabitDeduction });
     }
 
-    const totalDeduction = personalDeduction + spouseDeduction + financialDeduction + cohabitDeduction;
+    const years = Math.max(0, Math.floor(params.businessYears || 0));
+    const businessLimit = params.reformed
+      ? (years >= 20 ? Math.min(years * 20, 1000) : 0)
+      : years >= 30 ? 600 : years >= 20 ? 400 : years >= 10 ? 300 : 0;
+    const businessDeduction = Math.min(params.businessAsset || 0, taxableAsset, businessLimit * 100_000_000);
+    if (params.businessAsset > 0) deductions.push({ label: '가업상속공제', amount: businessDeduction });
+    const totalDeduction = businessDeduction + personalDeduction + spouseDeduction + financialDeduction + cohabitDeduction;
     const taxBase        = Math.max(0, taxableAsset - totalDeduction);
     const inheritanceTax = calcProgressiveTax(taxBase);
 
@@ -113,7 +119,7 @@ const CalcInheritance = (() => {
 
     return {
       totalAsset, debtAmount: debtAmount || 0,
-      taxableAsset, deductions, totalDeduction,
+      businessDeduction, taxableAsset, deductions, totalDeduction,
       taxBase, inheritanceTax, reportDiscount, finalTax,
       params,
     };
@@ -192,6 +198,9 @@ const CalcInheritance = (() => {
       const getVal = id => UI.parseNum((view.querySelector(`#${id}`)?.value || '').replace(/,/g, ''));
       const getNum = id => parseInt(view.querySelector(`#${id}`)?.value || '0') || 0;
       return {
+        businessAsset: getVal('inh-business'),
+        businessYears: getNum('inh-years'),
+        reformed: view.querySelector('#inh-period').value === 'new',
         totalAsset:        getVal('inh-total-asset'),
         debtAmount:        getVal('inh-debt'),
         spouseExists:      view.querySelector('#inh-spouse')?.checked || false,
@@ -220,7 +229,7 @@ const CalcInheritance = (() => {
       if (disabledSection) disabledSection.style.display = params.disabledExists ? '' : 'none';
     }, 200);
 
-    view.querySelectorAll('input').forEach(el => el.addEventListener('change', doCalc));
+    view.querySelectorAll('input, select').forEach(el => el.addEventListener('change', doCalc));
     view.querySelectorAll('input[type="text"], input[type="number"]').forEach(el => el.addEventListener('input', doCalc));
 
     if (btnCopy) {
@@ -241,6 +250,7 @@ const CalcInheritance = (() => {
     if (btnReset) {
       btnReset.addEventListener('click', () => {
         view.querySelectorAll('input[type="text"], input[type="number"]').forEach(el => el.value = '');
+        view.querySelector('#inh-period').selectedIndex = 0;
         view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
         renderResult(null, resultContainer);
         doCalc();

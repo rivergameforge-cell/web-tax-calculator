@@ -1,91 +1,20 @@
-/* ===== 자동차 살 때 총 비용 계산기 (2026년 기준) ===== */
+/* ===== 자동차 살 때 총 비용 계산기 ===== */
 const CalcVehicleBuying = (() => {
 
-  const EDU_RATE = 0.30; // 교육세: 개소세의 30%
-
-  // 취득세율
-  const ACQ_RATES = {
-    'passenger': 0.07,
-    'light':     0.04,
-    'truck':     0.05,
-    'van':       0.05,
-    'electric':  0.07,
-  };
-
-  // 친환경차 취득세 감면 한도 (2026년)
-  const ECO_ACQ_MAX = {
-    'hybrid':   400_000,  // 2026년 하이브리드 40만원
-    'electric': 1_400_000,
-    'hydrogen': 1_400_000,
-  };
-
-  // 친환경차 개소세 감면 한도
-  const ECO_EXCISE_MAX = {
-    'hybrid':     700_000,  // 2026년 70만원
-    'electric': 3_000_000,
-    'hydrogen': 4_000_000,
-  };
-
-  /**
-   * 소비자 판매가(세금 포함)에서 공장출고가를 역산
-   * 판매가 = 공장가 × (1 + 개소세율 + 개소세율×0.3) × 1.1
-   * → 공장가 = 판매가 / ((1 + exciseRate × 1.3) × 1.1)
-   */
-  function reverseFactoryPrice(salePrice, exciseRate) {
-    const multiplier = (1 + exciseRate * 1.3) * 1.1;
-    return Math.floor(salePrice / multiplier);
-  }
-
   function calculate(params) {
-    const { salePrice, vehicleType, ecoType, isUsed, exciseRate } = params;
-    if (!salePrice || salePrice <= 0) return null;
-
+    const { salePrice, vehicleType, isUsed, year = 2026 } = params;
+    if (!(salePrice > 0)) return null;
+    const ecoType = vehicleType === 'electric' ? 'electric' : params.ecoType;
     const isLight = vehicleType === 'light';
-    const isEco = ecoType && ecoType !== 'none';
-    const hasExcise = !isUsed && (vehicleType === 'passenger' || vehicleType === 'electric');
-    const noExcise = isLight || vehicleType === 'truck' || vehicleType === 'van';
-
-    // ── 1단계: 판매가에서 세금 내역 역산 (신차, 개소세 대상) ──
-    let factoryPrice = 0;
-    let exciseTax = 0;
-    let exciseDiscount = 0;
-    let eduTax = 0;
-    let vat = 0;
-
-    if (!isUsed && hasExcise) {
-      // 승용차/전기차: 개소세 포함 가격에서 역산
-      factoryPrice = reverseFactoryPrice(salePrice, exciseRate);
-      exciseTax = Math.floor(factoryPrice * exciseRate);
-
-      // 친환경차 개소세 감면
-      if (isEco && ECO_EXCISE_MAX[ecoType]) {
-        exciseDiscount = Math.min(exciseTax, ECO_EXCISE_MAX[ecoType]);
-      }
-      const exciseAfter = exciseTax - exciseDiscount;
-      eduTax = Math.floor(exciseAfter * EDU_RATE);
-      vat = Math.floor((factoryPrice + exciseAfter + eduTax) * 0.10);
-    } else if (!isUsed && noExcise) {
-      // 경차/화물/승합: 부가세만 포함
-      factoryPrice = Math.floor(salePrice / 1.1);
-      vat = salePrice - factoryPrice;
-    }
-    // 중고차: salePrice가 최종 가격
-
-    // ── 2단계: 취득세 (판매가 기준) ──
-    const acqRate = ACQ_RATES[vehicleType] || 0.07;
-    let acqTax = Math.floor(salePrice * acqRate);
-
-    // 친환경차 취득세 감면
-    let acqDiscount = 0;
-    if (isEco && ECO_ACQ_MAX[ecoType]) {
-      acqDiscount = Math.min(acqTax, ECO_ACQ_MAX[ecoType]);
-    }
-    const acqTaxAfter = acqTax - acqDiscount;
-
-    // 취득세 부가: 지방교육세 20%, 농특세 10%
-    const acqEduTax = isLight ? 0 : Math.floor(acqTaxAfter * 0.20);
-    const acqRuralTax = (isLight || vehicleType === 'truck' || vehicleType === 'van') ? 0 : Math.floor(acqTaxAfter * 0.10);
-    const totalAcqTax = acqTaxAfter + acqEduTax + acqRuralTax;
+    const hasExcise = !isUsed && ['passenger', 'electric'].includes(vehicleType);
+    const reduced = year === 2026 && params.exciseRate === 0.035;
+    // 입력한 신차가는 세금·감면 반영 후 가격. 이미 적용된 감면을 두 번 빼지 않는다.
+    const detail = hasExcise ? CalcVehicleExcise.calculate({ purchasePrice: salePrice, ecoType, year, reduced }) : null;
+    const vat = isUsed ? 0 : detail?.vat ?? Math.floor(salePrice / 11);
+    const factoryPrice = detail?.factoryPrice ?? salePrice - vat;
+    const acq = CalcVehicleAcq.calculate({ price: salePrice - vat, ecoType, year,
+      vehicleType: vehicleType === 'van' ? 'van10' : vehicleType });
+    const totalAcqTax = acq.totalTax;
 
     // ── 3단계: 공채·등록 비용 (근사치) ──
     const bondRate = isLight ? 0.01 : (vehicleType === 'passenger' || vehicleType === 'electric') ? 0.05 : 0.03;
@@ -98,27 +27,13 @@ const CalcVehicleBuying = (() => {
     // ── 합계: 판매가 + 추가 비용 ──
     const totalExtraCost = totalAcqTax + bondDiscount + registrationFee + plateFee;
 
-    // 친환경차 감면이 있으면 실제 판매가도 줄어듦
-    let adjustedSalePrice = salePrice;
-    if (!isUsed && hasExcise && exciseDiscount > 0) {
-      // 감면분 재계산: 공장가 동일, 세금만 줄어듦
-      const exciseAfter = exciseTax - exciseDiscount;
-      const adjEduTax = Math.floor(exciseAfter * EDU_RATE);
-      const adjVat = Math.floor((factoryPrice + exciseAfter + adjEduTax) * 0.10);
-      adjustedSalePrice = factoryPrice + exciseAfter + adjEduTax + adjVat;
-    }
-
-    const grandTotal = adjustedSalePrice + totalExtraCost;
-
     return {
-      salePrice, adjustedSalePrice, vehicleType, ecoType, isUsed, exciseRate,
-      factoryPrice, exciseTax, exciseDiscount, exciseAfter: exciseTax - exciseDiscount,
-      eduTax, vat,
-      acqRate, acqTax, acqDiscount, acqTaxAfter,
-      acqEduTax, acqRuralTax, totalAcqTax,
-      bondDiscount, registrationFee, plateFee,
-      totalExtraCost, grandTotal,
-      isLight, isEco, hasExcise, noExcise,
+      year, salePrice, vehicleType, ecoType, isUsed, factoryPrice, vat,
+      exciseRate: reduced ? 0.035 : 0.05, exciseTax: detail?.exciseTax, cut: detail?.cut,
+      exciseDiscount: detail?.ecoDiscount, exciseAfter: detail?.exciseAfter, eduTax: detail?.educationTax,
+      acqRate: acq.rate, acqTax: acq.acqTax, acqDiscount: acq.ecoDiscount, totalAcqTax,
+      bondDiscount, registrationFee, plateFee, totalExtraCost, grandTotal: salePrice + totalExtraCost,
+      isLight, hasExcise, noExcise: !hasExcise,
     };
   }
 
@@ -131,7 +46,7 @@ const CalcVehicleBuying = (() => {
     const exciseLabel = `${(r.exciseRate * 100).toFixed(1)}%`;
 
     container.innerHTML = `
-      <div class="breakdown-title">자동차 구매 총 비용</div>
+      <div class="breakdown-title">${r.year}년 자동차 구매 총 비용</div>
       <div class="breakdown-row">
         <span class="br-label">${r.isUsed ? '매입가격' : '차량 판매가격'}</span>
         <span class="br-value">${UI.fmtWon(r.salePrice)}</span>
@@ -146,7 +61,7 @@ const CalcVehicleBuying = (() => {
         <span class="br-value">${UI.fmtWon(r.factoryPrice)}</span>
       </div>
       <div class="breakdown-row indent">
-        <span class="br-label">개별소비세 (${exciseLabel})</span>
+        <span class="br-label">개별소비세 (${r.cut ? "한시 인하 반영" : exciseLabel})</span>
         <span class="br-value">${UI.fmtWon(r.exciseTax)}</span>
       </div>
       <div class="breakdown-row indent">
@@ -163,8 +78,8 @@ const CalcVehicleBuying = (() => {
         <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(r.exciseDiscount)}</span>
       </div>
       <div class="breakdown-row">
-        <span class="br-label">감면 후 실제 구매가</span>
-        <span class="br-value" style="font-weight:700">${UI.fmtWon(r.adjustedSalePrice)}</span>
+        <span class="br-label">감면 후 개별소비세</span>
+        <span class="br-value" style="font-weight:700">${UI.fmtWon(r.exciseAfter)}</span>
       </div>` : ''}` : ''}
       ${!r.isUsed && r.noExcise ? `
       <div class="breakdown-row indent" style="border-top:1px dashed var(--border);padding-top:8px">
@@ -189,21 +104,11 @@ const CalcVehicleBuying = (() => {
       </div>
       ${r.acqDiscount > 0 ? `
       <div class="breakdown-row indent">
-        <span class="br-label">친환경차 감면</span>
+        <span class="br-label">취득세 감면</span>
         <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(r.acqDiscount)}</span>
       </div>` : ''}
-      ${r.acqEduTax > 0 ? `
-      <div class="breakdown-row indent">
-        <span class="br-label">지방교육세</span>
-        <span class="br-value">${UI.fmtWon(r.acqEduTax)}</span>
-      </div>` : ''}
-      ${r.acqRuralTax > 0 ? `
-      <div class="breakdown-row indent">
-        <span class="br-label">농어촌특별세</span>
-        <span class="br-value">${UI.fmtWon(r.acqRuralTax)}</span>
-      </div>` : ''}
       <div class="breakdown-row">
-        <span class="br-label">등록세 소계</span>
+        <span class="br-label">취득세 소계</span>
         <span class="br-value">${UI.fmtWon(r.totalAcqTax)}</span>
       </div>
       <div class="breakdown-row">
@@ -232,6 +137,7 @@ const CalcVehicleBuying = (() => {
       const getVal = id => UI.parseNum(view.querySelector(`#${id}`)?.value || '');
       const exciseRate = view.querySelector('#vbuy-excise-cut')?.checked ? 0.035 : 0.05;
       return {
+        year: Number(view.querySelector('#vbuy-year').value),
         salePrice: getVal('vbuy-price'),
         vehicleType: view.querySelector('#vbuy-type')?.value || 'passenger',
         ecoType: view.querySelector('#vbuy-eco')?.value || 'none',
@@ -240,6 +146,16 @@ const CalcVehicleBuying = (() => {
       };
     }
 
+    function updateType() {
+      view.querySelector('#vbuy-excise-cut').disabled = view.querySelector('#vbuy-year').value !== '2026';
+      const electric = view.querySelector('#vbuy-type').value === 'electric';
+      const eco = view.querySelector('#vbuy-eco');
+      if (eco.disabled && !electric) eco.value = 'none';
+      eco.disabled = electric;
+      if (electric) eco.value = 'electric';
+    }
+    view.querySelector('#vbuy-type').addEventListener('change', updateType);
+    view.querySelector('#vbuy-year').addEventListener('change', updateType);
     const doCalc = UI.debounce(() => {
       const result = calculate(getParams());
       renderResult(result, resultContainer);
@@ -255,6 +171,7 @@ const CalcVehicleBuying = (() => {
       const r = calculate(getParams());
       if (!r) return;
       const rows = [
+        { label: '기준 연도', value: `${r.year}년` },
         { label: '차량 판매가격', value: UI.fmtWon(r.salePrice) },
         { label: '추가 등록비용', value: UI.fmtWon(r.totalExtraCost) },
         { label: '총 예상 비용', value: UI.fmtWon(r.grandTotal) },
@@ -266,6 +183,8 @@ const CalcVehicleBuying = (() => {
     view.querySelector('#vbuy-reset')?.addEventListener('click', () => {
       view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
       view.querySelectorAll('select').forEach(el => el.selectedIndex = 0);
+      view.querySelector('#vbuy-eco').disabled = false;
+      view.querySelector('#vbuy-excise-cut').disabled = false;
       view.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
       renderResult(null, resultContainer);
     });
@@ -273,5 +192,5 @@ const CalcVehicleBuying = (() => {
     doCalc();
   }
 
-  return { init };
+  return { init, calculate };
 })();

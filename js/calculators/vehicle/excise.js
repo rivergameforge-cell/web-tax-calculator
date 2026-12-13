@@ -1,45 +1,40 @@
-/* ===== 자동차 개별소비세 계산기 (2026년 기준) — 역산 방식 ===== */
+/* ===== 자동차 개별소비세 계산기 — 역산 방식 ===== */
 const CalcVehicleExcise = (() => {
 
   const EXCISE_RATE = 0.05;          // 개별소비세 5%
   const EDUCATION_TAX_RATE = 0.30;   // 교육세 = 개소세의 30%
   const VAT_RATE = 0.10;             // 부가가치세 10%
 
-  // 친환경차 개별소비세 감면
-  const ECO_DISCOUNT = {
-    'none':      { rate: 0,    max: 0,         label: '해당 없음' },
-    'hybrid':    { rate: 1.00, max: 700_000,   label: '하이브리드 (최대 70만원)' },
-    'electric':  { rate: 1.00, max: 3_000_000, label: '전기차 (최대 300만원)' },
-    'hydrogen':  { rate: 1.00, max: 4_000_000, label: '수소차 (최대 400만원)' },
+  // 조세특례제한법 제109조. 반출·수입신고 연도별 한도(원).
+  const limits = {
+    2026: { hybrid: 700_000, electric: 3_000_000, hydrogen: 4_000_000 },
+    2027: { electric: 2_000_000, hydrogen: 3_000_000 },
+    2028: { electric: 1_000_000, hydrogen: 1_500_000 },
   };
 
-  // 출고가로부터 최종가 정방향 계산
-  function forwardCalc(factoryPrice, ecoType) {
-    const exciseTax = Math.floor(factoryPrice * EXCISE_RATE);
-    const eco = ECO_DISCOUNT[ecoType] || ECO_DISCOUNT['none'];
-    const ecoDiscount = Math.min(Math.floor(exciseTax * eco.rate), eco.max);
+  function forwardCalc(factoryPrice, ecoType, year = 2026, reduced = false) {
+    const standard = Math.floor(factoryPrice / 20);
+    const cut = reduced && year === 2026 ? Math.min(1_000_000, Math.floor(factoryPrice * 15 / 1000)) : 0;
+    const exciseTax = standard - cut;
+    const limit = limits[year]?.[ecoType] || 0;
+    const ecoDiscount = Math.min(exciseTax, limit);
     const exciseAfter = Math.max(0, exciseTax - ecoDiscount);
     const educationTax = Math.floor(exciseAfter * EDUCATION_TAX_RATE);
     const vat = Math.floor((factoryPrice + exciseAfter + educationTax) * VAT_RATE);
     const totalTax = exciseAfter + educationTax + vat;
     const finalPrice = factoryPrice + totalTax;
-    return { factoryPrice, exciseTax, ecoLabel: eco.label, ecoDiscount, exciseAfter, educationTax, vat, totalTax, finalPrice };
+    return { factoryPrice, exciseTax, year, cut, limit, ecoDiscount, exciseAfter, educationTax, vat, totalTax, finalPrice };
   }
 
   function calculate(params) {
-    const { purchasePrice, ecoType } = params;
+    const { purchasePrice, ecoType, year, reduced } = params;
     if (!purchasePrice || purchasePrice <= 0) return null;
-
-    // 친환경차 감면 없으면 단순 역산
-    // 최종가 = 출고가 × (1 + 개소세율 + 교육세율 + VAT율)
-    // 감면 없을 때: multiplier = 1 + 0.05 + 0.015 + (1+0.05+0.015)×0.1 (교육세 30% 기준)
-    const eco = ECO_DISCOUNT[ecoType] || ECO_DISCOUNT['none'];
 
     // 이진 탐색으로 역산 (감면 한도 때문에 비선형)
     let lo = 0, hi = purchasePrice;
     for (let i = 0; i < 100; i++) {
       const mid = Math.floor((lo + hi) / 2);
-      const result = forwardCalc(mid, ecoType);
+      const result = forwardCalc(mid, ecoType, year, reduced);
       if (result.finalPrice <= purchasePrice) {
         lo = mid;
       } else {
@@ -49,8 +44,8 @@ const CalcVehicleExcise = (() => {
     }
 
     // lo가 출고가 후보, 검증
-    let best = forwardCalc(lo, ecoType);
-    const bestHi = forwardCalc(lo + 1, ecoType);
+    let best = forwardCalc(lo, ecoType, year, reduced);
+    const bestHi = forwardCalc(lo + 1, ecoType, year, reduced);
     // 구매가격에 더 가까운 쪽 선택
     if (Math.abs(bestHi.finalPrice - purchasePrice) < Math.abs(best.finalPrice - purchasePrice)) {
       best = bestHi;
@@ -76,7 +71,7 @@ const CalcVehicleExcise = (() => {
     const r = result;
 
     container.innerHTML = `
-      <div class="breakdown-title">개별소비세 역산 결과</div>
+      <div class="breakdown-title">${r.year}년 개별소비세 역산 결과</div>
       <div class="breakdown-row">
         <span class="br-label">차량 구매가격 (입력)</span>
         <span class="br-value">${UI.fmtWon(r.purchasePrice)}</span>
@@ -91,7 +86,7 @@ const CalcVehicleExcise = (() => {
       </div>
       ${r.ecoDiscount > 0 ? `
       <div class="breakdown-row">
-        <span class="br-label" style="color:var(--success)">친환경차 감면 (${r.ecoLabel})</span>
+        <span class="br-label" style="color:var(--success)">친환경차 감면 (한도 ${UI.fmtWon(r.limit)})</span>
         <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(r.ecoDiscount)}</span>
       </div>
       <div class="breakdown-row">
@@ -134,6 +129,7 @@ const CalcVehicleExcise = (() => {
 
     function getParams() {
       return {
+        year: Number(view.querySelector('#vexcise-year').value),
         purchasePrice: UI.parseNum((view.querySelector('#vexcise-price')?.value || '').replace(/,/g, '')),
         ecoType:       view.querySelector('#vexcise-eco')?.value || 'none',
       };
@@ -151,7 +147,7 @@ const CalcVehicleExcise = (() => {
       btnCopy.addEventListener('click', async () => {
         const r = calculate(getParams());
         if (!r) return;
-        await UI.copyText(UI.formatResultForCopy('자동차 개별소비세 역산', [
+        await UI.copyText(UI.formatResultForCopy(`${r.year}년 자동차 개별소비세 역산`, [
           { label: '구매가격', value: UI.fmtWon(r.purchasePrice) },
           { label: '역산 출고가', value: UI.fmtWon(r.factoryPrice) },
           { label: '개별소비세', value: UI.fmtWon(r.exciseAfter) },
@@ -165,6 +161,7 @@ const CalcVehicleExcise = (() => {
     if (btnReset) {
       btnReset.addEventListener('click', () => {
         view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
+        view.querySelector('#vexcise-year').selectedIndex = 0;
         const ecoSel = view.querySelector('#vexcise-eco');
         if (ecoSel) ecoSel.value = 'none';
         renderResult(null, resultContainer);
@@ -174,5 +171,5 @@ const CalcVehicleExcise = (() => {
     doCalc();
   }
 
-  return { init, calculate };
+  return { init, calculate, forwardCalc };
 })();

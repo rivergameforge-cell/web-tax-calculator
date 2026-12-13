@@ -28,11 +28,14 @@ const CalcCorporate = (() => {
     const bracket = BRACKETS[bracketIdx];
     const corpTax = Math.floor(income * bracket.rate - bracket.deduction);
     const localTax = Math.floor(corpTax * LOCAL_TAX_RATE);
-    const totalTax = corpTax + localTax;
+    // 지방우대는 기본공제분에만 적용하고 지방소득세 과세표준은 그대로 둔다.
+    const factor = params.year >= 2027 && [11, 13, 15].includes(params.region) ? params.region : 10;
+    const credit = Math.min(corpTax, Math.floor((params.base || 0) * factor / 10) + (params.extra || 0));
+    const totalTax = corpTax - credit + localTax;
     const effectiveRate = income > 0 ? totalTax / income : 0;
 
     return {
-      income,
+      income, credit,
       isSme,
       bracketLabel: BRACKET_LABELS[bracketIdx],
       appliedRate: bracket.rate,
@@ -77,12 +80,13 @@ const CalcCorporate = (() => {
         <span class="br-label">법인세 산출세액</span>
         <span class="br-value">${UI.fmtWon(corpTax)}</span>
       </div>
+      ${result.credit ? `<div class="breakdown-row"><span class="br-label">법인세 세액공제</span><span class="br-value">- ${UI.fmtWon(result.credit)}</span></div>` : ''}
       <div class="breakdown-row">
-        <span class="br-label">지방소득세 (10%)</span>
+        <span class="br-label">법인지방소득세</span>
         <span class="br-value">${UI.fmtWon(localTax)}</span>
       </div>
       <div class="breakdown-row total">
-        <span class="br-label">총 납부세액</span>
+        <span class="br-label">공제 후 추정 합계</span>
         <span class="br-value">${UI.fmtWon(totalTax)}</span>
       </div>
       <div class="breakdown-row">
@@ -103,10 +107,14 @@ const CalcCorporate = (() => {
     const btnPrint = view.querySelector('#corp-print');
     const btnReset = view.querySelector('#corp-reset');
 
-    if (elIncome) UI.bindNumInput(elIncome);
+    view.querySelectorAll('input[type="text"]').forEach(el => UI.bindNumInput(el));
 
     function getParams() {
       return {
+        year: Number(view.querySelector('#corp-year').value),
+        region: Number(view.querySelector('#corp-region').value),
+        base: UI.parseNum(view.querySelector('#corp-base').value),
+        extra: UI.parseNum(view.querySelector('#corp-extra').value),
         income: UI.parseNum((elIncome?.value || '').replace(/,/g, '')),
         isSme:  elSme?.checked || false,
       };
@@ -116,7 +124,7 @@ const CalcCorporate = (() => {
       renderResult(calculate(getParams()), resultContainer);
     }, 200);
 
-    view.querySelectorAll('input').forEach(el =>
+    view.querySelectorAll('input, select').forEach(el =>
       el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', doCalc)
     );
 
@@ -128,8 +136,9 @@ const CalcCorporate = (() => {
           { label: '과세표준', value: UI.fmtWon(result.income) },
           { label: '적용 세율', value: result.bracketLabel },
           { label: '법인세 산출세액', value: UI.fmtWon(result.corpTax) },
-          { label: '지방소득세 (10%)', value: UI.fmtWon(result.localTax) },
-          { label: '총 납부세액', value: UI.fmtWon(result.totalTax) },
+          { label: '법인세 세액공제', value: UI.fmtWon(result.credit) },
+          { label: '법인지방소득세', value: UI.fmtWon(result.localTax) },
+          { label: '공제 후 추정 합계', value: UI.fmtWon(result.totalTax) },
           { label: '실효세율', value: (result.effectiveRate * 100).toFixed(2) + '%' },
         ]));
         UI.toast('계산 결과가 복사되었습니다', 'success');
@@ -140,7 +149,8 @@ const CalcCorporate = (() => {
 
     if (btnReset) {
       btnReset.addEventListener('click', () => {
-        if (elIncome) elIncome.value = '';
+        view.querySelectorAll('input[type="text"]').forEach(el => el.value = '');
+        view.querySelectorAll('select').forEach(el => el.selectedIndex = 0);
         if (elSme) elSme.checked = false;
         renderResult(null, resultContainer);
       });
