@@ -39,6 +39,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/business-registration-reissue-or-certificate-2026.html": {
+    "digest": "8d6eaee2907391b37ae0c30b2606844c52b3e2e86295fe02b644608f584f0bea",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/card-sales-vat-credit-2026.html": {
     "digest": "a694ce77286fe983b579609fb18610dd34d8a08921d47d1b42bf1de0c76bf470",
     "modified": "2026-12-04",
@@ -455,7 +460,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "cdf0af7f4aeeb41c57b65b0a12851e4c6cfd05a5c4f00c7cfa778a4f7eff4251",
+    "digest": "d52fdad39a5d0fcca27f7051af364cc9daa99649d3ae5ac12cb9060a8cfb2527",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1390,7 +1395,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3e84f526131fc54bd67eeaf5ba8cd7d0bd176d32b463ac9b89782fe7a239bfbe",
+    "digest": "481f5dc1386981b799247145e1bc64d7c8981372890983ded17d6ed4160269bd",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
