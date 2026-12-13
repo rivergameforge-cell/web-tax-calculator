@@ -470,7 +470,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "02aebd2ae2815c365fa25c95dce1b45c8525662d40de70877061b4c2d601a40a",
+    "digest": "8bf24fbf14f6e5c9e5167227e9846120d65ca56a51831c684822c2bc2c9396b6",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -793,6 +793,11 @@
     "digest": "c8f284e7306bf7c4e549171fec74230744b8a66ee414f592594aa4b1af75fe98",
     "modified": "2026-11-10",
     "published": "2026-10-16"
+  },
+  "blog/nps-military-service-credit-end-date-2026.html": {
+    "digest": "1409d4919014f3eeed44a7ecb4784861bd0ec0ad0819653b219b8cb9eed9b83f",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
   },
   "blog/nps-silver-loan-medical-expense-limit-2026.html": {
     "digest": "cda0e4cef59a05bd30525073abf523d876fb31ce2d5f06c02f7aa1d0ebe10b74",
@@ -1365,7 +1370,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "0af80b4f0d37db9187c677f36e1610040b1cd033478f95f15e9263c9f156a203",
+    "digest": "f5bd3587605323ba7c4f3507ad60c2d72c1d4ffce2bbe0a1e42cbb437e693729",
     "modified": "2026-12-13",
     "published": "2026-04-18"
   },
@@ -1420,7 +1425,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "78ea6f64676439e2342b4a8e7d4edf73ab610b6eb6e187d527cd45bc40694f79",
+    "digest": "394d665b9398dc179dbfde2d846dcee153476220f399ccc75555c17148e54bfe",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
