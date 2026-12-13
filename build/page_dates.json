@@ -465,7 +465,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bef24c5cf308e2a4b1509f452ee3171fcf05290d1474330acb158d5a9475ad49",
+    "digest": "f9651451be2119b77e8f44bf22f059a78ed4c010be6fcc6134306f2bb95a263a",
     "modified": "2026-12-13",
     "published": "2026-05-05"
   },
@@ -1219,6 +1219,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/worker-welfare-marriage-loan-application-period-2026.html": {
+    "digest": "a1b9fb0904ee57cc0bd1d79f56bb50c9cc7d8ecfc0e819219c37e1d2d94e4a8c",
+    "modified": "2026-12-13",
+    "published": "2026-12-13"
+  },
   "blog/year-end-tax-bulk-data-consent-2026.html": {
     "digest": "7a79a033974d42852609c9608fd86275a57f09c7571bf8d0407a8f028cdad398",
     "modified": "2026-12-09",
@@ -1405,7 +1410,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "786513112ccc81e7350ea7fc925bba2843e30729a06b18f7f007b16f8092c796",
+    "digest": "ad3b20cd6d3f9c3a3c26c29375729cbcb9f9fbbda2103524023b720770c437a0",
     "modified": "2026-12-13",
     "published": "2026-04-02"
   },
@@ -1420,7 +1425,7 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "f8cd7727ed80c46b7716bbb3291649cb185a0316338cdc86c1b4ca8e12ceb9e3",
+    "digest": "39dc3ada087524058a9ddb9f9dae4cf5a0700226b877dd51db03151ada96ebde",
     "modified": "2026-12-13",
     "published": "2026-04-18"
   },
