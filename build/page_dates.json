@@ -490,7 +490,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "619b6abf382d0807e00261f3bc76f98adbc0c60f54bc0b88309702765c09e64d",
+    "digest": "311eec67ccc6d0514462930c55fb2e87113447738d89b6dbb9ce80b171870921",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1309,6 +1309,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/year-end-tax-sibling-college-temporary-absence-2026.html": {
+    "digest": "b111f87da2a32b30a29ed03d488818292a0ab838dd5b1148f2bc5df10b58f54c",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/yellow-umbrella-income-deduction.html": {
     "digest": "626fd8e6b329a1305ab2f2a5a30ce025c6ea983c26bde1cf2114b808f19fac3d",
     "modified": "2026-10-22",
@@ -1465,7 +1470,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fbdd3aa41fe43dae0fdbb5acd2b7280e1fec5f67cd0ec0c59f8dbf1f1de084b1",
+    "digest": "3b06c8c1ccdaf715cbc418f4f9d1af54960e2476439a05cb780b1513a94c262a",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
@@ -1525,8 +1530,8 @@
     "published": "2026-04-18"
   },
   "other/progressive-tax.html": {
-    "digest": "1fe35683185bb7d68a7afb2b90539ae33118df0cf877fd0cb4cdb7bf9c499499",
-    "modified": "2026-12-13",
+    "digest": "20c3de4dff52000529d1f0bda7f59761a891c986d0c5d53f9b705e3179a5265a",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "other/resident.html": {
