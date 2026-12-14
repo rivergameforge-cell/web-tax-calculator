@@ -474,6 +474,11 @@
     "modified": "2026-12-06",
     "published": "2026-12-06"
   },
+  "blog/housing-pension-upfront-guarantee-refund-2026.html": {
+    "digest": "a3efbb4fe3c503ea512b9a090818f2afd1a66ec657348bfdda71d831b549eee1",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/housing-rental-business-status-report-2027.html": {
     "digest": "cb2f475f438f56eaa4caea8fffb4921057dcd75b99e9e4f0f3db119f20d897d4",
     "modified": "2026-12-08",
@@ -510,7 +515,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "26af6b7e972604a7d5d5b3ae2992a5af103b554138446285769b85bff75de2ab",
+    "digest": "bba60ead0b938c15a90694612c2c62977ebe7f2457830f118f3103e1e6816bdc",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1510,7 +1515,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2941d2be4a45882107bcd8fd3be7ded480eb322ce81910c8356a419a9bbd2aab",
+    "digest": "18de78519d6e6a22e14f46eaf719732dab5a2231ce8bacfe3258b7e8eeef9264",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
@@ -1525,8 +1530,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "5dd129e23df289aed89e0757b8a9ea1feb06d8cd64a104f4ce20450bd927765d",
-    "modified": "2026-12-13",
+    "digest": "b4996571229faf85cefef6ee2de0eb18984573d9097c29a50e390bc831ea5fc9",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
