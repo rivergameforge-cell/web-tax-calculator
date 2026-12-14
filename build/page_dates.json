@@ -500,7 +500,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "555301994e72b930d241bb51bafee2ac5858013182fb660d9af8dca0d9db4dab",
+    "digest": "61cd7cc0445308cb411b478cc8087a17f9acb50f92f15ebcede9f8d49d6a5341",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -608,6 +608,11 @@
     "digest": "2cc94df1e4b5912e5a2c484c322a4625f2f84055dbf4337d5f64dddd4cea6901",
     "modified": "2026-12-08",
     "published": "2026-12-08"
+  },
+  "blog/lease-deposit-payment-order-objection-2026.html": {
+    "digest": "816e0d0238a2a926773fe0c6225be4757117b40f2ef561949bd710e37fb107a7",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
   },
   "blog/leasehold-registration-order-2026.html": {
     "digest": "1a46071e87bb96ffc318d653cc52283b1cb623fdc2706ee84277b8ebc9157efd",
@@ -1490,7 +1495,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9e34fe0eb51fc804bb239142667a0e66fcd0628ca10a00b34d5bc21deee0dcd2",
+    "digest": "9f0c8b7987845075b5c97aede28d768d3f4d8cf26a346b5405886f847a5400ef",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
