@@ -194,6 +194,11 @@
     "modified": "2026-12-07",
     "published": "2026-12-07"
   },
+  "blog/disabled-parking-obstruction-fines-2026.html": {
+    "digest": "e70c53d071ecba8f6a10eee8edcce4124b44341f3fe71ceadee051b481dbda10",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/disabled-vehicle-tax-exemption-2026.html": {
     "digest": "05ec724d86140ff6cf5eaed7fb6595ccea51a00e6748caa6d880670c13d1eefc",
     "modified": "2026-12-03",
@@ -500,7 +505,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "61cd7cc0445308cb411b478cc8087a17f9acb50f92f15ebcede9f8d49d6a5341",
+    "digest": "010388614eb44350f5c09976d572278bee195bf457754bac6252fbb73ba03c16",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1390,8 +1395,8 @@
     "published": "2026-04-18"
   },
   "fines/parking.html": {
-    "digest": "ec3cfd66dcc00e4b3de70a1a89745f24743ae9d66c4b92e73d3fd70269db1ab7",
-    "modified": "2026-12-13",
+    "digest": "bb15872091972ba3119133d70adcf3cea2291802ad749732e402d8320c14b6db",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "fines/traffic.html": {
@@ -1495,7 +1500,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9f0c8b7987845075b5c97aede28d768d3f4d8cf26a346b5405886f847a5400ef",
+    "digest": "4d83d06971fd99ede3ded512a1878fad6e0335b33b047dfff34e910640fb1b8f",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
