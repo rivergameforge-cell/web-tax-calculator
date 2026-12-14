@@ -309,6 +309,11 @@
     "modified": "2026-11-10",
     "published": "2026-11-05"
   },
+  "blog/emergency-welfare-job-loss-conditions-2026.html": {
+    "digest": "f7bab63250b6d0f5ec60ed849a2014986cdcb87d260cc9cee0c19f436d0865ea",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/employment-success-incentive-six-twelve-months-2026.html": {
     "digest": "4a43c396d54b7038b132dfdd8f2a4f64dc036c6dce884fb04fc611164e75e92e",
     "modified": "2026-12-10",
@@ -505,7 +510,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4e2e9ff74a1b5ad0f2e6b5b960fbbcfd40a8579382115c0dfd787fa6a9b3ea37",
+    "digest": "26af6b7e972604a7d5d5b3ae2992a5af103b554138446285769b85bff75de2ab",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1490,7 +1495,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "9fa9404be9118e62d96bc45eb3f5ff9b3ed94410e69f8e026575553543fedb32",
+    "digest": "7a40a7690400ca415f4dae61c725b420333d2909e10a7688d37d87fb111373ea",
     "modified": "2026-12-14",
     "published": "2026-04-18"
   },
@@ -1505,7 +1510,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "bf6e417c2ca212acbe63701942bef29d5b714c6e03f0e88d23f5908b95fadf85",
+    "digest": "2941d2be4a45882107bcd8fd3be7ded480eb322ce81910c8356a419a9bbd2aab",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
