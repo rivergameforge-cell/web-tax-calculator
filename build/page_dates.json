@@ -184,6 +184,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/diaper-voucher-sixty-day-application-2026.html": {
+    "digest": "e67133e22d8d005a8b89a17b1dd2a8c44413c7fa332312e5822093822ec616e9",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/disabled-assistance-copayment-2026.html": {
     "digest": "ecd97e2d4e9d46020df68a3fbac9d91ecaca6bcab0c8dd8dd6b8ccc357a023d5",
     "modified": "2026-12-07",
@@ -485,7 +490,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "fb64d5bec7f7d1d21fc4e859daea36708233f777885dfabed6e4ccada0963f9b",
+    "digest": "619b6abf382d0807e00261f3bc76f98adbc0c60f54bc0b88309702765c09e64d",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1445,7 +1450,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "c711df7b7997078ae95400cbeda23e294936f31f02eb9fce91daa049c96ed0c5",
+    "digest": "e9fd759f9d72106894d71cb1cdbc7d6fc0be90b5873e7cb4fbd1eb759ebdc331",
     "modified": "2026-12-14",
     "published": "2026-04-18"
   },
@@ -1460,7 +1465,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9af57217b581aba3a16198cda4dc2257cce0d2e7fff175b690c579715b784051",
+    "digest": "fbdd3aa41fe43dae0fdbb5acd2b7280e1fec5f67cd0ec0c59f8dbf1f1de084b1",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
