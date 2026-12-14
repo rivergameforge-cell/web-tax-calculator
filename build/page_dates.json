@@ -319,6 +319,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/family-care-leave-combined-day-limit-2026.html": {
+    "digest": "c67182756d1b70f77e08cfb91dabb73b58d531698caf817badd01218b991923c",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/family-caregiver-home-care-2026.html": {
     "digest": "38a0d1ac568861fc0fc02cef3caeca6aaf64dc6ce9f01e862542a89c90da9ce7",
     "modified": "2026-12-08",
@@ -490,7 +495,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "fdad0dd3c94ed81e09c7e25578ffb92d99e66c37fa460dbe34bb89be51436a9b",
+    "digest": "0f77d1c5503c98c617c2b0bf26560803b7fc463e5ddfa5acbffe4912b66eaa0f",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1460,7 +1465,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "e9fd759f9d72106894d71cb1cdbc7d6fc0be90b5873e7cb4fbd1eb759ebdc331",
+    "digest": "3f02013b0b32333534fd181294c86f299d0cfcc094d05232cd7bbb545541d33e",
     "modified": "2026-12-14",
     "published": "2026-04-18"
   },
@@ -1475,7 +1480,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f313505d6083cc0851184ac0d5ddb207ebc89396b82b188684987572ba55c22b",
+    "digest": "6a995db09bcb378ff6ab71ad7646966c8e78c0c716e6499fc19cdc6f7e16fdc8",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
