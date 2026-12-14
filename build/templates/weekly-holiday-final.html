@@ -1,0 +1,36 @@
+<section id="weekly-estimate" hidden aria-labelledby="weekly-heading" style="padding:20px;margin:18px 0 26px;border:1px solid #c7d2fe;border-radius:16px;background:#f5f6ff;color:#25235b;line-height:1.6;word-break:keep-all">
+  <strong id="weekly-heading" style="font-size:19px">퇴직일에 따른 세전 주급 비교</strong>
+  <small style="display:block;color:#475569;margin:7px 0 15px">월요일부터 일요일까지 한 주 동안 월~금 하루 8시간씩 개근하고 일요일이 주휴일인 경우입니다. 주휴수당을 따로 받는 시급제 기준이며 통상시급만 바꿀 수 있습니다.</small>
+  <label style="display:block;font-weight:600;font-size:15px">주휴수당을 제외한 통상시급(원)
+    <input type="number" min="1" step="1" value="12000" inputmode="numeric" required style="display:block;box-sizing:border-box;width:100%;padding:12px;margin-top:5px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:18px;color:#0f172a;background:#fff">
+  </label>
+  <div aria-live="polite" aria-atomic="true" style="margin-top:18px;border-top:1px solid #c7d2fe;padding-top:12px">
+    <div data-results>
+      <div style="display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap">토요일 퇴직 시 세전 주급(40시간분)<strong data-sat></strong></div>
+      <div style="display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin-top:8px">월요일 퇴직 시 세전 주급(48시간분)<strong data-mon></strong></div>
+      <div style="display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;margin-top:12px;color:#4338ca;font-size:18px;font-weight:700">세전 차액(주휴수당 8시간분)<strong data-difference></strong></div>
+    </div>
+    <div data-error hidden style="color:#991b1b">통상시급은 1원 이상의 정수로 입력하세요.</div>
+  </div>
+</section>
+<script src="/js/ui.js"></script>
+<script>
+(() => {
+  const panel = document.getElementById('weekly-estimate');
+  const field = panel.querySelector('input');
+  function update() {
+    const rate = field.valueAsNumber;
+    const valid = field.validity.valid && rate > 0 &&
+      Number.isSafeInteger(rate) && Number.isSafeInteger(rate * 48);
+    panel.querySelector('[data-results]').hidden = !valid;
+    panel.querySelector('[data-error]').hidden = valid;
+    if (!valid) return;
+    panel.querySelector('[data-sat]').textContent = UI.fmtWon(rate * 40);
+    panel.querySelector('[data-mon]').textContent = UI.fmtWon(rate * 48);
+    panel.querySelector('[data-difference]').textContent = UI.fmtWon(rate * 8);
+  }
+  field.addEventListener('input', update);
+  update();
+  panel.hidden = false;
+})();
+</script>

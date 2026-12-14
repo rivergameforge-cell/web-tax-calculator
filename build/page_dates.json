@@ -485,7 +485,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "11991e9f662ddc8827f841e295f6bb53778f1d8f2e4b9a99f60b270992a0cd1d",
+    "digest": "fb64d5bec7f7d1d21fc4e859daea36708233f777885dfabed6e4ccada0963f9b",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1254,6 +1254,11 @@
     "modified": "2026-11-08",
     "published": "2026-11-08"
   },
+  "blog/weekly-holiday-pay-final-week-resignation-2026.html": {
+    "digest": "efc082f4ccea1ba916fa2939e2b0ae2f5a013c4e270c71b38e28d2f335789135",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/welfare-points-income-tax.html": {
     "digest": "553fa8724c42f7eea24df4f51893da8d3e1238ffcaa33280d9a872cfea28bf44",
     "modified": "2026-11-15",
@@ -1395,7 +1400,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "970872eabc708fb642baace8cb2f991f6d6058f3d04d5824291c010dfebf9846",
+    "digest": "5ef15576309eccb54747a0fd1944ba5205e661bd86235eb002299420a63d73de",
     "modified": "2026-12-14",
     "published": "2026-04-18"
   },
@@ -1455,7 +1460,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "089ba153943ff85cae26a94d2725a6cc47deaed284217a1db28626780f440e90",
+    "digest": "9af57217b581aba3a16198cda4dc2257cce0d2e7fff175b690c579715b784051",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
