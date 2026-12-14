@@ -434,6 +434,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/holiday-work-over-eight-hours-pay-2026.html": {
+    "digest": "3054bbe2231465d143e5bff7b10f9ad225e1ed4bb58ee5d311276625e2b517ef",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/hope-return-store-demolition-fee-eligibility-2026.html": {
     "digest": "7ac1c8db8478f8ade0262928a6f54d1eaafa01c3e1f3f82dfbc1ae39b31d7463",
     "modified": "2026-12-11",
@@ -495,7 +500,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "eab035c7535d2b6d3b6943ea3c3ce2354ce201cce020115949f7f7ab6a924379",
+    "digest": "555301994e72b930d241bb51bafee2ac5858013182fb660d9af8dca0d9db4dab",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1470,7 +1475,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "3f02013b0b32333534fd181294c86f299d0cfcc094d05232cd7bbb545541d33e",
+    "digest": "9fa9404be9118e62d96bc45eb3f5ff9b3ed94410e69f8e026575553543fedb32",
     "modified": "2026-12-14",
     "published": "2026-04-18"
   },
@@ -1485,7 +1490,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "41d6201f9a677e9a627ad6f6a419b4e16b94aa0f4871d64f5567c3f097728073",
+    "digest": "9e34fe0eb51fc804bb239142667a0e66fcd0628ca10a00b34d5bc21deee0dcd2",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
