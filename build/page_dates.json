@@ -515,8 +515,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bba60ead0b938c15a90694612c2c62977ebe7f2457830f118f3103e1e6816bdc",
-    "modified": "2026-12-14",
+    "digest": "48de7e7a979569f052ad2a13e040a488f6009f10e00a96ea6ca1448729f52394",
+    "modified": "2026-12-15",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1079,6 +1079,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/severance-calculator-last-working-day-2026.html": {
+    "digest": "6dde1a4f1f949973828014943586e79fb1652eea1268c104cd20499e4df4e641",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/severance-interim-payment-jeonse-deposit-2026.html": {
     "digest": "65da27f0834529f955807c24f99706d22466fc9c5b1b2c69131b5d1d13b27eb4",
     "modified": "2026-12-01",
@@ -1505,8 +1510,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "f5df866f85756b65c60001b810e8110b6796bb00fd2b34e3002461ff92d7e2d2",
-    "modified": "2026-12-13",
+    "digest": "72122e49f1aac64dfd468ca705700375cdf269b69a8e31740555af7b996087e3",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -1515,8 +1520,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "18de78519d6e6a22e14f46eaf719732dab5a2231ce8bacfe3258b7e8eeef9264",
-    "modified": "2026-12-14",
+    "digest": "000e6c21082186d1f839105d4fde1963c0655ad4cc1afc53ef896028ace60fb8",
+    "modified": "2026-12-15",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
