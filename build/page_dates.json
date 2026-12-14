@@ -495,7 +495,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0f77d1c5503c98c617c2b0bf26560803b7fc463e5ddfa5acbffe4912b66eaa0f",
+    "digest": "eab035c7535d2b6d3b6943ea3c3ce2354ce201cce020115949f7f7ab6a924379",
     "modified": "2026-12-14",
     "published": "2026-05-05"
   },
@@ -1099,6 +1099,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/small-tenant-auction-priority-limits-2026.html": {
+    "digest": "32cd72e10c0cf0d4068ecd95aa58f3e1ab8893548991a3d25be667d1c854a55f",
+    "modified": "2026-12-14",
+    "published": "2026-12-14"
+  },
   "blog/sme-employee-income-tax-reduction.html": {
     "digest": "a19f5bf0ed3205b34bab58653a600d66679c792b78cbd1cc241a2fb013100e1d",
     "modified": "2026-11-10",
@@ -1480,7 +1485,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6a995db09bcb378ff6ab71ad7646966c8e78c0c716e6499fc19cdc6f7e16fdc8",
+    "digest": "41d6201f9a677e9a627ad6f6a419b4e16b94aa0f4871d64f5567c3f097728073",
     "modified": "2026-12-14",
     "published": "2026-04-02"
   },
@@ -1570,8 +1575,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "feb955c5bf7ad395e8c1233b2b5bd649a5d3491c3bf99b5db1ef3135f3833639",
-    "modified": "2026-12-13",
+    "digest": "ee08b99ac1929872014ac8b49e946b9996b7ea078c58f365a73b30e1934ee927",
+    "modified": "2026-12-14",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
