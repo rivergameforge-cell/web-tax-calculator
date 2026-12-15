@@ -464,6 +464,11 @@
     "modified": "2026-12-15",
     "published": "2026-12-15"
   },
+  "blog/health-insurance-qualification-vs-payment-certificate-2026.html": {
+    "digest": "df2ec7c5a02de6784140e0485e4caf26f1dcc331a983da9eb300189a09e1fd8a",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/health-practice-incentive-preventive-management-2026.html": {
     "digest": "e5fc5a11638e6b522e4fda22de607d4b55d171e88729781e8ad5d8d4b75a4c13",
     "modified": "2026-12-10",
@@ -555,8 +560,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "68361429d4ee1ee267764383969c7b50db5122509300077c0270f18270a69ff3",
-    "modified": "2026-12-15",
+    "digest": "d1ff598b2784cb4841d54f842dfc0207c9c169cfe5053058eacf01d851ad76a2",
+    "modified": "2026-12-16",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1535,8 +1540,8 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "d2a01f20cc0ade8bd26a850f1899f819dbf84d85f0c463bdc12ea91cd2331190",
-    "modified": "2026-12-15",
+    "digest": "d0294607a3648111f6aff5b8f3099ff9987131edc235742f879767c15924c952",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
@@ -1590,8 +1595,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0826b0e1aa2fd27457f8bd4198a14019d32649cf4f90789b4a367c8e477fa3c6",
-    "modified": "2026-12-15",
+    "digest": "19e88c7c030b08072ed806935227c4f60f91f6c336434733cf26971cd4bb51c4",
+    "modified": "2026-12-16",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
