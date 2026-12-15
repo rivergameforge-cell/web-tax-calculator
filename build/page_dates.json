@@ -535,7 +535,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7073aff19bdecc6e5f06a4f01102e11acf6473a43a3103670597821d61fa3eb1",
+    "digest": "adf6ff7b6ebef6260c392bb3c563000a53a35cf45132f589cf24dd71ae242738",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1254,6 +1254,11 @@
     "modified": "2026-12-11",
     "published": "2026-12-11"
   },
+  "blog/unfair-dismissal-relief-deadline-2026.html": {
+    "digest": "5e627e4c26eece7889a870a4759082780c841e6a29409a60114652e01b608105",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/unpaid-highway-toll-surcharge-2026.html": {
     "digest": "dd2f29602542688856054f79ab3af904286353862a24c6d09f22c01d735f58fa",
     "modified": "2026-12-15",
@@ -1545,7 +1550,7 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "ba59040c636c5c631f0ace8386b3011857256c973939f84ee1c1836a817915e5",
+    "digest": "bfd194a8633ba79963685f46fda4b2edc4f1e29851e9233d344e6c589ee98c0d",
     "modified": "2026-12-15",
     "published": "2026-04-18"
   },
@@ -1555,7 +1560,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "985360f76fecaf765f7e7497639514aa1772a5551f264901f2edca6fba694483",
+    "digest": "e39288fb8368ee6c90c2cf612278dc9bf3d4d6853dbc872da924eec23f94d337",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
