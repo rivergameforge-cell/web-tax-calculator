@@ -429,6 +429,11 @@
     "modified": "2026-11-16",
     "published": "2026-11-08"
   },
+  "blog/health-dependent-registration-effective-date-2026.html": {
+    "digest": "250642445c673f89978531ac0d3c79aa46ff570d24f54188bd6798dc3d1dab4a",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/health-insurance-continuation-after-resignation.html": {
     "digest": "a963cb4601f9b38a650b2e236f962c2a5f2dd90bbe98f4c74d6207643ca97575",
     "modified": "2026-11-30",
@@ -530,7 +535,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "157f4b946266d6736a0c9bfa7883f609fbfe41548f37e660bfb6bf34c8292925",
+    "digest": "ace812c7e732c3926e59975214c970266e86cd4ad7372162c8e46b4216e6d9e5",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1480,8 +1485,8 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "f5bd3587605323ba7c4f3507ad60c2d72c1d4ffce2bbe0a1e42cbb437e693729",
-    "modified": "2026-12-13",
+    "digest": "f6dda634963b944dfcca2f30598eedd27207b82a5f572ea223d46e6602417520",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
@@ -1535,7 +1540,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ef80ab204877aa4f4de8a2593695b5a99c38ee3daf8bc983ae347c6235e52f4e",
+    "digest": "adcd67dea307a592518194048d3052ca76bea2072fe70b8f38458f48ba12b101",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
