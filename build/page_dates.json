@@ -545,7 +545,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5bd5eecd00f335fbae1709fb8dda076373a9307edf10707fb00e4217097fa202",
+    "digest": "42deb27d1b58444fb7b1ff0e89f14d339c1efe2646ca5ea2748de53c68908d95",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -868,6 +868,11 @@
     "digest": "ee900ea71344742ef3f6ba5134ad0ab8bbda524e20eeaadd60472a7f7e8abddb",
     "modified": "2026-12-11",
     "published": "2026-12-11"
+  },
+  "blog/night-work-break-pay-2026.html": {
+    "digest": "27dafd70052d665a34ff599f8f30b725b0081edf438892c10dfe4a451564df21",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
   },
   "blog/non-payroll-health-insurance-premium-2026.html": {
     "digest": "9f5eec1b66884e92e74eea247125bc09bd38e400076eec387f60815c5b9b096e",
@@ -1510,8 +1515,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "5ef15576309eccb54747a0fd1944ba5205e661bd86235eb002299420a63d73de",
-    "modified": "2026-12-14",
+    "digest": "e3cf9de70cac725c25802667fbbaa917a07dbda78b57ab96bc6c76b0346055fd",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1570,7 +1575,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8ba5ea2c4969f36c60b8361f779f1f122bfe0179602f6a9b1fd5003f557921d2",
+    "digest": "ddb5f989c9251e27828a20f250ba991b89b63abe3e4fad79a4af1dfb0ec7f735",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
