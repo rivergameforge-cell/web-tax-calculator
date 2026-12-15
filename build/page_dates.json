@@ -254,6 +254,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/driver-license-birthday-renewal-2026.html": {
+    "digest": "6c12474b81c7e1c7b7c802429d986c1f663802c22578c773e843ff67d124b7b3",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/dsr-calculation-guide.html": {
     "digest": "9b40781389181f4efb7b39e42801b04f2b10dcde52ac7dce340de81a8f1a64fc",
     "modified": "2026-10-22",
@@ -525,7 +530,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "883403ef621855abac27b89f922a21af1d528d1c039c0c0f6653a9a67f9b74a2",
+    "digest": "157f4b946266d6736a0c9bfa7883f609fbfe41548f37e660bfb6bf34c8292925",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1530,7 +1535,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8e0a4b8b9c935ab3863d9cf04177de094dfe248a896d06c17717cbf2024184e7",
+    "digest": "ef80ab204877aa4f4de8a2593695b5a99c38ee3daf8bc983ae347c6235e52f4e",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
@@ -1705,8 +1710,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "d0bdf14beb67dc16ca554505d69ce786e1cce86e06ebfa5349a6216f00ec63d2",
-    "modified": "2026-12-13",
+    "digest": "34ad0c3f5d652624d7b198043a23bf86d9cfe8dc27b248fc2dcad480a0622afc",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   }
 }
