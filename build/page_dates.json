@@ -209,6 +209,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/disability-pension-age-65-transition-2026.html": {
+    "digest": "41653a4d68d200f7f2004c9957293cf0ac5a5565c3b6ee81454c2cb2c82820d0",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/disabled-assistance-copayment-2026.html": {
     "digest": "ecd97e2d4e9d46020df68a3fbac9d91ecaca6bcab0c8dd8dd6b8ccc357a023d5",
     "modified": "2026-12-07",
@@ -550,7 +555,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5b5caa946955f199669fd8d800781d988e90f27186a37ee11ade63718b7f6b95",
+    "digest": "68361429d4ee1ee267764383969c7b50db5122509300077c0270f18270a69ff3",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1550,8 +1555,8 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "bbce2f5f5bced3590e4c496422b4ca9760e9554922bd461e26b33c57b597ae02",
-    "modified": "2026-12-14",
+    "digest": "f942ba8b0caa0432d44fffb6fc1065f48ea7ef2b6c6f89fa6017dbdb92c822bf",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
@@ -1585,7 +1590,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "28a03b280e9445718e184feaa2c394e2eb831533d94f841e16fd93204c988af6",
+    "digest": "0826b0e1aa2fd27457f8bd4198a14019d32649cf4f90789b4a367c8e477fa3c6",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
