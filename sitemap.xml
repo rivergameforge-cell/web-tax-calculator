@@ -1538,6 +1538,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/unemployment-benefit-180-paid-days-2026.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/unemployment-benefit-resignation-childcare-2026.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -2024,7 +2030,7 @@
   </url>
   <url>
     <loc>https://taxcalc.co.kr/income/salary.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

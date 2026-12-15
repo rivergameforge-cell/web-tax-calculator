@@ -560,7 +560,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d1ff598b2784cb4841d54f842dfc0207c9c169cfe5053058eacf01d851ad76a2",
+    "digest": "c22c79049cf728f48bd3da5647d90a56015b8a897a884b45b58469a5e585e2e1",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1264,6 +1264,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/unemployment-benefit-180-paid-days-2026.html": {
+    "digest": "d8e89996bc81d5388899cf51e1c86a13072a2b81df5b6cf0d3128bdce2355249",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/unemployment-benefit-resignation-childcare-2026.html": {
     "digest": "609d3ecbab0d596f1066a7f7ce979cb43efb3e6e110eb73acb94f435ab74e43f",
     "modified": "2026-12-10",
@@ -1580,8 +1585,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "7a40a7690400ca415f4dae61c725b420333d2909e10a7688d37d87fb111373ea",
-    "modified": "2026-12-14",
+    "digest": "d9a34342592e0eb594e06be16d3900a6fa4428e3a7a18b9bd8d803e61d4f7cae",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1595,7 +1600,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "19e88c7c030b08072ed806935227c4f60f91f6c336434733cf26971cd4bb51c4",
+    "digest": "40c9f17a04a7b87a0017dae7b9723a724049c6e104d039e63481c8efeee24ea6",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
