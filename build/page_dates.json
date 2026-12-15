@@ -109,6 +109,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/childcare-leave-severance-service-period-2026.html": {
+    "digest": "e381ca45b434e824e064fc84d2bc26ce4ab52ec0e889ec0514837bac84093bd2",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/city-gas-cashback-2026.html": {
     "digest": "fab8aff61959b649251de4f488cfc4ef98ec94a9f7d5af6cc5288f1456a8f964",
     "modified": "2026-10-06",
@@ -535,7 +540,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "adf6ff7b6ebef6260c392bb3c563000a53a35cf45132f589cf24dd71ae242738",
+    "digest": "b41a71afd66318c9243bbeec9cf4dc77d8cff9ba3b83e848ae0e02bd85296683",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1560,7 +1565,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e39288fb8368ee6c90c2cf612278dc9bf3d4d6853dbc872da924eec23f94d337",
+    "digest": "220b5cc1cba69ed716a9523b688f19c8b3959bdddf25709cafad17b4372ba1fa",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
