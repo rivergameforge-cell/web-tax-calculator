@@ -59,6 +59,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/cash-gift-tax-filing-deadline-2026.html": {
+    "digest": "737cf8549009d0bf0951ca1b8e4bac3ea1cc2873d0c2eaa4210785ea89e1f6d4",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/cash-receipt-mandatory-issuance-2026.html": {
     "digest": "51bc56c9a9280c74ddddd2e0022adb6591794d98a050ce6ab309961f75b1c6a3",
     "modified": "2026-11-30",
@@ -520,7 +525,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "357a446bc9ff80ce2bca690138f1a9f379cb965fe82f7bde96083c468ebeae10",
+    "digest": "883403ef621855abac27b89f922a21af1d528d1c039c0c0f6653a9a67f9b74a2",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1525,13 +1530,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0f8e14ed9e8f4d5fc223ecb9471b2e65517c7c3ca983a205e1fced1e4b9ed877",
+    "digest": "8e0a4b8b9c935ab3863d9cf04177de094dfe248a896d06c17717cbf2024184e7",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "d0b078697ff0cc616dc2641b14ec9c994180dbe844f901f5afa47743139f1eed",
-    "modified": "2026-12-13",
+    "digest": "3784941ce6fcdfe4d38d14f8f969bc20c99aff7e1aa17e0e08d4df9aa1df388d",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
