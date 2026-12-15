@@ -535,7 +535,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "153a111260e716ae4080093c250dc9925865947c16bc3af0b72a04e2f75da788",
+    "digest": "7073aff19bdecc6e5f06a4f01102e11acf6473a43a3103670597821d61fa3eb1",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -578,6 +578,11 @@
     "digest": "abe446d13988f84b004fdf1ad8ea332afe8c70ae2598bfad142ba853f02153d9",
     "modified": "2026-11-10",
     "published": "2026-06-20"
+  },
+  "blog/inherited-account-autopay-restrictions-2026.html": {
+    "digest": "cbad76ef97fe6dcb88464bd52394ed2023def5f53444628094f0ab20bf3efeef",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
   },
   "blog/inherited-home-acquisition-tax-2026.html": {
     "digest": "3b6179594fd76797f6022ff24aced6f7f3f38a6517cb94504d061e2a85b07b05",
@@ -1550,7 +1555,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3e99fdc3a46126c538951c30169021c87b9c75b44ad07994200c72311d1bb181",
+    "digest": "985360f76fecaf765f7e7497639514aa1772a5551f264901f2edca6fba694483",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
@@ -1560,8 +1565,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "1f4fe9ac60f3fb3c030318798286e78722f6e620438fbc9751c175f9953150da",
-    "modified": "2026-12-13",
+    "digest": "c350360e0c19c2c6cb6fddf6433c89e9176457600e2ebf2a74987cfcfef51cd2",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
