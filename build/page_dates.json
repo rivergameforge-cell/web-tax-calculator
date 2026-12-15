@@ -545,7 +545,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "42deb27d1b58444fb7b1ff0e89f14d339c1efe2646ca5ea2748de53c68908d95",
+    "digest": "a57f2b6b309d4c931e9eee443e489373f189004b1702500f5a26b9688e42c9b2",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -713,6 +713,11 @@
     "digest": "5cc72412a9eb73e719b0eebba773f5eed8c74d8f7a4144286bbfdb0bfdd57f34",
     "modified": "2026-11-17",
     "published": "2026-11-17"
+  },
+  "blog/mandatory-auto-insurance-gap-penalty-2026.html": {
+    "digest": "7a00c66ef64f5f719718399c4c592b6a0d396a13a6c74152264ba782540f471b",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
   },
   "blog/marriage-birth-gift-tax-deduction.html": {
     "digest": "6cce991f686afce10d02845c37d841ec1d144a28ed5604e43dcec0806b9f713a",
@@ -1575,7 +1580,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ddb5f989c9251e27828a20f250ba991b89b63abe3e4fad79a4af1dfb0ec7f735",
+    "digest": "1657962c8f3a9e2500c7b33ae13f12954ad0b13788aa012d18fb79d734b84160",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
@@ -1750,7 +1755,7 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "34ad0c3f5d652624d7b198043a23bf86d9cfe8dc27b248fc2dcad480a0622afc",
+    "digest": "c07e86765e844ea4f0d87ca6d9d998f6fd009324344709b767c97252d4539f41",
     "modified": "2026-12-15",
     "published": "2026-04-18"
   }
