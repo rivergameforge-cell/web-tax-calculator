@@ -535,7 +535,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "ace812c7e732c3926e59975214c970266e86cd4ad7372162c8e46b4216e6d9e5",
+    "digest": "e6eac6d608f29a4b74ec01059b4ec414b5bf65acf28474b96c811534df0e1a66",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1229,6 +1229,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/unemployment-benefits-late-claim-window-2026.html": {
+    "digest": "f73c48d5b3e4d1605c98c853681c3353ca66e4430ddc362f0f61a6f9a45f4ddb",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/unemployment-pension-credit-2026.html": {
     "digest": "31c842aca054a3aee0fea076fcbde06728911a811b3a140687f4338051b6b7c4",
     "modified": "2026-12-01",
@@ -1530,7 +1535,7 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "72122e49f1aac64dfd468ca705700375cdf269b69a8e31740555af7b996087e3",
+    "digest": "ba59040c636c5c631f0ace8386b3011857256c973939f84ee1c1836a817915e5",
     "modified": "2026-12-15",
     "published": "2026-04-18"
   },
@@ -1540,7 +1545,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "adcd67dea307a592518194048d3052ca76bea2072fe70b8f38458f48ba12b101",
+    "digest": "c319956f5c8ae1f878bbd70b0a8fde76122833527d20b37da86d75b221321a2d",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
