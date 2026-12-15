@@ -449,6 +449,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/health-insurance-overpayment-offset-2026.html": {
+    "digest": "9317eb2c43809df0e92e24ad920e33d99b0f5b06a773a8aaa12960c586e9c864",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/health-practice-incentive-preventive-management-2026.html": {
     "digest": "e5fc5a11638e6b522e4fda22de607d4b55d171e88729781e8ad5d8d4b75a4c13",
     "modified": "2026-12-10",
@@ -540,7 +545,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "b41a71afd66318c9243bbeec9cf4dc77d8cff9ba3b83e848ae0e02bd85296683",
+    "digest": "5bd5eecd00f335fbae1709fb8dda076373a9307edf10707fb00e4217097fa202",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1510,7 +1515,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "f6dda634963b944dfcca2f30598eedd27207b82a5f572ea223d46e6602417520",
+    "digest": "d2a01f20cc0ade8bd26a850f1899f819dbf84d85f0c463bdc12ea91cd2331190",
     "modified": "2026-12-15",
     "published": "2026-04-18"
   },
@@ -1565,7 +1570,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "220b5cc1cba69ed716a9523b688f19c8b3959bdddf25709cafad17b4372ba1fa",
+    "digest": "8ba5ea2c4969f36c60b8361f779f1f122bfe0179602f6a9b1fd5003f557921d2",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
