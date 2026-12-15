@@ -535,7 +535,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e6eac6d608f29a4b74ec01059b4ec414b5bf65acf28474b96c811534df0e1a66",
+    "digest": "153a111260e716ae4080093c250dc9925865947c16bc3af0b72a04e2f75da788",
     "modified": "2026-12-15",
     "published": "2026-05-05"
   },
@@ -1249,6 +1249,11 @@
     "modified": "2026-12-11",
     "published": "2026-12-11"
   },
+  "blog/unpaid-highway-toll-surcharge-2026.html": {
+    "digest": "dd2f29602542688856054f79ab3af904286353862a24c6d09f22c01d735f58fa",
+    "modified": "2026-12-15",
+    "published": "2026-12-15"
+  },
   "blog/unused-annual-leave-promotion-pay-2026.html": {
     "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
     "modified": "2026-12-08",
@@ -1545,7 +1550,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c319956f5c8ae1f878bbd70b0a8fde76122833527d20b37da86d75b221321a2d",
+    "digest": "3e99fdc3a46126c538951c30169021c87b9c75b44ad07994200c72311d1bb181",
     "modified": "2026-12-15",
     "published": "2026-04-02"
   },
@@ -1715,8 +1720,8 @@
     "published": "2026-04-18"
   },
   "vehicle/overdue.html": {
-    "digest": "70c0ff96fe15251748b4e88570bc9350224a8224a92a94ad8589d73048096c79",
-    "modified": "2026-12-13",
+    "digest": "da44f4957e80c3fbd0d95169af2f39f97bfb7c20f0b40251a8f13aa6663a0e77",
+    "modified": "2026-12-15",
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
