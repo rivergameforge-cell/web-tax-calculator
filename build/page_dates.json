@@ -580,7 +580,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a76ad594b275d9808cf49ec9da1abf45b5716c39a046838dbc543cdddb3b42b1",
+    "digest": "73233aa68ac999a994d02d2d2bf54fee9b2261dd4696866530dad3893cc5d365",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -968,6 +968,11 @@
     "digest": "f505d31c5c0e4a1fa7b089e1ecc4f532f1cb7a1f8327e97518f4f9610bdd85f2",
     "modified": "2026-12-01",
     "published": "2026-12-01"
+  },
+  "blog/orthodontics-tax-credit-chewing-disorder-2026.html": {
+    "digest": "87f30d28a1ac62ea84e5c133a44826d0010a15eaf30f72ab9dcb41af48c42fcb",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
   },
   "blog/other-income-tax-8-8-guide.html": {
     "digest": "e3cdbabc1c6b49edf616b482703bff6ff230baece0e7420b9f1f67ca26e088ef",
@@ -1635,7 +1640,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f15dfc444f92f035b6e31dd5a7d93bb61dd1533fdce8c9793ecdb8f1d22204ce",
+    "digest": "f2b343ae0f34d3c0c17e4b6f5b73fc19be4e776b3ed005268ea5c3706ad79110",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
