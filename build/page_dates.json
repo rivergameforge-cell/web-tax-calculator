@@ -394,6 +394,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/fertility-treatment-leave-paid-days-2026.html": {
+    "digest": "561fa70c10ede5d1bc82b61a5daa8af1c60a61b1350958b2d3f9ff5c14c54982",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/fertility-treatment-tax-credit-2026.html": {
     "digest": "697406310bf821efe8a5cd56762d1b81f28040b02dabed43df3ddb46099191ad",
     "modified": "2026-12-03",
@@ -585,7 +590,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "345e91c4339ae1d3bb7e987f2ce53f375428cd5a523739a82d3bc2d5284dc15c",
+    "digest": "4caf0b4668bbc755491d621ece8d90ac1b169944c3e55e97c866b743141ca608",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1645,7 +1650,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "8378a14769a2bddd677693e6962ea10c6175c93a955e2488889ca60e8d063a7d",
+    "digest": "52f91515832b42a3484d1d3b1d3310f6e835a44ea1a17933685a26f00cd82d00",
     "modified": "2026-12-16",
     "published": "2026-04-18"
   },
@@ -1660,7 +1665,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3b706adf36b6233e8a77fe5f0d0ccc6d827f45385e0b0a022e62016f708500bf",
+    "digest": "b28056a7e9ca95d73b686eac68384449438bc810ad41b535520565ef22c6d5d0",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
