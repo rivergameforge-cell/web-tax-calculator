@@ -354,6 +354,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/employment-contract-signed-no-copy-2026.html": {
+    "digest": "0a37ab17d3da1063dbe97296f79e1ffd230c296556569c40b8420f11ce5c06c0",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/employment-separation-certificate-ten-day-request-2026.html": {
     "digest": "3b0e3f2945f53988aa8bdc8e028502f8f9f3d3dc2c0da0d8b5da106997998d88",
     "modified": "2026-12-16",
@@ -580,7 +585,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "73233aa68ac999a994d02d2d2bf54fee9b2261dd4696866530dad3893cc5d365",
+    "digest": "d85dbfe59901a8248442f56e437abaff5399284d0051100045f803236eddcb59",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1580,8 +1585,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "e3cf9de70cac725c25802667fbbaa917a07dbda78b57ab96bc6c76b0346055fd",
-    "modified": "2026-12-15",
+    "digest": "eeb4f5e88ad386327416b2fd54f5c3a77ae52731f94db9a0213533e395a8e170",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1640,7 +1645,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f2b343ae0f34d3c0c17e4b6f5b73fc19be4e776b3ed005268ea5c3706ad79110",
+    "digest": "6c250865783324f68ecb7b443a1b1cfd75b96c6525b73715dac5668bdd7786b4",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
