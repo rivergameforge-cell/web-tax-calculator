@@ -565,7 +565,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d88152de01ada15fbc386143d129ddeddd338064a543fada92b562295de69877",
+    "digest": "762f6b4167fd72e7e46d9e352eba57d7aa44d2e4a1737823c39060137e94c052",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -998,6 +998,11 @@
     "digest": "0e5841d8f28403ce29a3b00bc0b9c657c90ab622558bd0755c41aa88cacde5c3",
     "modified": "2026-11-10",
     "published": "2026-05-19"
+  },
+  "blog/passport-fee-adult-child-pages-2026.html": {
+    "digest": "972e9958a25bd76318ad0007a22e33117b9a32b52541d4d294c967d8ffa52292",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
   },
   "blog/pension-early-claim-reduction-2026.html": {
     "digest": "47309a22093398182c425bd359d5b83b3e46bee63309354a8e8546aa90585aa5",
@@ -1525,8 +1530,8 @@
     "published": "2026-04-18"
   },
   "income/customs.html": {
-    "digest": "3f70f74293d930a8494ecd7122658fbed7777a87e8420ebf329b6da200152338",
-    "modified": "2026-12-13",
+    "digest": "6d3a37d59bdf96800b6e91f27c1ac8f388eb3961ba0a2782dabcd8990e55b3a6",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "income/daily-worker.html": {
@@ -1605,7 +1610,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3311b9c42f722d6d328e6b83bd1becf2bbbf74d3ebefb18b2f3d851ebed7dd10",
+    "digest": "6c84806f416def1c6e9c5f9f28dab4b2a4ab6363919e49de3578bf5e77eb6d8d",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
