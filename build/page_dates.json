@@ -309,6 +309,11 @@
     "modified": "2026-10-22",
     "published": "2026-08-11"
   },
+  "blog/earned-income-withholding-receipt-last-pay-deadline-2026.html": {
+    "digest": "c100664568fe59ba6a14641b95f8977017371a0f14a90cb76573443fbe4a700d",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/education-benefit-income-threshold-2027.html": {
     "digest": "cea7910de8db3543a10dcfd327411696da7d77763a9a7ee344f9fdae27d02de1",
     "modified": "2026-12-05",
@@ -560,7 +565,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c22c79049cf728f48bd3da5647d90a56015b8a897a884b45b58469a5e585e2e1",
+    "digest": "d88152de01ada15fbc386143d129ddeddd338064a543fada92b562295de69877",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1600,7 +1605,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "40c9f17a04a7b87a0017dae7b9723a724049c6e104d039e63481c8efeee24ea6",
+    "digest": "3311b9c42f722d6d328e6b83bd1becf2bbbf74d3ebefb18b2f3d851ebed7dd10",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
