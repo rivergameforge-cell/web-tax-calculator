@@ -580,7 +580,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "2d89a047dc18df1a2e70bcceef01a4fea28ab57c6ad8320160bd8e06b8542a5e",
+    "digest": "a76ad594b275d9808cf49ec9da1abf45b5716c39a046838dbc543cdddb3b42b1",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -643,6 +643,11 @@
     "digest": "09b6e7df53489ae781db10a9d5238a22f8f6b2e2d9c13d4c3817b4f681ae5cab",
     "modified": "2026-10-22",
     "published": "2026-10-14"
+  },
+  "blog/international-driving-permit-validity-fee-2026.html": {
+    "digest": "cae6375be5006f8b09ddbb08507b674bfc23efbb76bcde7e8951a6066d9b91dd",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
   },
   "blog/irp-why-start-young.html": {
     "digest": "64c0d2391e299e5d4520d19f0c928b4f5ac95b526a2b22e6c0578b343ae88e5b",
@@ -1550,7 +1555,7 @@
     "published": "2026-04-18"
   },
   "income/customs.html": {
-    "digest": "6d3a37d59bdf96800b6e91f27c1ac8f388eb3961ba0a2782dabcd8990e55b3a6",
+    "digest": "95c51300e4949ecd190183767ba33c4eb671841b9fc8ff6f21c63efcfe9095db",
     "modified": "2026-12-16",
     "published": "2026-04-18"
   },
@@ -1630,7 +1635,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c1255bb296fd42d2a4ad7294bc20b5689baeaa84f2ad0f2e5b52beb9a5d3fd70",
+    "digest": "f15dfc444f92f035b6e31dd5a7d93bb61dd1533fdce8c9793ecdb8f1d22204ce",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
