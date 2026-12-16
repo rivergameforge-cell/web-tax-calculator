@@ -565,7 +565,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "762f6b4167fd72e7e46d9e352eba57d7aa44d2e4a1737823c39060137e94c052",
+    "digest": "5ff374058fd5a48db267a953d1f4710076343ac3aff2f6823562530e5c10a1c7",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1369,6 +1369,11 @@
     "modified": "2026-11-10",
     "published": "2026-05-19"
   },
+  "blog/vehicle-registration-certificate-copy-or-original-2026.html": {
+    "digest": "2fcee6a5311eb060345d8fa5c74260eed4027e9f6354c8d7aa974fe09c96f1a5",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/vehicle-tax-annual-prepayment-discount.html": {
     "digest": "3e1d8162b471a472993feba179493459a4317ae7863707d190ac64a64035f465",
     "modified": "2026-12-01",
@@ -1610,7 +1615,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6c84806f416def1c6e9c5f9f28dab4b2a4ab6363919e49de3578bf5e77eb6d8d",
+    "digest": "21311b766106210e9848d3fc84332d57d3f2fc71b107392b9eaed4cfb1fb7533",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
@@ -1785,8 +1790,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "c07e86765e844ea4f0d87ca6d9d998f6fd009324344709b767c97252d4539f41",
-    "modified": "2026-12-15",
+    "digest": "fb8c2540fab532d0f6fe981117d3d964dd199d62e39bb07ba5036cc233b5546b",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   }
 }
