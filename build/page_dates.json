@@ -590,8 +590,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4caf0b4668bbc755491d621ece8d90ac1b169944c3e55e97c866b743141ca608",
-    "modified": "2026-12-16",
+    "digest": "a6ab3756d03ea74618f9bb3351b0db617642177dd380c4c86347c5a6ed82f725",
+    "modified": "2026-12-17",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -888,6 +888,11 @@
     "digest": "c376d31e269e10730160b15292e6027dcedf1bfac10a110f891deccbe540a242",
     "modified": "2026-12-05",
     "published": "2026-12-05"
+  },
+  "blog/national-pension-standard-age-first-month-2026.html": {
+    "digest": "3051b4b139f3c615dacfa42397285b33d8bff96c3f27c191ff1118f765d5c392",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
   },
   "blog/national-pension-survivor-overlap-2026.html": {
     "digest": "cfad5b3848934da0bfa71dca17ffc3657b3eec51e2283adbcf0896d63ed21fef",
@@ -1630,8 +1635,8 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "f942ba8b0caa0432d44fffb6fc1065f48ea7ef2b6c6f89fa6017dbdb92c822bf",
-    "modified": "2026-12-15",
+    "digest": "86167d390e2bbf7906bbd8d71f2cc4e55dcff8757c819a0304dff7d1c864b943",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
@@ -1665,8 +1670,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b28056a7e9ca95d73b686eac68384449438bc810ad41b535520565ef22c6d5d0",
-    "modified": "2026-12-16",
+    "digest": "d93674237471571d3bb155870061a5f4509948418633625ccd709f6cfc69073a",
+    "modified": "2026-12-17",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
