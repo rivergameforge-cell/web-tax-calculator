@@ -439,6 +439,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/four-hour-shift-break-opt-out-2026.html": {
+    "digest": "14a66afbbf59f7ca6a073ceaba743143a84f94667a990e11c89e72e6e92fe174",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/four-major-insurance-guide.html": {
     "digest": "214d5a0272a320b8bc47b6464e590d44acc651c9bc2c7631925d6f482d2cc7ad",
     "modified": "2026-10-22",
@@ -590,7 +595,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "a6ab3756d03ea74618f9bb3351b0db617642177dd380c4c86347c5a6ed82f725",
+    "digest": "bcf1fb0a40c3d31d7734df5b124a25b967be074263f91307a9d93ef50056f3af",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1610,8 +1615,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "eeb4f5e88ad386327416b2fd54f5c3a77ae52731f94db9a0213533e395a8e170",
-    "modified": "2026-12-16",
+    "digest": "6fb35d31206a95146770951f4c87dcd228c2de6b7c9aa05ba5f19a768abae91c",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1670,7 +1675,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d93674237471571d3bb155870061a5f4509948418633625ccd709f6cfc69073a",
+    "digest": "aca9ac0c3028387d03ca7fef2e22e1fe5e5739212bb4b5628af4539799efa601",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
