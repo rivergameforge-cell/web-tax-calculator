@@ -354,6 +354,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/employment-separation-certificate-ten-day-request-2026.html": {
+    "digest": "3b0e3f2945f53988aa8bdc8e028502f8f9f3d3dc2c0da0d8b5da106997998d88",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/employment-success-incentive-six-twelve-months-2026.html": {
     "digest": "4a43c396d54b7038b132dfdd8f2a4f64dc036c6dce884fb04fc611164e75e92e",
     "modified": "2026-12-10",
@@ -570,7 +575,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "caf579873b56cfc573e808887ab5a5d9ea60a711342dc620ee41ae483174f254",
+    "digest": "05adf91722fea1fc650ff365413514cadf81227cf0d89573cb5610c5cf56ed7b",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1610,8 +1615,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "bfd194a8633ba79963685f46fda4b2edc4f1e29851e9233d344e6c589ee98c0d",
-    "modified": "2026-12-15",
+    "digest": "cf1779991203cfdb7ee7635def4d48bdadf37f2fb0dfd3d2b12fc576a45a0576",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -1620,7 +1625,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5ca3f0e57b78a042f53accdfefc3a6eb28e464a0604217f23dd7a0b47260db87",
+    "digest": "06d0f8eb603e91eed701d97fe214e7b490c3d52b85192d7e0e9c5a8b1e460feb",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
