@@ -585,7 +585,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "59a46bc72aafb91d707c0a5ec268aad9347cd7a540dfeb570ac8b5d5d5ebd5c6",
+    "digest": "18dfb2bc44ebef363d567564d334ad02d2c828016383f39ecfc81c9461c6ed78",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -958,6 +958,11 @@
     "digest": "cda0e4cef59a05bd30525073abf523d876fb31ce2d5f06c02f7aa1d0ebe10b74",
     "modified": "2026-12-13",
     "published": "2026-12-13"
+  },
+  "blog/nursing-home-bill-noncovered-meals-2026.html": {
+    "digest": "14023a5c55f9096ac34526ab7c2042ad38f8a54db1e34c8987e842ba3bdd5a0c",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
   },
   "blog/october-vat-preliminary-notice.html": {
     "digest": "e0bbf6733556b8be35eb28ce1575b0dd6038065d60e1a65599e5ebb28b86a43e",
@@ -1595,7 +1600,7 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "d0294607a3648111f6aff5b8f3099ff9987131edc235742f879767c15924c952",
+    "digest": "a3b97835ac2347002b4aa0a86ba39645ed80ad2d331c033e399f4c2140cd0405",
     "modified": "2026-12-16",
     "published": "2026-04-18"
   },
@@ -1650,7 +1655,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f0c5f50e325563be18363b145745401e82fced301b115a0148878bba118c9c1c",
+    "digest": "8795f426689b8071af38c123897fae71fb9cccef0db89db64f0b4a14e990ab2c",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
