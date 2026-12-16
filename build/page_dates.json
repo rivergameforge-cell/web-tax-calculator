@@ -509,6 +509,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/home-lease-renewal-request-window-2026.html": {
+    "digest": "2d630cc966289efe32e7dc34e828a5d2e240c71a18d275289039995455dfa9d0",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/hope-return-store-demolition-fee-eligibility-2026.html": {
     "digest": "7ac1c8db8478f8ade0262928a6f54d1eaafa01c3e1f3f82dfbc1ae39b31d7463",
     "modified": "2026-12-11",
@@ -575,7 +580,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "05adf91722fea1fc650ff365413514cadf81227cf0d89573cb5610c5cf56ed7b",
+    "digest": "2d89a047dc18df1a2e70bcceef01a4fea28ab57c6ad8320160bd8e06b8542a5e",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1625,7 +1630,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "06d0f8eb603e91eed701d97fe214e7b490c3d52b85192d7e0e9c5a8b1e460feb",
+    "digest": "c1255bb296fd42d2a4ad7294bc20b5689baeaa84f2ad0f2e5b52beb9a5d3fd70",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
@@ -1715,8 +1720,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "ee08b99ac1929872014ac8b49e946b9996b7ea078c58f365a73b30e1934ee927",
-    "modified": "2026-12-14",
+    "digest": "b2774fdda806b9fc5931156b7d74c559467b9807ef183c15d72acc6211f2a208",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
