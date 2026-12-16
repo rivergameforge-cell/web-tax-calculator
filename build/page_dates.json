@@ -585,7 +585,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "18dfb2bc44ebef363d567564d334ad02d2c828016383f39ecfc81c9461c6ed78",
+    "digest": "345e91c4339ae1d3bb7e987f2ce53f375428cd5a523739a82d3bc2d5284dc15c",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -778,6 +778,11 @@
     "digest": "aabc1c46e61d22b126960280d6337b3cdec8a1be13abfc7746857beb3112f0d6",
     "modified": "2026-12-05",
     "published": "2026-12-05"
+  },
+  "blog/maternity-leave-pay-first-60-days-2026.html": {
+    "digest": "dae43944214f7c6bd805e89543cb44afc671926f318e3f20cedd0051729319de",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
   },
   "blog/medical-expense-tax-credit-3-percent.html": {
     "digest": "7658079a1d978973a44b5d287f6c7f8192f2a5c75ae3347c952392f7015c14f0",
@@ -1640,7 +1645,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "d9a34342592e0eb594e06be16d3900a6fa4428e3a7a18b9bd8d803e61d4f7cae",
+    "digest": "8378a14769a2bddd677693e6962ea10c6175c93a955e2488889ca60e8d063a7d",
     "modified": "2026-12-16",
     "published": "2026-04-18"
   },
@@ -1655,7 +1660,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8795f426689b8071af38c123897fae71fb9cccef0db89db64f0b4a14e990ab2c",
+    "digest": "3b706adf36b6233e8a77fe5f0d0ccc6d827f45385e0b0a022e62016f708500bf",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
