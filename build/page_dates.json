@@ -585,7 +585,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d85dbfe59901a8248442f56e437abaff5399284d0051100045f803236eddcb59",
+    "digest": "59a46bc72aafb91d707c0a5ec268aad9347cd7a540dfeb570ac8b5d5d5ebd5c6",
     "modified": "2026-12-16",
     "published": "2026-05-05"
   },
@@ -1424,6 +1424,11 @@
     "modified": "2026-12-08",
     "published": "2026-12-08"
   },
+  "blog/vehicle-title-transfer-sale-vs-gift-2026.html": {
+    "digest": "7ab0a479dcebe221404101c2ca95a2bb42a8de535808ba522cfd49c5760050a2",
+    "modified": "2026-12-16",
+    "published": "2026-12-16"
+  },
   "blog/wage-arrears-delay-interest-2026.html": {
     "digest": "b8dbf6257a732f04db308e44b23de53b90b78b661e8e25e9e54c99fbf6c7b5f3",
     "modified": "2026-12-07",
@@ -1645,7 +1650,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6c250865783324f68ecb7b443a1b1cfd75b96c6525b73715dac5668bdd7786b4",
+    "digest": "f0c5f50e325563be18363b145745401e82fced301b115a0148878bba118c9c1c",
     "modified": "2026-12-16",
     "published": "2026-04-02"
   },
@@ -1795,8 +1800,8 @@
     "published": "2026-04-18"
   },
   "vehicle/acquisition.html": {
-    "digest": "3c093261f57ccb96326fd92734aade9336175d2845c48d1c925788c401a26089",
-    "modified": "2026-12-13",
+    "digest": "31d9e101217f2a3d233c3ed11825a1e66938e0fbb20a7117ab9a3c046afd65e1",
+    "modified": "2026-12-16",
     "published": "2026-04-18"
   },
   "vehicle/buying.html": {
