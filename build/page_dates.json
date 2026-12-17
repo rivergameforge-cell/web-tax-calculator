@@ -124,6 +124,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/city-gas-discount-midmonth-proration-2026.html": {
+    "digest": "59ae1cd44283c36d6824ace3c73f071719d7c4aa4edc12e25ac18f7ced5e0db2",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/closed-merchant-card-fee-refund.html": {
     "digest": "c786960ddcab5d82fc5131734d209accad7b36e203bb122e4263fcc4c953fe4d",
     "modified": "2026-11-18",
@@ -605,7 +610,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "746a122dfd0e7add27f169d948ec522a0db48febc0b62259b4f50930abb964c4",
+    "digest": "8ef3249592f5bc3644f52d7af247e479a8c3b62984c9dd325249c97bdc32a7ef",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1685,8 +1690,8 @@
     "published": "2026-04-18"
   },
   "income/rent-credit.html": {
-    "digest": "b0f5c01cc7ce9cf9ac9fafbff92741f69e810f291f4dce359a73540f53586025",
-    "modified": "2026-12-13",
+    "digest": "8bea6b3f890e0df532034f2b332f209f7f467935b2edd4f4a4f79724e232e926",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "income/retirement.html": {
@@ -1710,7 +1715,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "43bee9c36beb47fdbac59028e01556a399006d1838651e826892ea37bc4737e7",
+    "digest": "c107b26ca92273490abca36ba06b2a26deb30bf1ed3ac2f87e69545d7e43edbf",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
