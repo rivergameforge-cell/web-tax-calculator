@@ -229,6 +229,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/disability-highpass-prepaid-discount-timing-2026.html": {
+    "digest": "ee24fe684bdf585ffd1140677263e99b96e3958f840a7cabdeb52f3eca1c417a",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/disability-pension-age-65-transition-2026.html": {
     "digest": "41653a4d68d200f7f2004c9957293cf0ac5a5565c3b6ee81454c2cb2c82820d0",
     "modified": "2026-12-15",
@@ -620,7 +625,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "acdc4687e83852167b8925ad2dd133595803448b6257fec16b677c46edb65637",
+    "digest": "0cb0a4a5a820934b6027720786509a79a30aab7fec8e81e844b60a3bb3fea1c3",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1730,7 +1735,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "53ccdacd5f863b6154aa3d37b562bb2221a9e72ffff0ecf97e07ade56cb689e0",
+    "digest": "4ec17d90528c368c32ab0eb2149192d9a42ed13a1b5edfca598a722d8960cd48",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
@@ -1905,7 +1910,7 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "be23b2a12c520f19ce26544818d5789e35298ce06282c29df50a0135a645a310",
+    "digest": "b2ae7afd7ebf7e95f021bd267c7ecfe81e235a53c7464e835b4ab320ac36e582",
     "modified": "2026-12-17",
     "published": "2026-04-18"
   }
