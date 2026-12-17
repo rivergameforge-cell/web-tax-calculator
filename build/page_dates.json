@@ -349,6 +349,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/electricity-severe-disability-winter-cap-2026.html": {
+    "digest": "4b67521e5ffe399698f77eb84b57fc6a7114e51992b50cca75368c3e9f0ff289",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/electronic-donation-receipt-hometax-missing-2026.html": {
     "digest": "b210c818767f58a3e0a0ef038e39457e807137b2072ab4acdd6147a760c43d97",
     "modified": "2026-12-12",
@@ -610,7 +615,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8ef3249592f5bc3644f52d7af247e479a8c3b62984c9dd325249c97bdc32a7ef",
+    "digest": "f6dbe0ef4bbdb4344fc2e58fea2c73e68293f627ff836bf3f67e1231fa7ed1e2",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1700,7 +1705,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "8877cb54267042bb65185751a33f3dafc380205e9c771e258bdcd103b8300098",
+    "digest": "484d04bef654547d1ee913b6fa7439ed2aae0b710a5a96497127a0ca606a8ad7",
     "modified": "2026-12-17",
     "published": "2026-04-18"
   },
@@ -1715,7 +1720,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c107b26ca92273490abca36ba06b2a26deb30bf1ed3ac2f87e69545d7e43edbf",
+    "digest": "424aab66ee6aaa08a44efea4c09ed2b53fc27771d2dd2afbed2820a776436756",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
