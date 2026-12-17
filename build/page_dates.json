@@ -605,7 +605,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "3324f5c7d89147ca1f17bfcc8395cb0ef9aa44549355f29cb8e47fb3aa2bf22b",
+    "digest": "7afbcde76167e22d02a4c8482a329ea17148b7c2ae4c371a0a742c32eb615cc8",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1249,6 +1249,11 @@
     "modified": "2026-10-22",
     "published": "2026-05-05"
   },
+  "blog/severance-payment-fourteen-day-agreement-2026.html": {
+    "digest": "c855b6d8df62b15c945cace3c458ea451f5525c3d07e47879efa1837900b4e61",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/shutdown-allowance-average-wage-2026.html": {
     "digest": "38703cf54957673630e286f15d4230b55999c414c79be34198b8888b4c62d14c",
     "modified": "2026-12-03",
@@ -1685,8 +1690,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "cf1779991203cfdb7ee7635def4d48bdadf37f2fb0dfd3d2b12fc576a45a0576",
-    "modified": "2026-12-16",
+    "digest": "0d4fba070f072e814553b6df22f15646214a171d8aeae9121968a814cbd62f0c",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -1695,7 +1700,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "839264f449e7019f57d7488fc8321ddc06c496bd4d07437b5ba7c650fab4d7fd",
+    "digest": "47916305ff13430c12782734eea4f44133f786815ad9fab5b67add77fb4f9946",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
