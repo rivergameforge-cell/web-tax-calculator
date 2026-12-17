@@ -625,7 +625,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0cb0a4a5a820934b6027720786509a79a30aab7fec8e81e844b60a3bb3fea1c3",
+    "digest": "98a97012d309cf646bfe05155dad236a10b7483db3c855ab23ae3a57f1de5fde",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -718,6 +718,11 @@
     "digest": "9eb78d6e3874238fea522cab33bd99b375889b531ad0cff66c7415171822bc57",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/jeonse-notice-delivery-proof-2026.html": {
+    "digest": "50f1523e5775640e2feeb4d006f2863b355b10cbd8bc552751c7c449cb8f2e2e",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
   },
   "blog/job-seeking-allowance-part-time-income-2026.html": {
     "digest": "7b4865446d7de5da5de5f37ef30a65ac0023bddddfb07ec188512b81d111f802",
@@ -1735,7 +1740,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4ec17d90528c368c32ab0eb2149192d9a42ed13a1b5edfca598a722d8960cd48",
+    "digest": "bd6724251beb3c1b020083549f2b51cb6efaaf7bfda590221eb8b1e583ca282f",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
