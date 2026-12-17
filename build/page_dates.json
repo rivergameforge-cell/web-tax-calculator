@@ -19,6 +19,11 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/basic-pension-couple-reduction-both-eligible-2026.html": {
+    "digest": "d5f9e08113e3b490bb50ad5c77f725cfe7fb580f706e0ebc37210dc3718ec1b4",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/basic-pension-mobile-bill-discount-2026.html": {
     "digest": "45741b707e89748e597cf8829fe4a9fdec7d4aa24160c05faaa86617dfef4aa6",
     "modified": "2026-12-13",
@@ -615,7 +620,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f6dbe0ef4bbdb4344fc2e58fea2c73e68293f627ff836bf3f67e1231fa7ed1e2",
+    "digest": "f28a7bb507b33cf1625179193a3506061d037779f65d34451843cb2e3f9aaab4",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1685,7 +1690,7 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "d10b26396a27d71e433efd9c5134247d563db098c890a9bde8cbd949b9d6b1f1",
+    "digest": "ce14f50a934f72babe1d8aa4b2af5ad1bf146367b99743f82a0b407e79a0d403",
     "modified": "2026-12-17",
     "published": "2026-04-18"
   },
@@ -1720,7 +1725,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "424aab66ee6aaa08a44efea4c09ed2b53fc27771d2dd2afbed2820a776436756",
+    "digest": "3498fae9badce2d148ea125db1786a373860e5da734e012a1d51a06dbc981675",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
