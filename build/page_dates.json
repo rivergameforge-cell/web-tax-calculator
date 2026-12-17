@@ -625,8 +625,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "98a97012d309cf646bfe05155dad236a10b7483db3c855ab23ae3a57f1de5fde",
-    "modified": "2026-12-17",
+    "digest": "2dede921878323d64581bc28b0b791211ba5e1358d8bce61791e7a4bcb12b280",
+    "modified": "2026-12-18",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -953,6 +953,11 @@
     "digest": "b28cd427478a2c64697c26f46b315d64ee8c979ab3e5dff123a80a4bf88f84ca",
     "modified": "2026-12-12",
     "published": "2026-12-12"
+  },
+  "blog/national-tax-certificate-short-validity-2026.html": {
+    "digest": "c8d60c2e0fbecee711b08a45c9aea36df53b9e99ffb43d50498950f6ca968fc6",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
   },
   "blog/national-tax-refund-lookup-2026.html": {
     "digest": "494fc2c81dde7f09a830dce483b571374673034527fa4c486f4eb21d6c74af9b",
@@ -1740,8 +1745,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "bd6724251beb3c1b020083549f2b51cb6efaaf7bfda590221eb8b1e583ca282f",
-    "modified": "2026-12-17",
+    "digest": "9e2fd4d121034dd69becba00f167ce7ff6713a2dfb350126793cc19a534e745a",
+    "modified": "2026-12-18",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
@@ -1755,8 +1760,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "73acce80e7f1739f5ee7c00c2c76f08c3d066df9c8334786b8c2c38078e322d2",
-    "modified": "2026-12-17",
+    "digest": "16cb5ac072e724fa654a60ee795d98a3f81b5cc950f3d476366abb57874b7efa",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
