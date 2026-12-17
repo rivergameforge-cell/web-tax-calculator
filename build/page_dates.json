@@ -39,6 +39,11 @@
     "modified": "2026-12-11",
     "published": "2026-12-11"
   },
+  "blog/building-jeonse-right-minimum-term-2026.html": {
+    "digest": "a949470cd304b0dd7bdc478c768007e57ac97c989fe1913f9d27007173ef1d45",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/business-closure-vat-deadline-2026.html": {
     "digest": "e96d83c7704de5522ce0770e68e1bee7d012aa6039a4e0e665c725c192cc0916",
     "modified": "2026-12-02",
@@ -600,7 +605,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "223289f7411f8a668049cbcf66cb63d313b0bc1bf053f86e92fbefe45e3e0008",
+    "digest": "4e8da737264f542c1f45de3ca008d0f40220413f92b6d4bccc18a8217b743237",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1680,7 +1685,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "182564c443bab9c9c162aa4f38b3c0aee20051d571ec4aa0ca2334e7c39fc71a",
+    "digest": "e8f4cbfbe530adce1ba9341fe9a4ca7700e1bd8fcca777a6b6e542b27ba66d79",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
@@ -1790,8 +1795,8 @@
     "published": "2026-04-18"
   },
   "real-estate/registration.html": {
-    "digest": "84ae4d55506d535d9a8ec235f066aa39bb5799f6718ee481fd00cf67fb24851f",
-    "modified": "2026-12-13",
+    "digest": "d667e2f452a7d8bdeb7c0d348230bc0f34e296d0861d49b6ab49b0362ee65658",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "real-estate/rental-income.html": {
