@@ -620,7 +620,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f28a7bb507b33cf1625179193a3506061d037779f65d34451843cb2e3f9aaab4",
+    "digest": "acdc4687e83852167b8925ad2dd133595803448b6257fec16b677c46edb65637",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1269,6 +1269,11 @@
     "modified": "2026-12-17",
     "published": "2026-12-17"
   },
+  "blog/shop-goodwill-recovery-six-month-window-2026.html": {
+    "digest": "1174b1a6242de17302b42b684c58d7010c6f6ace3f1ffcbb35c56b1a5bf0e1d1",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/shutdown-allowance-average-wage-2026.html": {
     "digest": "38703cf54957673630e286f15d4230b55999c414c79be34198b8888b4c62d14c",
     "modified": "2026-12-03",
@@ -1725,7 +1730,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3498fae9badce2d148ea125db1786a373860e5da734e012a1d51a06dbc981675",
+    "digest": "53ccdacd5f863b6154aa3d37b562bb2221a9e72ffff0ecf97e07ade56cb689e0",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
@@ -1815,8 +1820,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "b2774fdda806b9fc5931156b7d74c559467b9807ef183c15d72acc6211f2a208",
-    "modified": "2026-12-16",
+    "digest": "4daf292295a7a0a4a10b41ee6cf9b59fc8dd6f11be21d7c0189b0153f958fa94",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
