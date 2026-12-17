@@ -394,6 +394,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/farmland-pension-farming-vs-ownership-2026.html": {
+    "digest": "e3af6e923e5bc053aaf3a32083a0f1e4fa811bbe8d8b8ae4b7c2ab763bcff8a6",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/fertility-treatment-leave-paid-days-2026.html": {
     "digest": "561fa70c10ede5d1bc82b61a5daa8af1c60a61b1350958b2d3f9ff5c14c54982",
     "modified": "2026-12-16",
@@ -595,7 +600,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bcf1fb0a40c3d31d7734df5b124a25b967be074263f91307a9d93ef50056f3af",
+    "digest": "223289f7411f8a668049cbcf66cb63d313b0bc1bf053f86e92fbefe45e3e0008",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1640,7 +1645,7 @@
     "published": "2026-04-18"
   },
   "income/pension-income.html": {
-    "digest": "86167d390e2bbf7906bbd8d71f2cc4e55dcff8757c819a0304dff7d1c864b943",
+    "digest": "d10b26396a27d71e433efd9c5134247d563db098c890a9bde8cbd949b9d6b1f1",
     "modified": "2026-12-17",
     "published": "2026-04-18"
   },
@@ -1675,7 +1680,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "aca9ac0c3028387d03ca7fef2e22e1fe5e5739212bb4b5628af4539799efa601",
+    "digest": "182564c443bab9c9c162aa4f38b3c0aee20051d571ec4aa0ca2334e7c39fc71a",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
