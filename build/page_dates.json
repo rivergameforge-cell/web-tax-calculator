@@ -605,7 +605,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4e8da737264f542c1f45de3ca008d0f40220413f92b6d4bccc18a8217b743237",
+    "digest": "31effee31f59d96ff80dbf0b2a4c431f560a9a4c8067538cc2a148b3994c8744",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -748,6 +748,11 @@
     "digest": "8b868e6d78cf0fb5b5beeb146409471e6019b301fdc6ac90b4435f785b431f9a",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/loan-prepayment-fee-three-year-rule-2026.html": {
+    "digest": "42e74808fb5108bf990ab97d718f2c65a5885fd280c551fc0a03c3d9fc8fbd65",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
   },
   "blog/loan-withdrawal.html": {
     "digest": "260ccae3930b8b48f76448fa10ea8d02e28f114169bf77f6e269cc33538808c6",
@@ -1685,7 +1690,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e8f4cbfbe530adce1ba9341fe9a4ca7700e1bd8fcca777a6b6e542b27ba66d79",
+    "digest": "e0a7b41ce3fa82e614466cde25c967ca620c6cd63fc9073c529236d25d8fd239",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
@@ -1700,8 +1705,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "b4996571229faf85cefef6ee2de0eb18984573d9097c29a50e390bc831ea5fc9",
-    "modified": "2026-12-14",
+    "digest": "73acce80e7f1739f5ee7c00c2c76f08c3d066df9c8334786b8c2c38078e322d2",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
