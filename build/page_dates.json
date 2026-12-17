@@ -605,7 +605,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7afbcde76167e22d02a4c8482a329ea17148b7c2ae4c371a0a742c32eb615cc8",
+    "digest": "ed640b0912c6bdcdda0f662c033927e73b0e8ad9971c28a21c2662477bf8fb7a",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1499,6 +1499,11 @@
     "modified": "2026-11-15",
     "published": "2026-11-15"
   },
+  "blog/wetax-local-tax-refund-expiry-2026.html": {
+    "digest": "7f1c2ec062ce3dfae5c6699cd6b9c68be4f964a5f66162743ed342acd9a05eb5",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/women-tax-deduction-income-2026.html": {
     "digest": "599c0b747d55ff48a1b34adcc182db23e22c4dd782bc358b44f340715279e31e",
     "modified": "2026-12-02",
@@ -1700,7 +1705,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "47916305ff13430c12782734eea4f44133f786815ad9fab5b67add77fb4f9946",
+    "digest": "5534f7c5c8721c15d6c26505fac7dbe165327d37c14718b99323f017427b8a84",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
@@ -1875,8 +1880,8 @@
     "published": "2026-04-18"
   },
   "vehicle/vehicle-tax.html": {
-    "digest": "fb8c2540fab532d0f6fe981117d3d964dd199d62e39bb07ba5036cc233b5546b",
-    "modified": "2026-12-16",
+    "digest": "be23b2a12c520f19ce26544818d5789e35298ce06282c29df50a0135a645a310",
+    "modified": "2026-12-17",
     "published": "2026-04-18"
   }
 }
