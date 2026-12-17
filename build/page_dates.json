@@ -605,7 +605,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "31effee31f59d96ff80dbf0b2a4c431f560a9a4c8067538cc2a148b3994c8744",
+    "digest": "3324f5c7d89147ca1f17bfcc8395cb0ef9aa44549355f29cb8e47fb3aa2bf22b",
     "modified": "2026-12-17",
     "published": "2026-05-05"
   },
@@ -1124,6 +1124,11 @@
     "modified": "2026-11-29",
     "published": "2026-11-29"
   },
+  "blog/probation-minimum-wage-six-month-contract-2026.html": {
+    "digest": "749b261afa98e99720318385e7216333e4b708273288410910c74918c5451b4d",
+    "modified": "2026-12-17",
+    "published": "2026-12-17"
+  },
   "blog/promotion-loan-rate-cut.html": {
     "digest": "f37722e8af04c92e5701c8ebf5e2e93f9849a62102825b3e797a9e449d37345c",
     "modified": "2026-11-21",
@@ -1630,7 +1635,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "6fb35d31206a95146770951f4c87dcd228c2de6b7c9aa05ba5f19a768abae91c",
+    "digest": "44d63bb2c7d4ca4f3ff972223903af3c58f6582609d630fa78e094ba4e22c94a",
     "modified": "2026-12-17",
     "published": "2026-04-18"
   },
@@ -1690,7 +1695,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e0a7b41ce3fa82e614466cde25c967ca620c6cd63fc9073c529236d25d8fd239",
+    "digest": "839264f449e7019f57d7488fc8321ddc06c496bd4d07437b5ba7c650fab4d7fd",
     "modified": "2026-12-17",
     "published": "2026-04-02"
   },
