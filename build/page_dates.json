@@ -479,6 +479,11 @@
     "modified": "2026-10-22",
     "published": "2026-05-22"
   },
+  "blog/gift-deduction-grandparent-parent-shared-limit-2026.html": {
+    "digest": "d212db6727bd53fecc06e74d04c1196836eea3ef182c191f14a69221b23f97a1",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/gift-vs-inheritance-tax.html": {
     "digest": "e1e8ff9db29f9cb91157128b28ac833f2b7ffe68d8d3283b64a8fad673cb9911",
     "modified": "2026-10-22",
@@ -625,7 +630,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "2dede921878323d64581bc28b0b791211ba5e1358d8bce61791e7a4bcb12b280",
+    "digest": "2b5bbdcecf9048a3f9d9d661a5942039f525be6b5a20c0282f66e7f60f61a129",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1745,13 +1750,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9e2fd4d121034dd69becba00f167ce7ff6713a2dfb350126793cc19a534e745a",
+    "digest": "3a3274ed3fd40820478f5f61cf5ce1df17cdf0dffe7197f215e1a76cd14bc306",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "3784941ce6fcdfe4d38d14f8f969bc20c99aff7e1aa17e0e08d4df9aa1df388d",
-    "modified": "2026-12-15",
+    "digest": "df499359a50a8f5d9d63a70426ebff13982c7f63845f29f49073c58b05987ad4",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
