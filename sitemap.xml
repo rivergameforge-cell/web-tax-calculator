@@ -1742,6 +1742,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/two-child-car-tax-six-vs-seven-seats-2026.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/unclaimed-insurance-maturity-interest-2026.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -2131,7 +2137,7 @@
   <!-- 자동차 -->
   <url>
     <loc>https://taxcalc.co.kr/vehicle/acquisition.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

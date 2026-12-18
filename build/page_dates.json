@@ -655,7 +655,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d16a6f4042026ebe4635aafb5fe04b45abead859e329a33af807603511896ba8",
+    "digest": "8ce3f95c92b6558bcaab17a7660c841081825adbe3350ae01d0e6c3493163f30",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1434,6 +1434,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/two-child-car-tax-six-vs-seven-seats-2026.html": {
+    "digest": "d7e614c89fd961bd1af17fdf9742f44f687872c5bab699f58d2dde51a3f7153b",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/unclaimed-insurance-maturity-interest-2026.html": {
     "digest": "26bb1a4ee902a5a5da827d82218de628782e24631e6d74323ab0a96c6f187d6d",
     "modified": "2026-12-14",
@@ -1795,7 +1800,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "63a04d310bcc8c65fb8a0c75aa87f4ec2144b3ea091994e09585b3d4d6c058ea",
+    "digest": "16e70b2691024d352d74c6bc2dab4bcc2fb90d5a677e819b6fc9a55a5c87c593",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
@@ -1945,8 +1950,8 @@
     "published": "2026-04-18"
   },
   "vehicle/acquisition.html": {
-    "digest": "31d9e101217f2a3d233c3ed11825a1e66938e0fbb20a7117ab9a3c046afd65e1",
-    "modified": "2026-12-16",
+    "digest": "6fc33b07682b5b9e399a52633d971d4f98f2a24b6513d91b5591c7603fdf043e",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "vehicle/buying.html": {
