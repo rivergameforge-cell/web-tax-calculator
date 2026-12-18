@@ -484,6 +484,11 @@
     "modified": "2026-10-22",
     "published": "2026-05-22"
   },
+  "blog/funeral-benefit-actual-organizer-2026.html": {
+    "digest": "4c45ba0cdbb8853dd97b7e613633079d9cc813c3fca2e5832f1f2edc60dcf232",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/gift-deduction-grandparent-parent-shared-limit-2026.html": {
     "digest": "d212db6727bd53fecc06e74d04c1196836eea3ef182c191f14a69221b23f97a1",
     "modified": "2026-12-18",
@@ -635,7 +640,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "abf5029bb3501fcbad325cc423c8421a1b10ac57c5ff3ee0db197359d4098a5d",
+    "digest": "bcf4369b4c2638cd6db5f3345218841693f8ac8dc2579894666eb542dc90131b",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1770,7 +1775,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9c96a99a7526be771e1f7fb69ef6dd9dc5a39f5aefd80d222a9b3788492f768a",
+    "digest": "67ea27d4ed514781728a8cd67b15e1ce79157ffd49f170755fc7d8386fe5d83f",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
@@ -1780,8 +1785,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "c350360e0c19c2c6cb6fddf6433c89e9176457600e2ebf2a74987cfcfef51cd2",
-    "modified": "2026-12-15",
+    "digest": "097dbdee73362e850fbc2e80e1ebaedd7e215b28e0517a82eb7328c5c1ac2f13",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
