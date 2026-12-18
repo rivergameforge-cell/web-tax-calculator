@@ -229,6 +229,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/disability-allowance-residential-facility-rates-2026.html": {
+    "digest": "3e4f1f7c1bd7164cc9a9e2dad8b4338a6a636eb65a8f41808347eddfe3097dcc",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/disability-highpass-prepaid-discount-timing-2026.html": {
     "digest": "ee24fe684bdf585ffd1140677263e99b96e3958f840a7cabdeb52f3eca1c417a",
     "modified": "2026-12-17",
@@ -630,7 +635,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "2b5bbdcecf9048a3f9d9d661a5942039f525be6b5a20c0282f66e7f60f61a129",
+    "digest": "e2f79aaad419677037ccc88a82917500e9b86fc7fda6f558b05c9f7206941f2a",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1735,8 +1740,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "484d04bef654547d1ee913b6fa7439ed2aae0b710a5a96497127a0ca606a8ad7",
-    "modified": "2026-12-17",
+    "digest": "829da75dd894873411bcbee2fb806338090033d3dd961e495734cf08b81fc75f",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1750,7 +1755,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3a3274ed3fd40820478f5f61cf5ce1df17cdf0dffe7197f215e1a76cd14bc306",
+    "digest": "b58538bf570503a6eaca83429dcf5f39b4500b5c3d1ab66b0964075ba17f54a1",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
