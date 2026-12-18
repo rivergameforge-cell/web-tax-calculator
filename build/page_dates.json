@@ -69,6 +69,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/cancelled-home-sale-report-deadline-2026.html": {
+    "digest": "2cb25725766ee4c5f5f7e25fa4f1f48b2f9de98c9a3c187b4de2f25c9cbe472d",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/card-sales-vat-credit-2026.html": {
     "digest": "a694ce77286fe983b579609fb18610dd34d8a08921d47d1b42bf1de0c76bf470",
     "modified": "2026-12-04",
@@ -655,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8ce3f95c92b6558bcaab17a7660c841081825adbe3350ae01d0e6c3493163f30",
+    "digest": "9e177406ce3f785af704dc184cb80d54cf872c8d74f3512422aaff0bf6c3544d",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1800,7 +1805,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "16e70b2691024d352d74c6bc2dab4bcc2fb90d5a677e819b6fc9a55a5c87c593",
+    "digest": "b550715abc81cec9bb46aefbeb42c5e795a814ac02ca4f8e78c39e48b32cd8e0",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
