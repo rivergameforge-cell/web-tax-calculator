@@ -635,7 +635,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e2f79aaad419677037ccc88a82917500e9b86fc7fda6f558b05c9f7206941f2a",
+    "digest": "489b47b2f0849e1bfd6b58c7241164d3fd59f76b954ae43e341a85483ceab6a3",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1564,6 +1564,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/year-end-senior-deduction-employee-self-2026.html": {
+    "digest": "c24284233edcf91209348450cc948d944c289e8bdf323b409dfb0c6e842eaa7c",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/year-end-tax-bulk-data-consent-2026.html": {
     "digest": "7a79a033974d42852609c9608fd86275a57f09c7571bf8d0407a8f028cdad398",
     "modified": "2026-12-09",
@@ -1755,7 +1760,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b58538bf570503a6eaca83429dcf5f39b4500b5c3d1ab66b0964075ba17f54a1",
+    "digest": "1b24d99334ec626fda3299cc5961bbb399acbb9cb7a11cdc7380b2b409497f85",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
