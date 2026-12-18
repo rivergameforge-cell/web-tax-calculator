@@ -14,6 +14,11 @@
     "modified": "2026-12-15",
     "published": "2026-12-15"
   },
+  "blog/basic-livelihood-childbirth-twins-2026.html": {
+    "digest": "33ec999f7f1f3a3dc97c5db8be6f30f6409b559efb2df8c52dee452bb91d824d",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/basic-pension-car-value-2026.html": {
     "digest": "33c60700f8804f43cdd577f0ba375bdc888dceb48a79ef10ed6a90d1f3f9b9c7",
     "modified": "2026-12-05",
@@ -645,7 +650,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "626c7bd3db7bd136f60b937b9ef617c3b95bc150bd0636dd70d221dbdf19bf8a",
+    "digest": "4c59ba66f5ef0b71aa721a9b7617f1a20d81637bc3fa90b5dfa94950f107e9d7",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1765,7 +1770,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "1a2da8cfe62ff18cce11d0d306f2e2b46ad6eb0590c601477197f56a324190dc",
+    "digest": "9665e69056cbe39b2be04244ced6951daadff7addcc96bd0f698d9f678c4994a",
     "modified": "2026-12-18",
     "published": "2026-04-18"
   },
@@ -1780,7 +1785,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "db181354ee6749677d762f5593279d762f9729eba78ca32a308227a933fee057",
+    "digest": "72201360732c52baa860980a599a6cf5fdfad5ccb62ccee49865ecf759003d3c",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
