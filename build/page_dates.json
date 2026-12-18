@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "423680402711710bc5a514c9f7069ac78aa7dada38ae913f06dcfe5e4c6ba941",
+    "digest": "d2a476e6a4903c9cf4233852f6fe0c004897b15ef5cd5f4760a019d927384b54",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1264,6 +1264,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/residential-rent-raise-one-year-rule-2026.html": {
+    "digest": "669e95956dd40225b4fe11409741007043ea95fa5ac80a603327c33189506c82",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/retirement-pension-default-option-maturity-notice-2026.html": {
     "digest": "32d6fcbcc93bba731e9b310e25f27192e3f576b3140b84f89d47fe2869efc223",
     "modified": "2026-12-12",
@@ -1785,8 +1790,8 @@
     "published": "2026-04-18"
   },
   "income/rent-credit.html": {
-    "digest": "8bea6b3f890e0df532034f2b332f209f7f467935b2edd4f4a4f79724e232e926",
-    "modified": "2026-12-17",
+    "digest": "5088c153758fb05296bdb9952a0d03a56919d4d29461580012f882d5e446f7b7",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "income/retirement.html": {
@@ -1810,7 +1815,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fb31f81efb9831d9af454bfb972f487b1dfe8f37ed4d54db387ff899841525b4",
+    "digest": "1e1133809f7f10ebf7ce3938dbe749d5475cd3dd63895403271fb1cd2359eb7c",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
