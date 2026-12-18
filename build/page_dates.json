@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "27925e62b1090711e2b444e3d991e20f2b45c14d0e5c1884088bf71408eaaa93",
+    "digest": "0f3f62f04beb8016a3faf3a772003188ad885c96b801a2354ab650bedc917030",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1464,6 +1464,11 @@
     "modified": "2026-12-16",
     "published": "2026-12-16"
   },
+  "blog/unemployment-benefit-one-day-work-report-2026.html": {
+    "digest": "b179a8f2b951602b9d75e7d062804edea27d13511d3555e267d74d2432a53189",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/unemployment-benefit-resignation-childcare-2026.html": {
     "digest": "609d3ecbab0d596f1066a7f7ce979cb43efb3e6e110eb73acb94f435ab74e43f",
     "modified": "2026-12-10",
@@ -1760,8 +1765,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "cddc7711413da346b988b992740e339486ff98057bac21cd75ff10b61c231cba",
-    "modified": "2026-12-18",
+    "digest": "b051e7025666a6dc9b082a7c24b411682cbd6705fbae2906854b2de41124c712",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1820,7 +1825,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c95936670e3356bce2308b6e9c950972f0863855a95ecade36f4cb02f4190272",
+    "digest": "53cff4cbdabe8b3dff311c4239864943bc3f68e5d16af9993109cae39faf2c3f",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
