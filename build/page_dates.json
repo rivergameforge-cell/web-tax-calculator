@@ -635,7 +635,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "1a5d775373bf71cd5019a2478cae3b4027f1c7bca522b6e6d0c693b3765fca64",
+    "digest": "abf5029bb3501fcbad325cc423c8421a1b10ac57c5ff3ee0db197359d4098a5d",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1073,6 +1073,11 @@
     "digest": "9dbaff826a78decd1b8c8b25ba4adc3b8a50ac80299732690c795f44b8d3d50e",
     "modified": "2026-11-15",
     "published": "2026-11-15"
+  },
+  "blog/overtime-daily-eight-below-weekly-forty-2026.html": {
+    "digest": "5b14a5b12d4fbe68d818335789f65257685e3d58b32dab56b11e175997dfd878",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
   },
   "blog/parent-benefit-daycare-difference-2026.html": {
     "digest": "74bf51af2629536bb8af86dde6447c330d6bd9fdd5fd6086665eb24b90053886",
@@ -1705,8 +1710,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "44d63bb2c7d4ca4f3ff972223903af3c58f6582609d630fa78e094ba4e22c94a",
-    "modified": "2026-12-17",
+    "digest": "cddc7711413da346b988b992740e339486ff98057bac21cd75ff10b61c231cba",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1765,7 +1770,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1be6eaedfee4b53a455da074018ffc5c3132b8dbb1850a85d24027354851afdb",
+    "digest": "9c96a99a7526be771e1f7fb69ef6dd9dc5a39f5aefd80d222a9b3788492f768a",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
