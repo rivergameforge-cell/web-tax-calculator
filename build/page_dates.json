@@ -579,6 +579,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/home-acquisition-tax-before-registration-2026.html": {
+    "digest": "c8eda15e972a2299539caab4180468ddc350f39830d4081ffaa60c90e57755ba",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/home-lease-renewal-request-window-2026.html": {
     "digest": "2d630cc966289efe32e7dc34e828a5d2e240c71a18d275289039995455dfa9d0",
     "modified": "2026-12-16",
@@ -650,7 +655,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4c59ba66f5ef0b71aa721a9b7617f1a20d81637bc3fa90b5dfa94950f107e9d7",
+    "digest": "105ef75b018dc857025460402b72f1ed17554e6e3d26aca0580cc0c0bd8e5d4c",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1785,7 +1790,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "72201360732c52baa860980a599a6cf5fdfad5ccb62ccee49865ecf759003d3c",
+    "digest": "517821beb295f2efc727f1fd35c1d2d84760827afad7762323d69bb9f1a6b872",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
@@ -1865,8 +1870,8 @@
     "published": "2026-04-07"
   },
   "real-estate/acquisition.html": {
-    "digest": "8ed714e46d9489648cadeac45d66c2917d1e1d63208d5b9872a3542e57db1a31",
-    "modified": "2026-12-13",
+    "digest": "27a040726ae36bd058f6dcd4970a60cc22fbfaf846f41a7101756ef00a5a513d",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "real-estate/capital-gains.html": {
