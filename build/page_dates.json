@@ -635,7 +635,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "489b47b2f0849e1bfd6b58c7241164d3fd59f76b954ae43e341a85483ceab6a3",
+    "digest": "1a5d775373bf71cd5019a2478cae3b4027f1c7bca522b6e6d0c693b3765fca64",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -848,6 +848,11 @@
     "digest": "7658079a1d978973a44b5d287f6c7f8192f2a5c75ae3347c952392f7015c14f0",
     "modified": "2026-10-22",
     "published": "2026-10-07"
+  },
+  "blog/menstrual-leave-pay-and-monthly-use-2026.html": {
+    "digest": "5dcb25804a5912ad390589ceb12a0ecca18a0d22648716c37dc96d86f1a54892",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
   },
   "blog/mid-year-resignation-tax-settlement.html": {
     "digest": "3550fd3d0a4d03004d26bf4b8f46ee73b9b82f5a92988eb22fc881ec4c0d81c5",
@@ -1745,7 +1750,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "829da75dd894873411bcbee2fb806338090033d3dd961e495734cf08b81fc75f",
+    "digest": "1a2da8cfe62ff18cce11d0d306f2e2b46ad6eb0590c601477197f56a324190dc",
     "modified": "2026-12-18",
     "published": "2026-04-18"
   },
@@ -1760,7 +1765,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1b24d99334ec626fda3299cc5961bbb399acbb9cb7a11cdc7380b2b409497f85",
+    "digest": "1be6eaedfee4b53a455da074018ffc5c3132b8dbb1850a85d24027354851afdb",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
