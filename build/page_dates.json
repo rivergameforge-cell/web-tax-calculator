@@ -660,8 +660,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d2a476e6a4903c9cf4233852f6fe0c004897b15ef5cd5f4760a019d927384b54",
-    "modified": "2026-12-18",
+    "digest": "27925e62b1090711e2b444e3d991e20f2b45c14d0e5c1884088bf71408eaaa93",
+    "modified": "2026-12-19",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1584,6 +1584,11 @@
     "modified": "2026-12-16",
     "published": "2026-12-16"
   },
+  "blog/voluntary-pension-homemaker-before-sixty-2026.html": {
+    "digest": "8facc2237552562fe994044507bfe43cde10561d5f6487df359544d1e6ef2a47",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/wage-arrears-delay-interest-2026.html": {
     "digest": "b8dbf6257a732f04db308e44b23de53b90b78b661e8e25e9e54c99fbf6c7b5f3",
     "modified": "2026-12-07",
@@ -1760,8 +1765,8 @@
     "published": "2026-04-18"
   },
   "income/insurance.html": {
-    "digest": "a3b97835ac2347002b4aa0a86ba39645ed80ad2d331c033e399f4c2140cd0405",
-    "modified": "2026-12-16",
+    "digest": "46b2adbf4a6938f419d7582beff995066b3c4b30077d4f2e879d6da83b5db9a5",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "income/interest-dividend.html": {
@@ -1815,8 +1820,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1e1133809f7f10ebf7ce3938dbe749d5475cd3dd63895403271fb1cd2359eb7c",
-    "modified": "2026-12-18",
+    "digest": "c95936670e3356bce2308b6e9c950972f0863855a95ecade36f4cb02f4190272",
+    "modified": "2026-12-19",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
