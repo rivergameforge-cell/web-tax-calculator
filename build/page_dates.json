@@ -444,6 +444,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-14"
   },
+  "blog/fine-objection-notice-vs-final-order-2026.html": {
+    "digest": "10e9e1ab49530217489ade6bfea1f8cb8ac35855372e0ecf234ac7127ddffa9f",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
+  },
   "blog/first-home-acquisition-tax-refund.html": {
     "digest": "dac1691a938b0feccfaae5fdff4cd66a7fae6e9a4e37eb147f535dae6b77e8ab",
     "modified": "2026-11-15",
@@ -640,7 +645,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bcf4369b4c2638cd6db5f3345218841693f8ac8dc2579894666eb542dc90131b",
+    "digest": "626c7bd3db7bd136f60b937b9ef617c3b95bc150bd0636dd70d221dbdf19bf8a",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -1670,8 +1675,8 @@
     "published": "2026-04-18"
   },
   "fines/parking.html": {
-    "digest": "bb15872091972ba3119133d70adcf3cea2291802ad749732e402d8320c14b6db",
-    "modified": "2026-12-14",
+    "digest": "8bc5489e4df0f0062ee8de68a05b14f5917d898c822ba04dc1a1badd1ee66600",
+    "modified": "2026-12-18",
     "published": "2026-04-18"
   },
   "fines/traffic.html": {
@@ -1775,7 +1780,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "67ea27d4ed514781728a8cd67b15e1ce79157ffd49f170755fc7d8386fe5d83f",
+    "digest": "db181354ee6749677d762f5593279d762f9729eba78ca32a308227a933fee057",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
