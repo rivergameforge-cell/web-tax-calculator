@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9e177406ce3f785af704dc184cb80d54cf872c8d74f3512422aaff0bf6c3544d",
+    "digest": "423680402711710bc5a514c9f7069ac78aa7dada38ae913f06dcfe5e4c6ba941",
     "modified": "2026-12-18",
     "published": "2026-05-05"
   },
@@ -838,6 +838,11 @@
     "digest": "f3bf5a734849e34640be123879a8b6e5808e3cb0ea80385cf3ca25a1cfc8ec5a",
     "modified": "2026-11-18",
     "published": "2026-11-18"
+  },
+  "blog/lost-credit-card-unauthorized-charge-lookback-2026.html": {
+    "digest": "ddfbfe331fd078524138c5e2f74c9f563598313756967fd8d8ad47c714a518f7",
+    "modified": "2026-12-18",
+    "published": "2026-12-18"
   },
   "blog/lottery-winnings-family-gift-tax.html": {
     "digest": "5cc72412a9eb73e719b0eebba773f5eed8c74d8f7a4144286bbfdb0bfdd57f34",
@@ -1790,7 +1795,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "9665e69056cbe39b2be04244ced6951daadff7addcc96bd0f698d9f678c4994a",
+    "digest": "bdb8758ebadb557bea5c1c43df050a2ca46d8ee2fd9739648bf92e479ffd97cb",
     "modified": "2026-12-18",
     "published": "2026-04-18"
   },
@@ -1805,7 +1810,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b550715abc81cec9bb46aefbeb42c5e795a814ac02ca4f8e78c39e48b32cd8e0",
+    "digest": "fb31f81efb9831d9af454bfb972f487b1dfe8f37ed4d54db387ff899841525b4",
     "modified": "2026-12-18",
     "published": "2026-04-02"
   },
