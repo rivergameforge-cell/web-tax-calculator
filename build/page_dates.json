@@ -665,7 +665,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "331509217beb25f1041f3b127b733dc4cd97dff34a0d9c247deeec6efe803711",
+    "digest": "d38ee31c474e630a66e0e4fbdee976f6ee16989c89d4e3accfbc38352957717e",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1539,6 +1539,11 @@
     "modified": "2026-12-01",
     "published": "2026-12-01"
   },
+  "blog/variable-pay-wage-statement-calculation-2026.html": {
+    "digest": "52a53e41582e522050b2767bf8f3f8ac343c85f2e9449e8749202bdc83552d86",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/vat-bad-debt-tax-credit-confirmed-date-2026.html": {
     "digest": "1d30b49b1be9b30d92ed314e54ced9b9b5ddc77ec4550e31c3d5c632b6d7c0d1",
     "modified": "2026-12-11",
@@ -1785,7 +1790,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "b051e7025666a6dc9b082a7c24b411682cbd6705fbae2906854b2de41124c712",
+    "digest": "de3ec087b443e097fcbb5df11a9bbab7b697006e5cd5d116793182418c50c6fc",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
@@ -1845,7 +1850,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ede25fcc8e26e15352a9b84d8ab03e015846478298ffa6d5217cedad825f2bcb",
+    "digest": "15912f1f5a6282e6c3d57542bab8889e7dc7704d1d47a16a84ede4d6f6b1cbc6",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
