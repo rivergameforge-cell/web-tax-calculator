@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6c509a48a1298a67495b24e3f26b61bf29ba559b5c2f0bd75e329209dad31380",
+    "digest": "69ddcf5085c465706828b372af137a2a5ad555f141c5eb83750b40366719b37e",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1369,6 +1369,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/simplified-vat-first-period-tax-invoice-2026.html": {
+    "digest": "1325e48b8441864ce48799bcadad8a1e186986741bc7057de0f8ce8539819279",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/simplified-vat-payment-exemption-threshold-2026.html": {
     "digest": "e4cd8d72f97baf4ee4259056e77043746f419bc9d36f919389f15f4999b1455c",
     "modified": "2026-12-09",
@@ -1830,12 +1835,12 @@
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "3b71c16efe4de32de93ce9c412e91b5c4fe1f4c6bcb54e6d9fbc1c669e571cb5",
-    "modified": "2026-12-13",
+    "digest": "dc9f9c9ab316089b9919b705b40a15b1a853c113f37ca6a92c4b5a4e4981f956",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "21cf1591a03fe160014a5afbbb8d1f8a28c83735c124e8d50587c02382c9d5fe",
+    "digest": "d71681d75c4cb1415abfa889071aab005eaa73fec04da6f589ccec97871f5eac",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
