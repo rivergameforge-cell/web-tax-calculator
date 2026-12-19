@@ -414,6 +414,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/employment-certificate-request-three-years-2026.html": {
+    "digest": "ac72a30ee1564b605dddbd74afeb9a4c0b36b6db2d5281f48e17cdec6dd48adf",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/employment-contract-signed-no-copy-2026.html": {
     "digest": "0a37ab17d3da1063dbe97296f79e1ffd230c296556569c40b8420f11ce5c06c0",
     "modified": "2026-12-16",
@@ -680,8 +685,8 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9888ddd9078a477c7c51256637cf1d554a43b05a0f687907e4f4a490e9c762a9",
-    "modified": "2026-12-19",
+    "digest": "de9bccf3b952d50e388d060a1178f10f2cb45fb557a3bfc5218e2242818a12ed",
+    "modified": "2026-12-20",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1860,8 +1865,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "f3c0a781e349070b8a925338c5d76a625a2a851655479c5f909bc8cad71d6564",
-    "modified": "2026-12-19",
+    "digest": "49c8f77bb2cefbe7bae5b987cfd91f22d78c62882a90e57a3f4e744a06e4d922",
+    "modified": "2026-12-20",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1875,8 +1880,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b663c31826f0ed4c04b039cda7aa4858f592dd37d7a5d3dd14b64a1dda7a15f3",
-    "modified": "2026-12-19",
+    "digest": "e1e0dafecd89efbe6d90d1984d2c320c6ee9809a04c7234b317ad183db9e490f",
+    "modified": "2026-12-20",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
