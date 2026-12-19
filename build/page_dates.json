@@ -389,6 +389,11 @@
     "modified": "2026-11-10",
     "published": "2026-11-05"
   },
+  "blog/emergency-medical-support-before-discharge-2026.html": {
+    "digest": "43b17eefc583f39b93bd56018c10bc173fd0e1f80dc9a4a96a1a4b2ba090b842",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/emergency-welfare-job-loss-conditions-2026.html": {
     "digest": "f7bab63250b6d0f5ec60ed849a2014986cdcb87d260cc9cee0c19f436d0865ea",
     "modified": "2026-12-14",
@@ -660,7 +665,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "69ddcf5085c465706828b372af137a2a5ad555f141c5eb83750b40366719b37e",
+    "digest": "331509217beb25f1041f3b127b733dc4cd97dff34a0d9c247deeec6efe803711",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1825,7 +1830,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "b7e451571838023c61ad0ab4b55a7e06c9cfc6c7d981b8b7580608cf9a9b5b01",
+    "digest": "5da66600a68c808bc6d03f569f3842fd02f768263ccb7fdb225df9f09265fdce",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
@@ -1840,7 +1845,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d71681d75c4cb1415abfa889071aab005eaa73fec04da6f589ccec97871f5eac",
+    "digest": "ede25fcc8e26e15352a9b84d8ab03e015846478298ffa6d5217cedad825f2bcb",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
