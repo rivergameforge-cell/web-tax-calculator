@@ -680,7 +680,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5550bb0be244f6de278859c4bd0ea0184c57b688e87af7e22c401a6f9eb32ed9",
+    "digest": "9888ddd9078a477c7c51256637cf1d554a43b05a0f687907e4f4a490e9c762a9",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1299,6 +1299,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/residential-rent-arrears-two-periods-2026.html": {
+    "digest": "a0413b99b9ce53a1330a19a91c72d57f533b9328371ed490f1187b71594751a8",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/residential-rent-raise-one-year-rule-2026.html": {
     "digest": "669e95956dd40225b4fe11409741007043ea95fa5ac80a603327c33189506c82",
     "modified": "2026-12-18",
@@ -1870,7 +1875,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b4bf7ca79db1e1b414b6d980451dd65aea400db1f419c8fbaf3f0980b28b45f0",
+    "digest": "b663c31826f0ed4c04b039cda7aa4858f592dd37d7a5d3dd14b64a1dda7a15f3",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
@@ -1960,8 +1965,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "2eba564d63b77ed2c2fa91798847831184ba84f7ca70475608e46f056fe0d93d",
-    "modified": "2026-12-18",
+    "digest": "aa6f4bbc4df63141867cffd55f9d5fa247533f5cced347f934d25898f5b9f076",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
