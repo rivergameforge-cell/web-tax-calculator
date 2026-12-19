@@ -159,6 +159,11 @@
     "modified": "2026-11-10",
     "published": "2026-06-16"
   },
+  "blog/compensatory-leave-overtime-conversion-2026.html": {
+    "digest": "bfa1002fdcdf788a9e56c5e7aec2b14bd3940ab6085fe6f62ee1c0f15e61e5fe",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/comprehensive-property-tax-deferral-2026.html": {
     "digest": "be49f86ce7bd098ea7f72be0fb93746d52f715be4e1f0e778beb1d3b37c98b8e",
     "modified": "2026-11-29",
@@ -675,7 +680,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "97fba8d522b6d88ca2cbd7c0b5619ac97880feaac3c17f188dc9381cf092acf0",
+    "digest": "5550bb0be244f6de278859c4bd0ea0184c57b688e87af7e22c401a6f9eb32ed9",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1805,7 +1810,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "de3ec087b443e097fcbb5df11a9bbab7b697006e5cd5d116793182418c50c6fc",
+    "digest": "ee2cd3b04b5e0304dc4bd9601941b7e777b4643bbb884b524d08f27908642438",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
@@ -1865,7 +1870,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "45023a5ec44ed456e3e1833cf5c9ed8e6e3e4f81a1860d97bb6cc61fa31ff105",
+    "digest": "b4bf7ca79db1e1b414b6d980451dd65aea400db1f419c8fbaf3f0980b28b45f0",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
