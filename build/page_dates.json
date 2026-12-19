@@ -665,7 +665,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "d38ee31c474e630a66e0e4fbdee976f6ee16989c89d4e3accfbc38352957717e",
+    "digest": "df8408a2018cb11a8623cccc82161b9aedb1bc293dbcbf6f328b6dc1b9d5a2e2",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -778,6 +778,11 @@
     "digest": "0cbab05286a9a5e929b0bbe40d27cd6fc364f9914faa1152ecec7b00d790bbe5",
     "modified": "2026-12-13",
     "published": "2026-12-04"
+  },
+  "blog/lapsed-insurance-reinstatement-refund-2026.html": {
+    "digest": "6a5c2c7531e9646498526bca1271f7c4841d76ac85576a7f89ef6d1f33182040",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
   },
   "blog/late-clock-in-childcare-2026.html": {
     "digest": "d0e6427e3c4beeaf8756f9b7b4453d6b792283c0644e93bbd6bc8ec6fa886f2b",
@@ -1835,7 +1840,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "5da66600a68c808bc6d03f569f3842fd02f768263ccb7fdb225df9f09265fdce",
+    "digest": "f3c0a781e349070b8a925338c5d76a625a2a851655479c5f909bc8cad71d6564",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
@@ -1850,7 +1855,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "15912f1f5a6282e6c3d57542bab8889e7dc7704d1d47a16a84ede4d6f6b1cbc6",
+    "digest": "44aba0731646ae549bed76b1b2a29f8260751785f3b7f3a894d7d2702a32cb63",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
