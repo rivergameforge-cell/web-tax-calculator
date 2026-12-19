@@ -174,6 +174,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/corrected-tax-invoice-return-vs-cancellation-2026.html": {
+    "digest": "c04002f5083c28d0fff4d97cf98edd92f0be87824587d4cf4a418552b23ce9c3",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/credit-card-deduction-25-percent.html": {
     "digest": "327491830aa8cdf7c28d6268b0de98adccbac22aca43e503d63756a27bcd5dad",
     "modified": "2026-11-16",
@@ -670,7 +675,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "96c5c3603d93c930b533c79cfc0145a76d16d1ecc86c090c9c57a0ba6a9b2be1",
+    "digest": "97fba8d522b6d88ca2cbd7c0b5619ac97880feaac3c17f188dc9381cf092acf0",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1855,12 +1860,12 @@
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "36859cc266e61a6ab9fcf76ea2da6c98319fa964dc0bfae771e881187204d411",
+    "digest": "4d076cfac4e70a079940a2edcf46de3026794ce7cefd21237f5ae6fc23fefb38",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f89f968a6368773e532eb38d2a9cb382ee26acf49dabac708cdb7a2b18bd7c2c",
+    "digest": "45023a5ec44ed456e3e1833cf5c9ed8e6e3e4f81a1860d97bb6cc61fa31ff105",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
