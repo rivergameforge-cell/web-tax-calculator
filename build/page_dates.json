@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0f3f62f04beb8016a3faf3a772003188ad885c96b801a2354ab650bedc917030",
+    "digest": "23cf86e5e1ac72d498697757bf3f580fb03082d5270e7d52852637621cf4cd41",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -903,6 +903,11 @@
     "digest": "0400e2eedb5a78771e3770727821556add45a9b8e64179806af1e1a785a4df26",
     "modified": "2026-12-05",
     "published": "2026-12-05"
+  },
+  "blog/miscarriage-leave-week-15-16-2026.html": {
+    "digest": "3138f5efa415dcbbf311bf8fc4ce774c0007663b81948976a9f2e3d1428e10c0",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
   },
   "blog/mistaken-transfer-recovery-2026.html": {
     "digest": "4463bf570257aaa295e36e2af380902670e4c46d7d7129cb00df2e74239759bc",
@@ -1810,8 +1815,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "bdb8758ebadb557bea5c1c43df050a2ca46d8ee2fd9739648bf92e479ffd97cb",
-    "modified": "2026-12-18",
+    "digest": "b7e451571838023c61ad0ab4b55a7e06c9cfc6c7d981b8b7580608cf9a9b5b01",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1825,7 +1830,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "53cff4cbdabe8b3dff311c4239864943bc3f68e5d16af9993109cae39faf2c3f",
+    "digest": "c237ec20b7dc7404fb5cf86c82a98b7aa5e8fad65c4d52e300c155bba30ffb6f",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
