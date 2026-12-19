@@ -344,6 +344,11 @@
     "modified": "2026-12-02",
     "published": "2026-12-02"
   },
+  "blog/early-vat-refund-equipment-deadline-2026.html": {
+    "digest": "8d8a4dc92c2defc132e46c62539b3d4ed7cc41f552f72a51f1d4a12093c299de",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
+  },
   "blog/earned-income-tax-credit-2026-payment.html": {
     "digest": "a734917d8ad6501e805a12c8fff2af7ff77f9f6776400c570026b805fe15a5bd",
     "modified": "2026-10-22",
@@ -665,7 +670,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "df8408a2018cb11a8623cccc82161b9aedb1bc293dbcbf6f328b6dc1b9d5a2e2",
+    "digest": "96c5c3603d93c930b533c79cfc0145a76d16d1ecc86c090c9c57a0ba6a9b2be1",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -1850,12 +1855,12 @@
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "dc9f9c9ab316089b9919b705b40a15b1a853c113f37ca6a92c4b5a4e4981f956",
+    "digest": "36859cc266e61a6ab9fcf76ea2da6c98319fa964dc0bfae771e881187204d411",
     "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "44aba0731646ae549bed76b1b2a29f8260751785f3b7f3a894d7d2702a32cb63",
+    "digest": "f89f968a6368773e532eb38d2a9cb382ee26acf49dabac708cdb7a2b18bd7c2c",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
