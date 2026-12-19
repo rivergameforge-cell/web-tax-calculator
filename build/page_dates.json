@@ -660,7 +660,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "23cf86e5e1ac72d498697757bf3f580fb03082d5270e7d52852637621cf4cd41",
+    "digest": "6c509a48a1298a67495b24e3f26b61bf29ba559b5c2f0bd75e329209dad31380",
     "modified": "2026-12-19",
     "published": "2026-05-05"
   },
@@ -803,6 +803,11 @@
     "digest": "3eb917cc8b28af9206b6713875d4a4ace659ce6348b937010e233ffc1ceb870e",
     "modified": "2026-12-06",
     "published": "2026-12-06"
+  },
+  "blog/limited-acceptance-creditor-public-notice-2026.html": {
+    "digest": "b4cfc494be4ac6b3d8c19b95beedb9db8f72184f2cb004cca2c7a15cbc698cd4",
+    "modified": "2026-12-19",
+    "published": "2026-12-19"
   },
   "blog/livelihood-benefit-eligibility-2027.html": {
     "digest": "8b868e6d78cf0fb5b5beeb146409471e6019b301fdc6ac90b4435f785b431f9a",
@@ -1830,7 +1835,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c237ec20b7dc7404fb5cf86c82a98b7aa5e8fad65c4d52e300c155bba30ffb6f",
+    "digest": "21cf1591a03fe160014a5afbbb8d1f8a28c83735c124e8d50587c02382c9d5fe",
     "modified": "2026-12-19",
     "published": "2026-04-02"
   },
@@ -1840,8 +1845,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "097dbdee73362e850fbc2e80e1ebaedd7e215b28e0517a82eb7328c5c1ac2f13",
-    "modified": "2026-12-18",
+    "digest": "184b25bb47d7eae2e43c20160ec80cc737b621fddf674f96d0b835b2f5acc2c8",
+    "modified": "2026-12-19",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
