@@ -309,6 +309,11 @@
     "modified": "2026-11-16",
     "published": "2026-11-16"
   },
+  "blog/domestic-shopping-return-shipping-2026.html": {
+    "digest": "7100b45c24a4c6953f7b29c71164bcb5f77ce26f6a9857fec968a8f2b99fabe2",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/domestic-stock-capital-gains-major-shareholder.html": {
     "digest": "ebd72506fc02a07238ec4f3e4075641563d6415289ed091f1a8f53765e229c02",
     "modified": "2026-10-22",
@@ -695,7 +700,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c844e118d42f9a2fc84a885511cfef34650d7861109097e058db34d3a675ddca",
+    "digest": "e64ef878b839389abad4e08906774b460d77cda1a89352d4530ccc2c10c2b5ef",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1925,7 +1930,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "243ae24ea6e0df8df1962a6680d134d5ff0067002ad8f9c1f8662f46cea369f7",
+    "digest": "31281af82995b0295bdac23d19773e1063cf1b42eb6b8a5bf749fe76bbc3ebad",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },

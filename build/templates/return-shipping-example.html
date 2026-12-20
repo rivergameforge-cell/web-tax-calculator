@@ -1,0 +1,40 @@
+<section id="return-estimate" aria-labelledby="return-heading" hidden style="margin:22px 0;padding:18px;border:1px solid #bfdbfe;border-radius:14px;background:#eff6ff;color:#102b4f;scroll-margin-top:96px">
+  <strong id="return-heading" style="font-size:1.13em">반품 사유별 예상 환급액 비교</strong>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0">
+    <label style="flex:1 1 170px;min-width:0">상품가(원)
+      <input type="number" min="1" step="1" inputmode="numeric" required value="59000" style="display:block;box-sizing:border-box;margin-top:5px;width:100%;padding:10px 12px;border:1px solid #94a3b8;border-radius:7px;color:#0f172a;background:white;font-size:16px">
+    </label>
+    <label style="flex:1 1 170px;min-width:0">회수비(원)
+      <input type="number" min="0" step="1" inputmode="numeric" required value="3000" style="display:block;box-sizing:border-box;margin-top:5px;width:100%;padding:10px 12px;border:1px solid #94a3b8;border-radius:7px;color:#0f172a;background:white;font-size:16px">
+    </label>
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    <div data-refund-error hidden style="color:#9f1239">상품가는 1원 이상, 회수비는 0원 이상 상품가 이하로 입력하세요. 두 금액 모두 원 단위로 입력하세요.</div>
+    <div data-refund-summary style="overflow-wrap:anywhere;font-variant-numeric:tabular-nums">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:8px 0">단순변심 예상 환급액<strong data-refund-result></strong></div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:8px 0;border-top:1px solid #bfdbfe">오배송 예상 환급액<strong data-refund-result></strong></div>
+    </div>
+  </div>
+  <small style="display:block;font-size:0.9em;margin-top:8px;line-height:1.6;color:#375477">단순변심일 때만 상품대금에서 회수비를 차감한 예시입니다. 최초 배송비 정산, 쿠폰, 무료반품 등 다른 조건은 반영하지 않습니다.</small>
+</section>
+<script>
+(() => {
+  const panel = document.getElementById('return-estimate');
+  const fields = panel.querySelectorAll('input');
+  const amounts = panel.querySelectorAll('[data-refund-result]');
+  const won = new Intl.NumberFormat('ko-KR');
+  function update() {
+    const price = fields[0].valueAsNumber;
+    const fee = fields[1].valueAsNumber;
+    const valid = Number.isSafeInteger(price) && price > 0 &&
+      Number.isSafeInteger(fee) && fee >= 0 && fee <= price;
+    panel.querySelector('[data-refund-error]').hidden = valid;
+    panel.querySelector('[data-refund-summary]').hidden = !valid;
+    amounts[0].textContent = valid ? won.format(price - fee) + '원' : '';
+    amounts[1].textContent = valid ? won.format(price) + '원' : '';
+  }
+  panel.addEventListener('input', update);
+  update();
+  panel.hidden = false;
+})();
+</script>
