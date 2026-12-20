@@ -695,7 +695,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e240fc2fa1ba9f24d4cb1e4abe16bc504fc3fdacef0516f5b578ff248693ff94",
+    "digest": "c2753faa6f99b8a8f647574bdf94cd2ecb1cc1c0365ffcadcac01938ed7fb94c",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1294,6 +1294,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/public-holiday-substitution-written-agreement-2026.html": {
+    "digest": "638342b0beb10e5b3885db0bb090943132d8346a224a0fb5d0b08633131579b0",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/rapid-debt-adjustment-before-delinquency-2026.html": {
     "digest": "a3de9855feb69646dd0472ebfd39d5e93d5b6495494a249e07edc25bb246eaa2",
     "modified": "2026-12-10",
@@ -1855,8 +1860,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "ee2cd3b04b5e0304dc4bd9601941b7e777b4643bbb884b524d08f27908642438",
-    "modified": "2026-12-19",
+    "digest": "2864419a4eb3912a51cb5f1ad06a60662e6c904be808924d4ed82aedf7b54c47",
+    "modified": "2026-12-20",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -1915,7 +1920,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7bdc4ec76d16a851a66988627ab4b58913576f69c6e565a6a195ccb6c342a8ad",
+    "digest": "9c5a455ffcb536df41939ed5d05b2b1b99175dc4418ebda0b528d79b3063826b",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
