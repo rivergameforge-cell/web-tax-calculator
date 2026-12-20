@@ -685,7 +685,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "80021a3677b523284f1a2f9f47221f03f517b7bdd7dedf1536257313c41c25f9",
+    "digest": "6f48a888efa288e1b788d990d00b64a7537d302b6fcf9712ab208ca06392e409",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1409,6 +1409,11 @@
     "modified": "2026-12-03",
     "published": "2026-12-03"
   },
+  "blog/sibling-gift-other-relatives-deduction-2026.html": {
+    "digest": "7624f3c816e1a47fecb1791210d4d3806f211761fc9fe91ac633170e4f7e7cde",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/simplified-business-income-statement-monthly-2026.html": {
     "digest": "30d435403817d671d95d0aad4508d944f643fef5ffa604717cddb4db1e6df0cf",
     "modified": "2026-12-10",
@@ -1890,13 +1895,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "10d6dfdf4b8e8ab5a96fc3e37fe545bcd2f2f6dbfb5056cd948e59f4cf42a8c0",
+    "digest": "e7da8e5298115cfd7cc6cc676e7759c09a364e78e09808c8f4bdfb754ccbe362",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "df499359a50a8f5d9d63a70426ebff13982c7f63845f29f49073c58b05987ad4",
-    "modified": "2026-12-18",
+    "digest": "d3f71d5fd6f6afcd53f135363287ffb39fbd67c8d6cf738f22182dcca91017ba",
+    "modified": "2026-12-20",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
