@@ -554,6 +554,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/gym-membership-cancellation-days-used-2026.html": {
+    "digest": "c078d6c538b54562725bf76802f8743859a9ccea216391ab50ea5749185d8b6a",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/gym-pt-culture-tax-deduction.html": {
     "digest": "3089f596b472607ceb8981793cf37ccde24cf0690dc1d0f50a4757c7b457269c",
     "modified": "2026-11-16",
@@ -685,7 +690,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "6f48a888efa288e1b788d990d00b64a7537d302b6fcf9712ab208ca06392e409",
+    "digest": "081535e6159a228190173db3092337e93cbb5edcd0912da1810342b089ff2f21",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1880,7 +1885,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "aa6724a2d10da314cc6c49d085b2d3d28c836f2b9af2afbf121133e42e31f34f",
+    "digest": "3db493b4faf5c7c27f6d37b39fc025a631c769e8f88c46721bf301c99cc7059f",
     "modified": "2026-12-20",
     "published": "2026-04-18"
   },
@@ -1895,7 +1900,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e7da8e5298115cfd7cc6cc676e7759c09a364e78e09808c8f4bdfb754ccbe362",
+    "digest": "094bc7372dd66f872b38bf65f1ba47b75a0682aca5d42c8c3abed5fee4bbb17c",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
