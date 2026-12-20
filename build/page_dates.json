@@ -189,6 +189,11 @@
     "modified": "2026-12-19",
     "published": "2026-12-19"
   },
+  "blog/credit-card-annual-fee-refund-proration-2026.html": {
+    "digest": "6a765a652ae2b316973724e6f3260639ac6ac807a45e5f1502c9d799d44e4933",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/credit-card-deduction-25-percent.html": {
     "digest": "327491830aa8cdf7c28d6268b0de98adccbac22aca43e503d63756a27bcd5dad",
     "modified": "2026-11-16",
@@ -700,7 +705,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "e64ef878b839389abad4e08906774b460d77cda1a89352d4530ccc2c10c2b5ef",
+    "digest": "824297f7c2b35c40904c65d4c180308dd76cbaf8c6ac4a1705be7e9ba4e55e9b",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1930,7 +1935,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "31281af82995b0295bdac23d19773e1063cf1b42eb6b8a5bf749fe76bbc3ebad",
+    "digest": "2e4082d296adb0e2b687cfedbce9caa695b41c38484ba5dc796435fc55ab02df",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },

@@ -1,0 +1,41 @@
+<section id="fee-estimate" aria-labelledby="fee-heading" hidden style="margin:22px 0;padding:18px;border:1px solid #bfdbfe;border-radius:14px;background:#eff6ff;color:#102b4f;scroll-margin-top:96px">
+  <strong id="fee-heading" style="font-size:1.13em">신용카드 연회비 일할 계산기</strong>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0">
+    <label style="flex:1 1 170px;min-width:0">납부 연회비(원)
+      <input type="number" min="1" max="100000000" step="1" inputmode="numeric" required value="36500" style="display:block;box-sizing:border-box;margin-top:5px;width:100%;padding:10px 12px;border:1px solid #94a3b8;border-radius:7px;color:#0f172a;background:white;font-size:16px">
+    </label>
+    <label style="flex:1 1 170px;min-width:0">전체 일수(일)
+      <input type="number" min="1" max="366" step="1" inputmode="numeric" required value="365" style="display:block;box-sizing:border-box;margin-top:5px;width:100%;padding:10px 12px;border:1px solid #94a3b8;border-radius:7px;color:#0f172a;background:white;font-size:16px">
+    </label>
+    <label style="flex:1 1 170px;min-width:0">남은 일수(일)
+      <input type="number" min="0" max="366" step="1" inputmode="numeric" required value="180" style="display:block;box-sizing:border-box;margin-top:5px;width:100%;padding:10px 12px;border:1px solid #94a3b8;border-radius:7px;color:#0f172a;background:white;font-size:16px">
+    </label>
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    <div data-refund-error hidden style="color:#9f1239">연회비는 1원부터 1억 원까지, 전체 일수는 1일부터 366일까지, 남은 일수는 0일부터 전체 일수까지 모두 정수로 입력해 주세요.</div>
+    <div data-refund-summary style="overflow-wrap:anywhere;font-variant-numeric:tabular-nums">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:8px 0">예상 환불액<strong data-refund-result></strong></div>
+    </div>
+  </div>
+  <small style="display:block;font-size:0.9em;margin-top:8px;line-height:1.6;color:#375477">제외할 비용이 없을 때의 단순 일할 계산 예상액입니다. 원 미만은 반올림하며 실제 정산액과 다를 수 있습니다.</small>
+</section>
+<script>
+(() => {
+  const panel = document.getElementById('fee-estimate');
+  const fields = panel.querySelectorAll('input');
+  const result = panel.querySelector('[data-refund-result]');
+  const won = new Intl.NumberFormat('ko-KR');
+  function update() {
+    const [fee, total, days] = Array.from(fields, input => input.valueAsNumber);
+    const valid = [fee, total, days].every(Number.isSafeInteger) &&
+      fee > 0 && fee <= 100000000 && total > 0 && total <= 366 &&
+      days >= 0 && days <= total;
+    panel.querySelector('[data-refund-error]').hidden = valid;
+    panel.querySelector('[data-refund-summary]').hidden = !valid;
+    result.textContent = valid ? won.format(Math.round(fee * days / total)) + '원' : '';
+  }
+  panel.addEventListener('input', update);
+  update();
+  panel.hidden = false;
+})();
+</script>
