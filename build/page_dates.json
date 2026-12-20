@@ -695,7 +695,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "0eaadf2052c355ea45af88459c29351b54dacebd2778451656d9a9aee9f98155",
+    "digest": "e240fc2fa1ba9f24d4cb1e4abe16bc504fc3fdacef0516f5b578ff248693ff94",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1584,6 +1584,11 @@
     "modified": "2026-12-15",
     "published": "2026-12-15"
   },
+  "blog/unpaid-severance-limitation-three-years-2026.html": {
+    "digest": "aefef6786b26619a959e0723e3d45741af97bffbafaa67d17b5f798b9e69df8c",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
+  },
   "blog/unused-annual-leave-promotion-pay-2026.html": {
     "digest": "4df9ecdd090730e5b83fc8fa0a23f7ecb45fca2f51856a05be4c03eb04d23e26",
     "modified": "2026-12-08",
@@ -1900,8 +1905,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "0d4fba070f072e814553b6df22f15646214a171d8aeae9121968a814cbd62f0c",
-    "modified": "2026-12-17",
+    "digest": "88d20adad6fad4a3bd89dc0440886d740da1bbcb1f735d434469d8b1098fb493",
+    "modified": "2026-12-20",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -1910,7 +1915,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e2c42e9e4e260a81775d2c2adb3ae16d777a3fb21465b700b06697308eee625a",
+    "digest": "7bdc4ec76d16a851a66988627ab4b58913576f69c6e565a6a195ccb6c342a8ad",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
