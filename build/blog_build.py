@@ -4,7 +4,7 @@ blog_build.py — 블로그 정적 페이지 빌더
 
 동작:
   blog_post/*.md 원고를 읽어 blog/<slug>.html 로 변환하고,
-  blog/index.html(목록)을 자동 재생성합니다.
+  blog/index.html(목록)과 rss.xml(최신 글 피드)을 자동 재생성합니다.
 
   slug, category, CTA 등 매핑은 아래 POSTS 딕셔너리에서 관리합니다.
   customHtml=True 인 글은 HTML을 덮어쓰지 않고 목록에만 등록됩니다.
@@ -3774,6 +3774,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
   <meta name="keywords" content="세금계산기 블로그,세금 가이드,절세 팁,취득세,양도세,종합소득세,2026년 세금">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://taxcalc.co.kr/blog/">
+  <link rel="alternate" type="application/rss+xml" title="세금계산기 새 글" href="/rss.xml">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta name="google-adsense-account" content="ca-pub-2792604427181547">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2792604427181547" crossorigin="anonymous"></script>
@@ -3821,7 +3822,6 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     .post-list {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }}
     .post-card {{ background: white; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; transition: transform 0.15s, box-shadow 0.15s; display: flex; flex-direction: column; }}
     .post-card:hover {{ transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }}
-    .post-card.is-hidden {{ display: none; }}
     .post-thumb {{ display: block; aspect-ratio: 1200/630; overflow: hidden; background: #eef2ff; }}
     .post-thumb img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
     .post-body {{ padding: 18px 22px 22px; }}
@@ -3831,14 +3831,18 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     .post-card h2 a {{ font-size: 19px; font-weight: 700; color: #111827; text-decoration: none; line-height: 1.45; }}
     .post-card h2 a:hover {{ color: #2563EB; }}
     .post-card .excerpt {{ font-size: 14.5px; color: #4b5563; line-height: 1.7; margin: 0; }}
-    .empty-filter {{ background: white; border: 1px dashed #d1d5db; border-radius: 12px; padding: 36px 24px; text-align: center; color: #9ca3af; font-size: 14px; }}
-    .empty-filter.is-hidden {{ display: none; }}
-    .pagination {{ display: flex; justify-content: center; align-items: center; gap: 6px; margin-top: 28px; flex-wrap: wrap; }}
-    .pagination button {{ background: white; border: 1px solid #e5e7eb; color: #4b5563; padding: 8px 14px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; min-width: 38px; font-family: inherit; }}
-    .pagination button:hover:not(:disabled) {{ background: #eef2ff; color: #2563EB; border-color: #c7d2fe; }}
-    .pagination button.active {{ background: #2563EB; color: white; border-color: #2563EB; }}
-    .pagination button:disabled {{ opacity: 0.4; cursor: not-allowed; }}
-    .pagination.is-hidden {{ display: none; }}
+    .archive {{ margin-top: 36px; scroll-margin-top: 16px; }}
+    .archive h2 {{ margin-bottom: 14px; font-size: 21px; }}
+    .archive-search {{ font: inherit; color: #111827; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 10px; width: 100%; }}
+    .archive-list {{ list-style: none; padding: 0; margin: 0; background: white; border-radius: 12px; }}
+    .archive-list a {{ display: grid; grid-template-columns: 6em 1fr; gap: 10px; padding: 14px; border-bottom: 1px solid #e5e7eb; color: #1e293b; text-decoration: none; line-height: 1.55; overflow-wrap: anywhere; }}
+    .archive-list time {{ color: #475569; font-size: 13px; padding-top: 2px; }}
+    .archive-list a:hover, .archive-list a:focus {{ color: #1d4ed8; text-decoration: underline; }}
+    .archive-list[hidden], .filter-bar[hidden] {{ display: none; }}
+    .hero a {{ display: inline-block; margin-top: 16px; color: white; text-underline-offset: 4px; }}
+    @media (max-width: 560px) {{
+      .archive-list a {{ grid-template-columns: 1fr; gap: 3px; }}
+    }}
     .back-link {{ display: inline-flex; align-items: center; gap: 6px; margin-top: 36px; padding: 12px 24px; background: #2563EB; color: white; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }}
     .back-link:hover {{ background: #1d4ed8; }}
     footer {{ background: #111827; color: #9ca3af; padding: 32px 24px; text-align: center; font-size: 13px; margin-top: 60px; }}
@@ -3867,112 +3871,59 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     <div class="hero">
       <h1>세금계산기 블로그</h1>
       <p>부동산·자동차·소득·금융 세금에 대한 실전 가이드와 절세 팁을 정리합니다. 2026년 최신 세율 기준.</p>
+      <a href="#archive">전체 {total_count}편에서 찾기 ↓</a>
     </div>
 
 {topic_guides}
 
-    <div class="filter-bar" role="tablist" aria-label="블로그 카테고리 필터">
-{filter_chips}
-      <span class="filter-count" id="filter-count">전체 {total_count}개</span>
-    </div>
-
-    <div class="post-list" id="post-list">
+    <div class="post-list" id="post-list" aria-label="최신 글">
 {post_cards}
     </div>
 
-    <div class="empty-filter is-hidden" id="empty-filter">
-      해당 카테고리의 글이 아직 없습니다. 다른 카테고리를 선택해보세요.
-    </div>
-
-    <nav class="pagination is-hidden" id="pagination" aria-label="블로그 페이지 이동"></nav>
-
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">전체 글</h2>
+      <div class="filter-bar" hidden>
+        <input type="search" class="archive-search" placeholder="글 제목 검색" aria-label="글 제목 검색">
+{filter_chips}
+        <span class="filter-count" id="filter-count" role="status">전체 {total_count}개</span>
+      </div>
+      <ul class="archive-list">
+{archive_links}
+      </ul>
+      <p id="empty-filter" hidden>일치하는 글이 없습니다. 검색어나 분야를 바꿔 보세요.</p>
+      <a class="back-link" href="#archive">전체 글 검색으로 ↑</a>
+    </section>
     <a href="/" class="back-link">← 세금계산기로 돌아가기</a>
 
   <script>
     (function () {{
-      var POSTS_PER_PAGE = 6;
-      var listEl = document.getElementById('post-list');
-      var chips = document.querySelectorAll('.filter-chip');
-      var countEl = document.getElementById('filter-count');
-      var emptyEl = document.getElementById('empty-filter');
-      var pagerEl = document.getElementById('pagination');
-      var allCards = Array.prototype.slice.call(listEl.querySelectorAll('.post-card'));
-      var currentFilter = 'all';
-      var currentPage = 1;
-
-      function visibleCards() {{
-        return allCards.filter(function (c) {{
-          return currentFilter === 'all' || c.dataset.category === currentFilter;
-        }});
-      }}
-
+      const controls = document.querySelector('.filter-bar');
+      const search = controls.querySelector('input');
+      const chips = controls.querySelectorAll('.filter-chip');
+      const rows = document.querySelectorAll('.archive-list li');
+      let filter = 'all';
+      const normalize = value => value.toLowerCase().replace(/\\s+/g, '');
       function render() {{
-        var visible = visibleCards();
-        var totalPages = Math.max(1, Math.ceil(visible.length / POSTS_PER_PAGE));
-        if (currentPage > totalPages) currentPage = totalPages;
-        var start = (currentPage - 1) * POSTS_PER_PAGE;
-        var end = start + POSTS_PER_PAGE;
-
-        allCards.forEach(function (card) {{
-          var inFilter = currentFilter === 'all' || card.dataset.category === currentFilter;
-          var idxInFiltered = visible.indexOf(card);
-          var inPage = inFilter && idxInFiltered >= start && idxInFiltered < end;
-          card.classList.toggle('is-hidden', !inPage);
+        const query = normalize(search.value);
+        let count = 0;
+        rows.forEach(row => {{
+          row.hidden = (filter !== 'all' && row.dataset.category !== filter)
+            || !normalize(row.querySelector('span').textContent).includes(query);
+          if (!row.hidden) count++;
         }});
-
-        countEl.textContent = currentFilter === 'all'
-          ? '전체 ' + visible.length + '개'
-          : visible.length + '개 글';
-        emptyEl.classList.toggle('is-hidden', visible.length > 0);
-
-        if (visible.length <= POSTS_PER_PAGE) {{
-          pagerEl.classList.add('is-hidden');
-          pagerEl.innerHTML = '';
-          return;
-        }}
-        pagerEl.classList.remove('is-hidden');
-        pagerEl.innerHTML = '';
-
-        var prev = document.createElement('button');
-        prev.type = 'button';
-        prev.textContent = '←';
-        prev.disabled = currentPage === 1;
-        prev.addEventListener('click', function () {{ currentPage--; render(); window.scrollTo({{top:0,behavior:'smooth'}}); }});
-        pagerEl.appendChild(prev);
-
-        for (var i = 1; i <= totalPages; i++) {{
-          (function (page) {{
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.textContent = String(page);
-            if (page === currentPage) btn.classList.add('active');
-            btn.addEventListener('click', function () {{ currentPage = page; render(); window.scrollTo({{top:0,behavior:'smooth'}}); }});
-            pagerEl.appendChild(btn);
-          }})(i);
-        }}
-
-        var next = document.createElement('button');
-        next.type = 'button';
-        next.textContent = '→';
-        next.disabled = currentPage === totalPages;
-        next.addEventListener('click', function () {{ currentPage++; render(); window.scrollTo({{top:0,behavior:'smooth'}}); }});
-        pagerEl.appendChild(next);
+        document.getElementById('filter-count').textContent = count + '개 글';
+        document.getElementById('empty-filter').hidden = count !== 0;
       }}
-
-      chips.forEach(function (chip) {{
-        chip.addEventListener('click', function () {{
-          chips.forEach(function (c) {{
-            c.classList.remove('active');
-            c.setAttribute('aria-selected', 'false');
-          }});
-          chip.classList.add('active');
-          chip.setAttribute('aria-selected', 'true');
-          currentFilter = chip.dataset.filter;
-          currentPage = 1;
-          render();
+      chips.forEach(chip => chip.addEventListener('click', () => {{
+        filter = chip.dataset.filter;
+        chips.forEach(item => {{
+          item.classList.toggle('active', item === chip);
+          item.setAttribute('aria-pressed', String(item === chip));
         }});
-      }});
-
+        render();
+      }}));
+      search.addEventListener('input', render);
+      controls.hidden = false;
       render();
     }})();
   </script>
@@ -4010,6 +3961,50 @@ def render_topic_guides(posts: list[dict]) -> str:
             + '\n      </div>\n    </section>')
 
 
+def newest_first(posts):
+    # 같은 날에 등록한 글은 마지막 등록순으로 정렬한다.
+    return sorted(reversed(posts), key=lambda p: p["meta"]["date"], reverse=True)
+
+
+def render_feed(posts):
+    """Keep the existing calculator entries and publish the latest 50 articles."""
+    from datetime import datetime, timedelta, timezone
+    from email.utils import format_datetime
+    from xml.etree import ElementTree as xml
+    from build import load_all_content
+
+    base = "https://taxcalc.co.kr/"
+    feed = xml.Element("rss", version="2.0", attrib={"xmlns:atom": "http://www.w3.org/2005/Atom"})
+    channel = xml.SubElement(feed, "channel")
+    xml.SubElement(channel, "title").text = "세금계산기 | 새 글과 주요 계산기"
+    xml.SubElement(channel, "link").text = base
+    xml.SubElement(channel, "description").text = "세금·근로·생활 경제의 최신 글과 주요 계산기를 소개합니다."
+    xml.SubElement(channel, "language").text = "ko"
+    xml.SubElement(channel, "atom:link", href=base + "rss.xml", rel="self", type="application/rss+xml")
+
+    def add_item(path, title, description, published=None):
+        item = xml.SubElement(channel, "item")
+        xml.SubElement(item, "title").text = title
+        xml.SubElement(item, "link").text = base + path
+        xml.SubElement(item, "guid", isPermaLink="true").text = base + path
+        xml.SubElement(item, "description").text = description
+        if published:
+            date = datetime.fromisoformat(published).replace(tzinfo=timezone(timedelta(hours=9)))
+            xml.SubElement(item, "pubDate").text = format_datetime(date)
+
+    for post in newest_first(posts)[:50]:
+        meta, text = post["meta"], post["parsed"]
+        add_item(f'blog/{meta["slug"]}.html', text["title"], text["description"], meta["date"])
+    calculators = load_all_content()
+    for route in ("real-estate/acquisition", "real-estate/capital-gains", "real-estate/comprehensive",
+                  "vehicle/vehicle-tax", "income/salary", "income/comprehensive", "inherit/inheritance",
+                  "inherit/gift", "stocks/foreign", "income/customs"):
+        page = calculators[route]
+        add_item(route + ".html", page["title"], page["metaDescription"])
+    xml.indent(feed)
+    return xml.tostring(feed, encoding="unicode", xml_declaration=True) + "\n"
+
+
 def render_index(posts: list[dict]) -> str:
     import json
 
@@ -4024,24 +4019,36 @@ def render_index(posts: list[dict]) -> str:
         ("vehicle", "자동차"),
         ("loan", "대출"),
         ("fines", "과태료"),
-        ("other", "생활 세금"),
+        ("income", "소득·세금"),
+        ("other", "생활 경제"),
+        ("etc", "기타"),
     ]
     present = {p["meta"]["category"] for p in posts}
     chips_html = []
-    for i, (cid, label) in enumerate(cat_order):
+    missing = present.difference(dict(cat_order))
+    if missing:
+        raise ValueError(f"목록 필터가 없는 카테고리: {sorted(missing)}")
+    for cid, label in cat_order:
         if cid != "all" and cid not in present:
             continue
         active = " active" if cid == "all" else ""
         aria = "true" if cid == "all" else "false"
         chips_html.append(
-            f'      <button class="filter-chip{active}" data-filter="{cid}" type="button" role="tab" aria-selected="{aria}">{label}</button>'
+            f'      <button class="filter-chip{active}" data-filter="{cid}" type="button" aria-pressed="{aria}">{label}</button>'
         )
 
     # 카드: 날짜 내림차순 정렬
-    # Later registrations lead when multiple posts share the same publication day.
-    posts_sorted = sorted(reversed(posts), key=lambda p: p["meta"]["date"], reverse=True)
+    posts_sorted = newest_first(posts)
     cards_html = []
+    archive = []
     for p in posts_sorted:
+        meta = p["meta"]
+        archive.append(
+            f'        <li data-category="{meta["category"]}"><a href="/blog/{meta["slug"]}.html">'
+            f'<time datetime="{meta["date"]}">{meta["date"]}</time>'
+            f'<span>{html_escape(p["parsed"]["title"])}</span></a></li>'
+        )
+    for p in posts_sorted[:6]:
         meta = p["meta"]
         parsed = p["parsed"]
         excerpt = make_excerpt(parsed["description"])
@@ -4080,7 +4087,7 @@ def render_index(posts: list[dict]) -> str:
                 "datePublished": p["meta"]["date"],
                 "image": f"https://taxcalc.co.kr/thumbnails/{p['meta']['slug']}.webp",
             }
-            for p in posts_sorted
+            for p in posts_sorted[:6]
         ],
     }
     jsonld_str = json.dumps(blog_jsonld, ensure_ascii=False, indent=2)
@@ -4089,6 +4096,7 @@ def render_index(posts: list[dict]) -> str:
         topic_guides=render_topic_guides(posts),
         filter_chips="\n".join(chips_html),
         total_count=len(posts_sorted),
+        archive_links="\n".join(archive),
         post_cards="\n".join(cards_html),
         blog_jsonld=jsonld_str,
     )
@@ -4169,7 +4177,11 @@ def main() -> int:
         print(f"  ✓ {out_path.relative_to(ROOT)}  (FAQ/H2 자동변환)")
 
     # 인덱스 재생성
+    if len(processed) != len(POSTS):
+        print("[!] 원고 누락 또는 파싱 오류로 목록과 RSS 갱신을 중단했습니다.")
+        return 1
     index_html = render_index(processed)
+    (ROOT / "rss.xml").write_text(render_feed(processed), encoding="utf-8", newline="\n")
     INDEX_PATH.write_text(index_html, encoding="utf-8", newline='\n')
     update_homepage_latest(processed)
     print(f"\n▶ blog/index.html 재생성 — 총 {len(processed)}편")

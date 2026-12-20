@@ -1,82 +1,420 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>세금계산기 2026 - 대한민국 모든 세금 계산</title>
-    <link>https://taxcalc.co.kr</link>
-    <description>2026년 최신 세율 기준. 취득세, 양도소득세, 자동차세, 종합소득세, 상속·증여세 등 31종 세금을 무료로 정확하게 계산하세요.</description>
+    <title>세금계산기 | 새 글과 주요 계산기</title>
+    <link>https://taxcalc.co.kr/</link>
+    <description>세금·근로·생활 경제의 최신 글과 주요 계산기를 소개합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Apr 2026 00:00:00 +0900</lastBuildDate>
-    <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
-
+    <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>부동산 취득세 계산기</title>
-      <link>https://taxcalc.co.kr/#real-estate/acquisition</link>
-      <description>2026년 최신 세율로 주택·토지·건물 취득세를 계산합니다. 다주택 중과, 생애최초 감면, 출산·양육 감면까지 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#real-estate/acquisition</guid>
+      <title>상조 해약환급금, 영업정지 처분으로 해제하면 위약금은 0원</title>
+      <link>https://taxcalc.co.kr/blog/prepaid-funeral-plan-refund-termination-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/prepaid-funeral-plan-refund-termination-2026.html</guid>
+      <description>선불식 상조 계약의 재화와 장례 서비스를 받기 전에 업체의 영업정지 처분을 이유로 해제하면 위약금은 0원입니다. 120만 원을 내고 환급액을 90만 원으로 안내받은 사례로 정산 내역과 환급 기한을 확인하세요.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>신용카드 연회비 환불, 해지일 기준 일할 계산과 제외 비용</title>
+      <link>https://taxcalc.co.kr/blog/credit-card-annual-fee-refund-proration-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/credit-card-annual-fee-refund-proration-2026.html</guid>
+      <description>신용카드 연회비 환불액이 1만 8,000원과 9,000원으로 달라지는 이유를 해지일 기준으로 계산합니다. 신규 발급비와 부가서비스 비용의 제외 조건, 10영업일 내 반환 원칙도 살펴봅니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>반품 배송비 부담, 단순변심은 소비자·오배송은 판매자</title>
+      <link>https://taxcalc.co.kr/blog/domestic-shopping-return-shipping-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/domestic-shopping-return-shipping-2026.html</guid>
+      <description>250mm 운동화를 주문했는데 발에 안 맞을 때와 240mm가 배송됐을 때의 반품 배송비 부담을 비교합니다. 상품가와 회수비를 입력해 예상 환급액을 확인하고 반품 사유를 정정하는 방법을 알아보세요.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>출산휴가 연차 계산, 실제 출근 75%여도 15일 받을 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/maternity-leave-annual-attendance-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/maternity-leave-annual-attendance-2026.html</guid>
+      <description>출산휴가 연차 계산에서 실제 출근한 날이 180일이어도 출근율이 100%가 되는 이유를 살펴봅니다. 소정근로일 240일 중 출산전후휴가와 겹친 60일을 세는 법과 연차 15일의 발생 요건을 확인하세요.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>휴일대체, 원래 쉬는 토요일로 공휴일을 옮길 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/public-holiday-substitution-written-agreement-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/public-holiday-substitution-written-agreement-2026.html</guid>
+      <description>상시 근로자 5인 이상 사업장에서 성탄절 출근 공지를 받았다면 근무표를 확인하세요. 원래 쉬던 토요일로는 성탄절을 대체할 수 없습니다. 12월 26일 근무표 두 사례로 근로자대표 서면합의 요건과 8시간 근무 수당을 살펴봅니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>퇴직금 소멸시효 3년, 퇴직일에 14일을 더해도 될까?</title>
+      <link>https://taxcalc.co.kr/blog/unpaid-severance-limitation-three-years-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/unpaid-severance-limitation-three-years-2026.html</guid>
+      <description>퇴직금 소멸시효 3년은 통상 퇴직일부터 진행합니다. 2024년 1월 1일 퇴직 사례로 지급기한 14일을 더하면 안 되는 이유와 내용증명 후 6개월 안에 확인할 조치를 설명합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>보험 청약철회 기간, 증권을 늦게 받아도 15일이 남을까?</title>
+      <link>https://taxcalc.co.kr/blog/insurance-withdrawal-two-deadlines-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/insurance-withdrawal-two-deadlines-2026.html</guid>
+      <description>보험 청약철회 기간은 증권을 늦게 받으면 15일보다 짧아질 수 있습니다. 11월 2일 청약 후 증권을 5일과 23일에 받은 사례로 마감일을 비교하고 철회 방법과 보험료 반환 기한을 안내합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>학원비 환불, 석 달치 90만 원 내고 첫 달에 그만두면 얼마일까?</title>
+      <link>https://taxcalc.co.kr/blog/academy-tuition-refund-hours-elapsed-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/academy-tuition-refund-hours-elapsed-2026.html</guid>
+      <description>월 30만 원씩 석 달치 학원비를 선납했다면 첫 달 12시간 중 5시간이 지난 뒤 환불액은 75만 원입니다. 첫 달 3시간, 5시간, 7시간이 지났을 때의 반환액과 둘째 달에 그만둔 경우를 비교합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>헬스장 환불, 3번 갔는데 왜 20일치를 뺄까?</title>
+      <link>https://taxcalc.co.kr/blog/gym-membership-cancellation-days-used-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/gym-membership-cancellation-days-used-2026.html</guid>
+      <description>헬스장 환불 시 90일권으로 3번 운동해도 20일치 회비가 빠질 수 있습니다. 별도 반환 약정 없이 본인 사정으로 해지할 때 27만 원에서 위약금과 이용료를 빼는 방법을 기간제와 횟수제로 나눠 설명합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>형제간 증여세, 형과 누나에게 각각 800만 원 받으면 얼마일까?</title>
+      <link>https://taxcalc.co.kr/blog/sibling-gift-other-relatives-deduction-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/sibling-gift-other-relatives-deduction-2026.html</guid>
+      <description>형에게 먼저 800만 원을 받은 남동생이 누나에게도 800만 원을 받으면 증여세 산출세액은 60만 원입니다. 기타 친족 공제 잔액과 동일인 가산 기준을 구분하고 두 증여가 동시에 이뤄진 경우와 비교합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>상속세 신고기한, 사망한 달 말일부터 6개월 계산법</title>
+      <link>https://taxcalc.co.kr/blog/inheritance-return-end-of-month-deadline-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/inheritance-return-end-of-month-deadline-2026.html</guid>
+      <description>2026년 6월 1일과 30일에 시작된 상속의 일반 신고기한은 모두 12월 31일입니다. 사망한 달 말일부터 6개월을 세는 방법과 마지막 날이 토요일일 때의 신고·납부기한을 달력 예시로 설명합니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>수습기간 해고, 입사 두 달째 구두 통보도 효력이 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/probation-dismissal-written-notice-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/probation-dismissal-written-notice-2026.html</guid>
+      <description>입사 두 달째에 “내일부터 나오지 마세요”라는 말을 들었다면 상시근로자 5인 기준과 해고 서면통지 요건을 확인하세요. 계속근로 3개월 미만일 때 해고예고가 어떻게 달라지는지, 회사에 어떤 문구로 근무 지시를 확인할지도 알아봅니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>경력증명서 발급, 퇴사 후 3년 안에 급여 빼고 요청할 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/employment-certificate-request-three-years-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/employment-certificate-request-three-years-2026.html</guid>
+      <description>전 직장 경력증명서 양식에 연봉란이 있어도 근무 기간과 담당 업무만 요청할 수 있습니다. 계속 근무 30일과 퇴직 후 3년의 의미, 회사의 발급 시점과 인사팀에 보낼 요청 문구를 확인해 보세요.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>월세 연체 해지 기준, 월 60만 원이면 미납액 120만 원</title>
+      <link>https://taxcalc.co.kr/blog/residential-rent-arrears-two-periods-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/residential-rent-arrears-two-periods-2026.html</guid>
+      <description>월세 60만 원을 두 달간 20만 원씩만 냈다면 미납액은 80만 원입니다. 세 번째 달에 낸 금액에 따라 2기분인 120만 원에 이르는지 계산하고 해지 통지의 문구와 도달 시점을 확인해 보세요.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>보상휴가제 계산, 2시간 더 일하고 2시간 쉬면 충분할까?</title>
+      <link>https://taxcalc.co.kr/blog/compensatory-leave-overtime-conversion-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/compensatory-leave-overtime-conversion-2026.html</guid>
+      <description>평일 법정 연장근로 2시간에 50%를 가산하면 전액 전환 시 유급 보상휴가는 3시간입니다. 시간급 통상임금 12,000원 사례로 서면합의 범위에 따라 현금 지급액과 휴가 시간을 대조하는 방법을 알아봅니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>수정세금계산서 작성일자, 일부 반품은 환입일로 쓰세요</title>
+      <link>https://taxcalc.co.kr/blog/corrected-tax-invoice-return-vs-cancellation-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/corrected-tax-invoice-return-vs-cancellation-2026.html</guid>
+      <description>반품 시 수정세금계산서 작성일자는 상품이 돌아온 환입일입니다. 2026년 6월에 판 10상자 중 7월에 3상자를 돌려받은 사례로 비고란에 적을 날짜와 발급기한, 부가세 신고 시기를 살펴봅니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부가세 조기환급 15일, 신고한 날부터 셀까?</title>
+      <link>https://taxcalc.co.kr/blog/early-vat-refund-equipment-deadline-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/early-vat-refund-equipment-deadline-2026.html</guid>
+      <description>부가세 조기환급 15일은 신고기한이 지난 다음 날부터 셉니다. 2026년 11월 기계를 산 일반과세자의 10·11월 신고 사례로 공휴일이 낀 신고기한과 환급기한, 설비 취득명세서를 확인합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>보험 실효 후 부활 조건, 3년은 언제부터 셀까?</title>
+      <link>https://taxcalc.co.kr/blog/lapsed-insurance-reinstatement-refund-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/lapsed-insurance-reinstatement-refund-2026.html</guid>
+      <description>보험료를 10월에 처음 연체하고 계약이 12월에 해지됐다면 부활 청약 기간은 12월 해지일부터 셉니다. 생명보험 표준약관을 기준으로 해약환급금이 0원인 경우와 이미 받은 경우, 연체보험료 계산과 보장 공백을 살펴봅니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>임금명세서 기재사항, 실수령액만 적혀 있어도 될까?</title>
+      <link>https://taxcalc.co.kr/blog/variable-pay-wage-statement-calculation-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/variable-pay-wage-statement-calculation-2026.html</guid>
+      <description>실수령액 한 줄로는 임금명세서 기재사항을 충족할 수 없습니다. 시급 12,000원에 근무표는 160시간, 명세서는 158시간인 사례로 기본급 계산방법과 급여 공제내역을 확인해 봅니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>긴급복지 의료지원 300만 원 한도, 간병비도 포함될까?</title>
+      <link>https://taxcalc.co.kr/blog/emergency-medical-support-before-discharge-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/emergency-medical-support-before-discharge-2026.html</guid>
+      <description>긴급복지 의료지원에서 간병비와 제증명료를 제외하면 얼마까지 지원받을 수 있을까요? 2026년 기준으로 입원 중 지출 320만 원의 계산 예시와 퇴원 3일 전 요청 방법, 1인실 예외를 설명합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>간이과세자 세금계산서, 신규라면 언제부터 발급할까?</title>
+      <link>https://taxcalc.co.kr/blog/simplified-vat-first-period-tax-invoice-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/simplified-vat-first-period-tax-invoice-2026.html</guid>
+      <description>2026년 10월에 개업한 신규 간이과세자는 이듬해 6월 30일까지 영수증을 발급합니다. 3개월 공급대가가 1,200만 원과 1,170만 원인 문구점의 7월 세금계산서 발급 요건을 비교합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>한정승인 신문공고 기한은 5일, 채권 신고는 2개월 이상</title>
+      <link>https://taxcalc.co.kr/blog/limited-acceptance-creditor-public-notice-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/limited-acceptance-creditor-public-notice-2026.html</guid>
+      <description>한정승인 신문공고의 5일 기한과 채권 신고기간 2개월 이상을 구분하고, 심판 고지 기록과 실제 게재일을 확인하는 방법부터 알고 있는 채권자에 대한 개별 최고까지 설명합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>유산휴가 기간, 임신 105일과 106일은 어떻게 다를까?</title>
+      <link>https://taxcalc.co.kr/blog/miscarriage-leave-week-15-16-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/miscarriage-leave-week-15-16-2026.html</guid>
+      <description>근로자 본인의 유산휴가는 임신기간 105일이면 10일, 106일이면 30일입니다. 고용노동부의 주수 환산 기준과 12월 1일 당일 근무 여부에 따른 휴가 종료일, 회사에 제출할 신청서와 진단서를 살펴봅니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>실업급여 부정수급, 하루 알바 신고 기준은 근무일 vs 입금일?</title>
+      <link>https://taxcalc.co.kr/blog/unemployment-benefit-one-day-work-report-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/unemployment-benefit-one-day-work-report-2026.html</guid>
+      <description>실업급여 수급 중 하루 알바를 하고 다음 달에 일당을 받는 사례로 근로 사실을 신고할 회차와 실업인정일수 계산법, 신청 후 누락을 발견했을 때의 대응 방법을 설명합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>국민연금 임의가입, 전업주부 신청 조건과 첫 보험료 계산</title>
+      <link>https://taxcalc.co.kr/blog/voluntary-pension-homemaker-before-sixty-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/voluntary-pension-homemaker-before-sixty-2026.html</guid>
+      <description>배우자가 국민연금 사업장가입자이고 본인 소득이 없는 전업주부의 임의가입 조건을 살펴봅니다. 적용제외와 납부예외를 구분하고, 2026년 12월 중순 가입 시 첫 보험료가 96,230원 또는 101,300원이 되는 이유를 계산합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>월세 인상률 5%, 6개월 만에 또 올릴 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/residential-rent-raise-one-year-rule-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/residential-rent-raise-one-year-rule-2026.html</guid>
+      <description>월세를 80만 원으로 올린 지 6개월 만에 집주인이 84만 원을 요구하면 받아들여야 할까요? 직전 인상 후 1년을 세는 기준과 월세 인상 사유를 짚고, 13개월이 지난 경우에 82만 원·84만 원·85만 원의 인상률을 비교합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>신용카드 분실신고 전 결제, 60일은 언제부터 셀까?</title>
+      <link>https://taxcalc.co.kr/blog/lost-credit-card-unauthorized-charge-lookback-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/lost-credit-card-unauthorized-charge-lookback-2026.html</guid>
+      <description>분실한 신용카드의 부정사용은 카드사가 신고를 접수한 날부터 60일을 거슬러 봅니다. 접수 20일 전과 70일 전, 접수 후 결제를 비교하고 회원이 책임질 수 있는 경우와 보상 신청 방법을 알아봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>부동산 실거래 신고 후 매매계약 해제, 30일 안에 누가 신고할까?</title>
+      <link>https://taxcalc.co.kr/blog/cancelled-home-sale-report-deadline-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/cancelled-home-sale-report-deadline-2026.html</guid>
+      <description>부동산 실거래 신고 후 매매계약을 해제했다면 확정일부터 30일 안에 누가 신고해야 할까요? 11월 2일 해제 후 5일에 계약금을 돌려받은 사례로 신고 마감일과 중개사가 신고할 수 있는 경우, 상대방이 거부할 때 필요한 서류를 알아봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>자동차 취득세 다자녀 감면, 두 자녀라면 6인승과 7인승이 35만 원 차이 나는 경우</title>
+      <link>https://taxcalc.co.kr/blog/two-child-car-tax-six-vs-seven-seats-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/two-child-car-tax-six-vs-seven-seats-2026.html</guid>
+      <description>두 자녀 가구의 감면 전 자동차 취득세가 각각 210만 원이면 6인승은 140만 원, 7인승은 105만 원을 냅니다. 산출세액 140만 원까지 납부액이 같은 이유와 다자녀 감면 요건을 확인하세요.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>전입신고 과태료 기준액, 7일 지연은 5천 원, 8일 지연은 2만 원</title>
+      <link>https://taxcalc.co.kr/blog/moving-in-registration-late-penalty-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/moving-in-registration-late-penalty-2026.html</guid>
+      <description>이사 후 14일 안에 전입신고를 못 했다면 과태료는 얼마일까요? 신고기한이 12월 2일일 때 9일과 10일의 기준액을 비교하고, 어느 주민센터에 신고하고 지연 사유를 입증할 자료는 어떻게 확인하는지 안내합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>취득세 납부기한, 취득 후 60일 안에 등기한다면 신청서 접수일까지</title>
+      <link>https://taxcalc.co.kr/blog/home-acquisition-tax-before-registration-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/home-acquisition-tax-before-registration-2026.html</guid>
+      <description>아파트 매매 후 60일 안에 소유권이전등기를 신청하면 접수일까지 취득세를 신고하고 납부해야 합니다. 11월 잔금일과 등기 접수일, 완료일을 비교해 취득세 납부기한을 판단하는 기준을 설명합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>해산급여, 주거급여만 받아도 쌍둥이를 낳으면 140만 원 받습니다</title>
+      <link>https://taxcalc.co.kr/blog/basic-livelihood-childbirth-twins-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/basic-livelihood-childbirth-twins-2026.html</guid>
+      <description>산모가 주거급여만 받아도 쌍둥이를 출산하면 해산급여는 140만 원입니다. 급여 두 종류를 받는 산모가 한 명을 낳을 때와 비교해 지급액을 계산하고, 출산예정일 4주 전부터 신청할 때 필요한 서류를 살펴봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>과태료 이의신청 60일은 부과 통지를 받은 날부터, 사전통지와 구분하는 기준</title>
+      <link>https://taxcalc.co.kr/blog/fine-objection-notice-vs-final-order-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/fine-objection-notice-vs-final-order-2026.html</guid>
+      <description>과태료 이의신청 60일은 정식 부과 통지를 받은 날이 기준입니다. 사전통지와 부과 통지를 받은 날짜를 예로 들어 의견 제출 기한, 서면 이의제기 접수처, 감경 자진납부의 효과를 비교합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>장제급여 80만 원, 가족이 아닌 친구가 장례를 치러도 받을 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/funeral-benefit-actual-organizer-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/funeral-benefit-actual-organizer-2026.html</guid>
+      <description>2026년 장제급여는 고인 한 명당 80만 원입니다. 주거급여만 받던 친구의 장례를 치른 사례로 신청 자격을 살펴보고, 사망신고를 마쳤거나 영수증 명의가 다른 경우 준비할 서류를 알아봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>연장근로수당 계산, 주 33시간이어도 하루 9시간 일하면 얼마일까?</title>
+      <link>https://taxcalc.co.kr/blog/overtime-daily-eight-below-weekly-forty-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/overtime-daily-eight-below-weekly-forty-2026.html</guid>
+      <description>연차를 써서 주 33시간을 일했어도 하루 9시간 근무했다면 연장근로수당이 발생합니다. 통상시급 14,000원일 때 연장 1시간의 임금 21,000원을 기본분과 가산분으로 나눠 계산합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>생리휴가 무급 기준, 하루 쓰면 월급이 얼마나 줄어들까?</title>
+      <link>https://taxcalc.co.kr/blog/menstrual-leave-pay-and-monthly-use-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/menstrual-leave-pay-and-monthly-use-2026.html</guid>
+      <description>2026년 생리휴가는 무급이 원칙입니다. 시간급 통상임금 12,500원에 8시간을 적용해 세전 월급이 280만 원에서 270만 원이 되는 사례를 유급 약정과 비교합니다. 월 1일 사용과 이월 여부, 교대근무자의 주말 신청 기준도 살펴봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>연말정산 경로우대 공제, 만 70세 이상 근로자 본인도 100만 원 추가</title>
+      <link>https://taxcalc.co.kr/blog/year-end-senior-deduction-employee-self-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/year-end-senior-deduction-employee-self-2026.html</guid>
+      <description>2026년 귀속 연말정산에서 1956년생 근로자 본인의 기본공제와 경로우대 추가공제는 합계 250만 원입니다. 과세표준이 2천만 원에서 1,900만 원으로 낮아질 때 산출세액과 환급액을 구분해 봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>장애수당 월 6만 원과 3만 원, 보장시설 수급 여부가 기준입니다</title>
+      <link>https://taxcalc.co.kr/blog/disability-allowance-residential-facility-rates-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/disability-allowance-residential-facility-rates-2026.html</guid>
+      <description>2026년 장애수당은 재가 생계·의료급여 수급자에게 월 6만 원, 보장시설 생계·의료급여 수급자에게 월 3만 원을 지급합니다. 주거·교육급여 수급자와 차상위계층의 지급액, 퇴소 후 기준과 신청 첫 달의 지급 원칙을 살펴봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>성년 자녀의 증여세 면제한도, 부모와 조부모 합쳐 10년 5천만 원일까?</title>
+      <link>https://taxcalc.co.kr/blog/gift-deduction-grandparent-parent-shared-limit-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/gift-deduction-grandparent-parent-shared-limit-2026.html</guid>
+      <description>성년 거주자가 5년 전 아버지에게서 3천만 원을 받고 할머니에게서 다시 3천만 원을 받는 사례로 직계존속 증여재산공제 잔액과 증여세 10년 합산 기준을 비교합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>국세 납세증명서 발급, 유효기간이 30일보다 짧은 이유</title>
+      <link>https://taxcalc.co.kr/blog/national-tax-certificate-short-validity-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/national-tax-certificate-short-validity-2026.html</guid>
+      <description>국세 납세증명서의 유효기간은 발급한 날부터 30일간이 원칙이지만 고지된 국세의 지정납부기한까지로 정해질 수 있습니다. 같은 날 발급받은 두 사람의 사례로 은행 제출 전 재발급이 필요한지 살펴봅니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>전세금 내용증명 반송, 영수증만으로 도달을 입증할 수 있을까?</title>
+      <link>https://taxcalc.co.kr/blog/jeonse-notice-delivery-proof-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/jeonse-notice-delivery-proof-2026.html</guid>
+      <description>전세금 내용증명이 반송되면 발송 영수증만으로는 갱신 거절 통지가 집주인에게 도달했는지 입증하기 어렵습니다. 만료 2개월 전까지 확인할 배달 기록과 폐문부재·수취 거절의 차이, 다시 보낼 문구를 예시로 살펴봅니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>장애인 고속도로 통행료 할인, 선불은 다음 달 환급·후불은 청구 때 반영</title>
+      <link>https://taxcalc.co.kr/blog/disability-highpass-prepaid-discount-timing-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/disability-highpass-prepaid-discount-timing-2026.html</guid>
+      <description>장애인 고속도로 통행료 할인 50%가 언제 반영되는지 통합복지카드 선불 환급과 후불 청구로 나눠 비교합니다. 12월 통행료 8,000원 사례로 차량과 탑승 요건도 확인하세요.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>상가 권리금 회수 기회, 만료 6개월 전부터 임대차 종료까지 보호</title>
+      <link>https://taxcalc.co.kr/blog/shop-goodwill-recovery-six-month-window-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/shop-goodwill-recovery-six-month-window-2026.html</guid>
+      <description>상가 권리금 회수 기회는 만료 6개월 전부터 임대차 종료까지 보호됩니다. 만료 3주 전 카페 인수자를 찾은 사례로 신규 임차인 주선 방법과 계약 거절 사유를 짚고, 약정 권리금 3,000만 원일 때 손해배상 상한을 계산합니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>기초연금 부부감액, 둘 다 수급권자면 각자 20%씩 줄어요</title>
+      <link>https://taxcalc.co.kr/blog/basic-pension-couple-reduction-both-eligible-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/basic-pension-couple-reduction-both-eligible-2026.html</guid>
+      <description>기초연금 부부감액은 두 분 모두 수급권자일 때 각자 20%씩 적용합니다. 월 30만 원과 20만 원으로 산정된 경우와 2026년 최대액 사례를 비교하고 추가 감액 조건도 확인하세요.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>전기요금 복지할인, 중증장애인 겨울 한도는 월 1만 6천 원</title>
+      <link>https://taxcalc.co.kr/blog/electricity-severe-disability-winter-cap-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/electricity-severe-disability-winter-cap-2026.html</guid>
+      <description>중증장애인 전기요금 복지할인 한도는 겨울에 월 1만 6천 원, 6~8월에 월 2만 원입니다. 같은 요금으로 7월과 12월 할인액을 비교하고 검침 기간이 두 계절에 걸칠 때 고지서에서 확인할 항목을 짚어봅니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>도시가스 요금감면, 신청 다음 날부터 한도는 어떻게 계산할까?</title>
+      <link>https://taxcalc.co.kr/blog/city-gas-discount-midmonth-proration-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/city-gas-discount-midmonth-proration-2026.html</guid>
+      <description>도시가스 요금감면을 12월 15일에 새로 신청하면 왜 16일분만 한도 계산에 들어갈까요? 사용기간에 따라 달라지는 적용 일수와 기본요금 제외 기준, 이사 후 소급 여부를 확인하세요.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>배우자 유산휴가 청구 기한은 20일, 최대 5일 중 첫 3일 유급</title>
+      <link>https://taxcalc.co.kr/blog/spouse-pregnancy-loss-leave-claim-period-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/spouse-pregnancy-loss-leave-claim-period-2026.html</guid>
+      <description>배우자 유산·사산휴가는 유산·사산일부터 20일 이내에 회사에 청구합니다. 최대 5일 중 첫 3일 유급 기준과 전자문서 작성 예시, 고용보험 급여 신청 기간과 회사 부담액을 살펴봅니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>지방세 환급금 조회, 안내문을 다시 받으면 5년이 새로 시작될까?</title>
+      <link>https://taxcalc.co.kr/blog/wetax-local-tax-refund-expiry-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/wetax-local-tax-refund-expiry-2026.html</guid>
+      <description>지방세 환급금 조회 후 소멸시효 5년을 계산할 때 기준이 되는 날과 재안내의 영향을 살펴봅니다. 위택스에서 이번 환급금을 신청하는 방법과 환급 계좌신고의 차이도 확인하세요.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>퇴직금 지급기한 14일, 회사가 다음 월급날로 미뤄도 될까?</title>
+      <link>https://taxcalc.co.kr/blog/severance-payment-fourteen-day-agreement-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/severance-payment-fourteen-day-agreement-2026.html</guid>
+      <description>퇴직금 지급기한은 원칙적으로 퇴직일부터 14일 이내입니다. 다음 월급날이 7일째인 경우와 20일째인 경우를 비교하고, 연장 합의가 필요한 조건과 미지급 시 상담 방법을 알아봅니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>수습기간 급여, 6개월 계약직도 최저임금의 90%만 받아도 될까?</title>
+      <link>https://taxcalc.co.kr/blog/probation-minimum-wage-six-month-contract-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/probation-minimum-wage-six-month-contract-2026.html</guid>
+      <description>6개월 계약직의 수습기간 급여에 2026년 최저시급의 90%인 9,288원을 적용하면 시간당 1,032원이 부족합니다. 1년 계약의 감액 요건과 단순노무직 예외, 약정 시급을 비교합니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>취득세 계산기</title>
+      <link>https://taxcalc.co.kr/real-estate/acquisition.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/real-estate/acquisition.html</guid>
+      <description>TaxCalc Korea 취득세 계산기. 2026년 7월 기준 주택 취득세율, 생애최초 감면, 인구감소지역 300만원 한도, 다주택 중과 8~12%, 지방교육세·농어촌특별세를 계산합니다.</description>
     </item>
     <item>
       <title>양도소득세 계산기</title>
-      <link>https://taxcalc.co.kr/#real-estate/capital-gains</link>
-      <description>부동산 매도 시 양도소득세를 계산합니다. 1세대 1주택 비과세, 장기보유특별공제, 조정대상지역 중과 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#real-estate/capital-gains</guid>
+      <link>https://taxcalc.co.kr/real-estate/capital-gains.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/real-estate/capital-gains.html</guid>
+      <description>주택 양도연도별 비과세, 중과세율, 장기거주 공제와 기본공제를 반영해 양도소득세를 계산합니다.</description>
     </item>
     <item>
       <title>종합부동산세 계산기</title>
-      <link>https://taxcalc.co.kr/#real-estate/comprehensive</link>
-      <description>주택·토지 종합부동산세를 계산합니다. 1세대 1주택자 기본공제 12억, 다주택 중과세율 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#real-estate/comprehensive</guid>
+      <link>https://taxcalc.co.kr/real-estate/comprehensive.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/real-estate/comprehensive.html</guid>
+      <description>종부세 과세연도별 기본공제·누진세율·거주기간 공제를 적용해 공시가격에 따른 세액을 비교합니다.</description>
     </item>
     <item>
       <title>자동차세 계산기</title>
-      <link>https://taxcalc.co.kr/#vehicle/vehicle-tax</link>
-      <description>배기량 기준 자동차세를 계산합니다. 차령 할인, 연납 할인 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#vehicle/vehicle-tax</guid>
+      <link>https://taxcalc.co.kr/vehicle/vehicle-tax.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/vehicle/vehicle-tax.html</guid>
+      <description>2026년 자동차세를 배기량과 차종에 따라 즉시 계산. 6·12월 정기분, 연납 최대 7% 할인, 경과연수별 감액까지 반영합니다.</description>
     </item>
     <item>
       <title>연봉 실수령액 계산기</title>
-      <link>https://taxcalc.co.kr/#income/salary</link>
-      <description>연봉에서 4대보험, 소득세, 지방소득세를 제외한 월 실수령액을 계산합니다.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#income/salary</guid>
+      <link>https://taxcalc.co.kr/income/salary.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/income/salary.html</guid>
+      <description>2026년 세율 기준 연봉을 월 실수령액으로 변환. 소득세 연간 추정과 직장가입자 보험료를 반영합니다. 실제 원천징수·정산 금액과 차이가 날 수 있습니다.</description>
     </item>
     <item>
       <title>종합소득세 계산기</title>
-      <link>https://taxcalc.co.kr/#income/comprehensive</link>
-      <description>사업소득, 근로소득, 이자·배당소득 등을 합산한 종합소득세를 계산합니다.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#income/comprehensive</guid>
+      <link>https://taxcalc.co.kr/income/comprehensive.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/income/comprehensive.html</guid>
+      <description>근로·사업·이자·배당·연금·기타소득을 합산한 종합소득세를 6~45% 세율과 공제를 반영해 자동 계산합니다.</description>
     </item>
     <item>
       <title>상속세 계산기</title>
-      <link>https://taxcalc.co.kr/#inherit/inheritance</link>
-      <description>상속재산에 대한 상속세를 계산합니다. 배우자 공제, 일괄공제, 동거주택 공제 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#inherit/inheritance</guid>
+      <link>https://taxcalc.co.kr/inherit/inheritance.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/inherit/inheritance.html</guid>
+      <description>2026년 상속세를 자산·공제·세율로 자동 계산. 배우자 상속공제 최대 30억, 일괄공제 5억 등 핵심 공제를 모두 반영합니다.</description>
     </item>
     <item>
       <title>증여세 계산기</title>
-      <link>https://taxcalc.co.kr/#inherit/gift</link>
-      <description>증여재산에 대한 증여세를 계산합니다. 관계별 공제한도, 자진신고 세액공제 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#inherit/gift</guid>
+      <link>https://taxcalc.co.kr/inherit/gift.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/inherit/gift.html</guid>
+      <description>2026년 증여세를 수증자 관계·공제한도별로 자동 계산. 배우자 6억, 직계존비속 5천만원(미성년 2천만원) 공제를 반영합니다.</description>
     </item>
     <item>
       <title>해외주식 양도소득세 계산기</title>
-      <link>https://taxcalc.co.kr/#stocks/foreign</link>
-      <description>해외주식 매도 시 양도소득세를 계산합니다. 기본공제 250만원, 세율 22% 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#stocks/foreign</guid>
+      <link>https://taxcalc.co.kr/stocks/foreign.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/stocks/foreign.html</guid>
+      <description>해외주식(미국·중국·일본 등) 양도차익 22% 세율과 250만원 기본공제, 환차익·환차손 처리를 반영해 계산합니다.</description>
     </item>
     <item>
-      <title>해외직구 관세 계산기</title>
-      <link>https://taxcalc.co.kr/#income/customs</link>
-      <description>해외직구 물품의 관세, 부가세를 계산합니다. 미국 FTA $200 면세, 기타 $150 면세 기준 반영.</description>
-      <pubDate>Sun, 06 Apr 2026 00:00:00 +0900</pubDate>
-      <guid>https://taxcalc.co.kr/#income/customs</guid>
+      <title>해외 구매 관세 계산기</title>
+      <link>https://taxcalc.co.kr/income/customs.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/income/customs.html</guid>
+      <description>해외직구 상품의 관세·부가세·개별소비세를 품목별 세율과 면세한도(미화 150달러)로 자동 계산합니다.</description>
     </item>
   </channel>
 </rss>

@@ -131,6 +131,28 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(parsed.elements['outer'], source)
         self.assertEqual(parsed.elements['inner'], '<div id="inner">I</div>')
 
+    def test_archive_and_rss_match_published_posts(self):
+        html = (ROOT / 'blog/index.html').read_text()
+        archive = html.split('<ul class="archive-list">', 1)[1].split('</ul>', 1)[0]
+        links = Document(archive).hrefs
+        posts = sorted(reversed(blog_build.POSTS), key=lambda p: p['date'], reverse=True)
+        self.assertEqual(links, [f'/blog/{p["slug"]}.html' for p in posts])
+        self.assertEqual(len(set(links)), len(links))
+        self.assertNotIn(' hidden', archive)
+        self.assertEqual(set(re.findall(r'data-filter="([^"]+)"', html)),
+                         {'all'} | {p['category'] for p in posts})
+        self.assertIn('type="application/rss+xml"', html)
+        feed = ElementTree.parse(ROOT / 'rss.xml')
+        items = feed.findall('channel/item')
+        urls = [item.findtext('link') for item in items]
+        self.assertEqual(urls[:50], ['https://taxcalc.co.kr' + path for path in links[:50]])
+        self.assertEqual(len(urls), len(set(urls)))
+        sitemap = ElementTree.parse(ROOT / 'sitemap.xml')
+        self.assertTrue(set(urls) <= {node.text for node in sitemap.findall('.//{*}loc')})
+        for item in items:
+            self.assertEqual(item.findtext('guid'), item.findtext('link'))
+            self.assertTrue(item.findtext('title'))
+
     def test_dates_are_stable(self):
         path = ROOT / 'income/corporate.html'
         key = path.relative_to(ROOT).as_posix()
@@ -141,7 +163,7 @@ class SiteTests(unittest.TestCase):
         builder.DATES[key] = previous
 
     def test_build_is_idempotent(self):
-        paths = [ROOT / 'sitemap.xml', ROOT / 'build/page_dates.json', ROOT / 'index.html', ROOT / 'blog/index.html']
+        paths = [ROOT / 'sitemap.xml', ROOT / 'rss.xml', ROOT / 'build/page_dates.json', ROOT / 'index.html', ROOT / 'blog/index.html']
         paths += [ROOT / f'{meta["id"]}.html' for meta in builder.load_all_content().values()]
         before = {path: path.read_bytes() for path in paths}
         subprocess.run([sys.executable, 'build/blog_build.py', '--index-only'], cwd=ROOT,

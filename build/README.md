@@ -2,6 +2,13 @@
 
 각 계산기의 SEO/AdSense용 정적 HTML 페이지를 생성하는 파이프라인입니다.
 
+## 블로그 목록과 RSS 배포
+
+`build/blog_build.py`는 `--only`와 `--index-only` 실행 시에도 전체 등록 원고를 읽어
+`blog/index.html`과 `rss.xml`을 함께 갱신한다. 최신 50편과 주요 계산기 10개를 RSS에 넣는다.
+글 발행 시 두 파일과 `build/build.py`가 갱신한 `sitemap.xml`, `build/page_dates.json`을
+원고 및 해당 글과 같은 커밋에 포함한다. 배포 후 최신 글의 대표 URL이 목록과 두 XML에 모두 있는지 확인한다.
+
 ## 구조
 
 ```
