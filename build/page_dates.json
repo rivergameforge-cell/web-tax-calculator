@@ -695,7 +695,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c2753faa6f99b8a8f647574bdf94cd2ecb1cc1c0365ffcadcac01938ed7fb94c",
+    "digest": "c844e118d42f9a2fc84a885511cfef34650d7861109097e058db34d3a675ddca",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -923,6 +923,11 @@
     "digest": "aabc1c46e61d22b126960280d6337b3cdec8a1be13abfc7746857beb3112f0d6",
     "modified": "2026-12-05",
     "published": "2026-12-05"
+  },
+  "blog/maternity-leave-annual-attendance-2026.html": {
+    "digest": "fe8855c888848f931f6357609b7b9e3a4c846ab4894d923494783551eac6a753",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
   },
   "blog/maternity-leave-pay-first-60-days-2026.html": {
     "digest": "dae43944214f7c6bd805e89543cb44afc671926f318e3f20cedd0051729319de",
@@ -1920,7 +1925,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9c5a455ffcb536df41939ed5d05b2b1b99175dc4418ebda0b528d79b3063826b",
+    "digest": "243ae24ea6e0df8df1962a6680d134d5ff0067002ad8f9c1f8662f46cea369f7",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
