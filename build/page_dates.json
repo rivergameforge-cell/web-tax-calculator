@@ -685,7 +685,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "73c65bfd9349ccb81fe8e4cf71b1ccc289b54d33b2a8150d249506cd7051a509",
+    "digest": "80021a3677b523284f1a2f9f47221f03f517b7bdd7dedf1536257313c41c25f9",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -713,6 +713,11 @@
     "digest": "1d129faf5ff002dbca6ac8ed6eddb3047396abf413bc2f712e62398d6033c112",
     "modified": "2026-12-13",
     "published": "2026-12-13"
+  },
+  "blog/inheritance-return-end-of-month-deadline-2026.html": {
+    "digest": "eea819e5ad41faba5537125f9904d1ad05e522420f5badf0cf70307f907acccc",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
   },
   "blog/inheritance-tax-extended-installments-eligibility-2026.html": {
     "digest": "29e82932d272b1ea805d411f26599dcfe9429b47958c89779df2fe51306fc7c3",
@@ -1885,7 +1890,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c663a726b67cf6b62070f611cb1b0d0a06769e62e4832256d32454055c45ad06",
+    "digest": "10d6dfdf4b8e8ab5a96fc3e37fe545bcd2f2f6dbfb5056cd948e59f4cf42a8c0",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
@@ -1895,8 +1900,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "184b25bb47d7eae2e43c20160ec80cc737b621fddf674f96d0b835b2f5acc2c8",
-    "modified": "2026-12-19",
+    "digest": "97bb19be54f3422c0e796912cb783e7b47e6d5798f8cd117ec9efca3faa49d0a",
+    "modified": "2026-12-20",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
