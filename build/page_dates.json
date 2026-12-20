@@ -439,6 +439,11 @@
     "modified": "2026-12-16",
     "published": "2026-12-16"
   },
+  "blog/employment-insurance-history-vs-daily-record-2026.html": {
+    "digest": "d82daf9c93243a7733f7bdf86956cb2a649df1aa0f33d8f2a971cbc260247f30",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/employment-separation-certificate-ten-day-request-2026.html": {
     "digest": "3b0e3f2945f53988aa8bdc8e028502f8f9f3d3dc2c0da0d8b5da106997998d88",
     "modified": "2026-12-16",
@@ -705,7 +710,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "f141d68dff37610ba27982150fdd8544ea054e4d1517cb4e906b2cbc81c944d8",
+    "digest": "4bcd812e93127c75219d1336737bdcd9f0adefa2f2aff67cede1a63027ed1e65",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1940,8 +1945,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "300bb08846d1bda2541a98637dbae67cb35e16f40ac0c7ef1e8e72b24fef6c29",
-    "modified": "2026-12-20",
+    "digest": "6a981bdfa38885374623f741c1e2df3b3a06e09a838d228ddb7c875829321df2",
+    "modified": "2026-12-21",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
