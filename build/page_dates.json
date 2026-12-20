@@ -695,7 +695,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "bf820deac1f33e1fb64cb45073602118bbc1da449c7c08b3b31bf96c59c0e4e0",
+    "digest": "0eaadf2052c355ea45af88459c29351b54dacebd2778451656d9a9aee9f98155",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -763,6 +763,11 @@
     "digest": "09b6e7df53489ae781db10a9d5238a22f8f6b2e2d9c13d4c3817b4f681ae5cab",
     "modified": "2026-10-22",
     "published": "2026-10-14"
+  },
+  "blog/insurance-withdrawal-two-deadlines-2026.html": {
+    "digest": "e420a025b8d6f7fba130a709ef67e6e23be69dab9b19f20c994b8f7ea2ffcef8",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
   },
   "blog/international-driving-permit-validity-fee-2026.html": {
     "digest": "cae6375be5006f8b09ddbb08507b674bfc23efbb76bcde7e8951a6066d9b91dd",
@@ -1890,7 +1895,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "3db493b4faf5c7c27f6d37b39fc025a631c769e8f88c46721bf301c99cc7059f",
+    "digest": "5ad0f4f421342b30abd98b928838c98d9e20d60711963b9467e97bbb78d74fcc",
     "modified": "2026-12-20",
     "published": "2026-04-18"
   },
@@ -1905,7 +1910,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "bd1e553a3f4b631461c9bb3ccc2ae0dbfd2bb3b7e180839c746b2d5b34afe698",
+    "digest": "e2c42e9e4e260a81775d2c2adb3ae16d777a3fb21465b700b06697308eee625a",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
