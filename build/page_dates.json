@@ -705,7 +705,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "824297f7c2b35c40904c65d4c180308dd76cbaf8c6ac4a1705be7e9ba4e55e9b",
+    "digest": "6c9ec52d5abb1ea3c6280af60abac11dc34452285e0e226f1f193b817aacf79f",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1283,6 +1283,11 @@
     "digest": "9d5a1b834920e71bcc1230f701fe1836749d6ce09ad03adeae5b168a27793b79",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/prepaid-funeral-plan-refund-termination-2026.html": {
+    "digest": "89a49db341b82469c3a91fb25f4c200b5353490fd4cfeddb71063db0a5e4d8c1",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
   },
   "blog/probation-dismissal-written-notice-2026.html": {
     "digest": "c2ed49ce884fc8a238b7ae11b0643ba48c37970f9c0f9c36fe20d07608534bc2",
@@ -1935,7 +1940,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2e4082d296adb0e2b687cfedbce9caa695b41c38484ba5dc796435fc55ab02df",
+    "digest": "300bb08846d1bda2541a98637dbae67cb35e16f40ac0c7ef1e8e72b24fef6c29",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
