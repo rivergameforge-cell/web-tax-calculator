@@ -685,7 +685,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "de9bccf3b952d50e388d060a1178f10f2cb45fb557a3bfc5218e2242818a12ed",
+    "digest": "73c65bfd9349ccb81fe8e4cf71b1ccc289b54d33b2a8150d249506cd7051a509",
     "modified": "2026-12-20",
     "published": "2026-05-05"
   },
@@ -1248,6 +1248,11 @@
     "digest": "9d5a1b834920e71bcc1230f701fe1836749d6ce09ad03adeae5b168a27793b79",
     "modified": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "blog/probation-dismissal-written-notice-2026.html": {
+    "digest": "c2ed49ce884fc8a238b7ae11b0643ba48c37970f9c0f9c36fe20d07608534bc2",
+    "modified": "2026-12-20",
+    "published": "2026-12-20"
   },
   "blog/probation-minimum-wage-six-month-contract-2026.html": {
     "digest": "749b261afa98e99720318385e7216333e4b708273288410910c74918c5451b4d",
@@ -1865,7 +1870,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "49c8f77bb2cefbe7bae5b987cfd91f22d78c62882a90e57a3f4e744a06e4d922",
+    "digest": "aa6724a2d10da314cc6c49d085b2d3d28c836f2b9af2afbf121133e42e31f34f",
     "modified": "2026-12-20",
     "published": "2026-04-18"
   },
@@ -1880,7 +1885,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e1e0dafecd89efbe6d90d1984d2c320c6ee9809a04c7234b317ad183db9e490f",
+    "digest": "c663a726b67cf6b62070f611cb1b0d0a06769e62e4832256d32454055c45ad06",
     "modified": "2026-12-20",
     "published": "2026-04-02"
   },
