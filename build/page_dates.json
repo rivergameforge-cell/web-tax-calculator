@@ -209,6 +209,11 @@
     "modified": "2026-12-09",
     "published": "2026-12-09"
   },
+  "blog/credit-transaction-block-release-before-loan-2026.html": {
+    "digest": "a3bd9d0faea3bf16b74b1c65a6422ab5f15a75c35cdc22223fe3be5bc225a036",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/csat-application-fee-tax-credit-2026.html": {
     "digest": "4cb4831afcacb59f5e503025480894f4eae34207ddfe990a78d23ede3486497d",
     "modified": "2026-11-29",
@@ -710,7 +715,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "4bcd812e93127c75219d1336737bdcd9f0adefa2f2aff67cede1a63027ed1e65",
+    "digest": "33c80fb0ca6ad06a97d7a21404749e96f453e768f2d323507ed22b9e41944866",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1945,7 +1950,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6a981bdfa38885374623f741c1e2df3b3a06e09a838d228ddb7c875829321df2",
+    "digest": "8e52879a2efe37c87511e0e79d079fc88a1f5e33d05faddbfa7fb612cc974989",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
@@ -1960,8 +1965,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "16cb5ac072e724fa654a60ee795d98a3f81b5cc950f3d476366abb57874b7efa",
-    "modified": "2026-12-18",
+    "digest": "fd04086a51b2fe61c99453b72620f2eb623e59a6798ae978079ac68b4747c79e",
+    "modified": "2026-12-21",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
