@@ -454,6 +454,11 @@
     "modified": "2026-12-20",
     "published": "2026-12-20"
   },
+  "blog/employment-contract-retention-after-exit-2026.html": {
+    "digest": "2e16b5e16c658a41a84ec7e10ee4990e2307bde4219358e7c416484bd6d92e1a",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/employment-contract-signed-no-copy-2026.html": {
     "digest": "0a37ab17d3da1063dbe97296f79e1ffd230c296556569c40b8420f11ce5c06c0",
     "modified": "2026-12-16",
@@ -735,7 +740,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "43d35a756bdd30a6f806ffd67a2754b41d945e575fb3bfe4227fdbec497ac2ce",
+    "digest": "dea13c1675315217b78ced3c81ca2bb93fbfd9dab2284ef71df1a05fa4e7a44f",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1970,8 +1975,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "88d20adad6fad4a3bd89dc0440886d740da1bbcb1f735d434469d8b1098fb493",
-    "modified": "2026-12-20",
+    "digest": "ba0f3cdf60b76b0bd0f1f1da9c449ec4e346695e31ddf91902ea6bfdded89a02",
+    "modified": "2026-12-21",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -1980,7 +1985,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4035ca58d5f33feb65fd60f72e72c41d47ca1d0659e8e04709941d4935f1607f",
+    "digest": "10b612adc2e602ae76c9517446894426b86abfadcdbf9e3f364a0bd8c2fc730b",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
