@@ -755,7 +755,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7034e1ac6351591956b7255485c00bacfa5e36ba960f1f1d2a0e05a4610cea27",
+    "digest": "334f20d8e6934c95d7d6eccbf1e86c21f7f601e8990dc4fe1124a949ad258bc4",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1644,6 +1644,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/unemployment-benefit-seven-day-waiting-2026.html": {
+    "digest": "25cc92ac4f55680e3cb6c237978d6ff018df176a3ec317be8dda160815a044d0",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/unemployment-benefits-late-claim-window-2026.html": {
     "digest": "f73c48d5b3e4d1605c98c853681c3353ca66e4430ddc362f0f61a6f9a45f4ddb",
     "modified": "2026-12-15",
@@ -2005,7 +2010,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a71e7b3f1ddfe04942e3cfaa6563093f8a220659c13bdd04d0d9b86e6e401d77",
+    "digest": "1926a9ddc56b77d2b39a6bd7bf17d674c7846ac03ca72f6481feaa84c290dbdd",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
