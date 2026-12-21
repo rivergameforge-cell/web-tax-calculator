@@ -19,6 +19,11 @@
     "modified": "2026-12-15",
     "published": "2026-12-15"
   },
+  "blog/autopay-cancellation-withdrawal-day-2026.html": {
+    "digest": "91f36a1a6d83f2f69dbb13f00641dde4d07c47f3ac15c2dd771e56226adbc478",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/basic-livelihood-childbirth-twins-2026.html": {
     "digest": "33ec999f7f1f3a3dc97c5db8be6f30f6409b559efb2df8c52dee452bb91d824d",
     "modified": "2026-12-18",
@@ -725,7 +730,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "5047eac39e29d5d0b47273baad15b6e988680b8c1f9d505fac9c1a85ddd22771",
+    "digest": "91f1264d6574c25a10ffd49a72abab2cad2a95440bb2dce3163c0d0977d3e575",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1960,7 +1965,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4c5bf96d5dc2397a50e272ee5f91c869b59fea71dbf6de328728ab58b3779213",
+    "digest": "e72b6345b0963bab69b49e1b1a44a347571bd4270295ed694b28b672703f2e2a",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
@@ -1975,7 +1980,7 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "fd04086a51b2fe61c99453b72620f2eb623e59a6798ae978079ac68b4747c79e",
+    "digest": "f19fde393d2979812e85f8305f01ab6ba9dd25b0724492c4aad7d3f211214793",
     "modified": "2026-12-21",
     "published": "2026-04-18"
   },
