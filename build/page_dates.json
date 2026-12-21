@@ -759,9 +759,14 @@
     "modified": "2026-10-22",
     "published": "2026-07-12"
   },
+  "blog/income-tax-progressive-deduction-table-2026.html": {
+    "digest": "c32b9942279dfdd95118f6ab04697893a06cbabde23165f3a2d1407fa655797a",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/index.html": {
-    "digest": "ca00fa33deea4769db145243dd322f8a989e5c7851682780821dcaa0330765bc",
-    "modified": "2026-12-21",
+    "digest": "2b85ec7902c40250011e88c1caa140d29c4f4f059cf4631f5936e534686cb969",
+    "modified": "2026-12-22",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -2015,8 +2020,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6e274667e87d1a6c4170dc42b25cd4daea1209d43befc8a3a489953409f61af4",
-    "modified": "2026-12-21",
+    "digest": "8c969fd89081c4d5986e061758106c8e644e9773b431f08724a4dcc8efdb2e3e",
+    "modified": "2026-12-22",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
@@ -2075,8 +2080,8 @@
     "published": "2026-04-18"
   },
   "other/progressive-tax.html": {
-    "digest": "20c3de4dff52000529d1f0bda7f59761a891c986d0c5d53f9b705e3179a5265a",
-    "modified": "2026-12-14",
+    "digest": "8f70b1a3b56beb7d27d74ffc88a45fa168c2a0a6d6ece577c8a37c2932386e04",
+    "modified": "2026-12-22",
     "published": "2026-04-18"
   },
   "other/resident.html": {
