@@ -735,7 +735,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "af2983dbb82b10524f86a28c11515ead7c88df35ea9fe32d1aa2c1b15a565f1a",
+    "digest": "43d35a756bdd30a6f806ffd67a2754b41d945e575fb3bfe4227fdbec497ac2ce",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1268,6 +1268,11 @@
     "digest": "972e9958a25bd76318ad0007a22e33117b9a32b52541d4d294c967d8ffa52292",
     "modified": "2026-12-16",
     "published": "2026-12-16"
+  },
+  "blog/payment-order-debtor-objection-service-2026.html": {
+    "digest": "bace10142433201df3cdb468e9b9f4f9423d7436fe68a305107d783af7244f56",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
   },
   "blog/pension-early-claim-reduction-2026.html": {
     "digest": "47309a22093398182c425bd359d5b83b3e46bee63309354a8e8546aa90585aa5",
@@ -1975,7 +1980,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f2cf501dad88cef10037263ee85cde28a8467f318cbff3f144db4a10335960c2",
+    "digest": "4035ca58d5f33feb65fd60f72e72c41d47ca1d0659e8e04709941d4935f1607f",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
@@ -1990,7 +1995,7 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "f19fde393d2979812e85f8305f01ab6ba9dd25b0724492c4aad7d3f211214793",
+    "digest": "a563f2bac7ccf2cf6f0b1f79f81a1ace73e00c2f8cf4f220f2bcb538bbc6cf18",
     "modified": "2026-12-21",
     "published": "2026-04-18"
   },
