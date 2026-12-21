@@ -409,6 +409,11 @@
     "modified": "2026-11-16",
     "published": "2026-10-08"
   },
+  "blog/education-voucher-merchant-restrictions-2026.html": {
+    "digest": "87543ed1886a3526dbeaca5c5fff2f064c2855aef4d3119b663d8c4c1acf7b16",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/eitc-half-year-december-payment-2026.html": {
     "digest": "23c4101f9c86e222c1b03fb060095c7a2014448db82fc43965be212d48c5051e",
     "modified": "2026-12-02",
@@ -730,7 +735,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "c6b58ff833da746f5418e2e9223b63f48de5f1ed473870167d3cc79571080b5c",
+    "digest": "af2983dbb82b10524f86a28c11515ead7c88df35ea9fe32d1aa2c1b15a565f1a",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1970,7 +1975,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8e32c89297c9a3d8f1a4748581c23b6ff328e7edfc67411e650228c8442678e3",
+    "digest": "f2cf501dad88cef10037263ee85cde28a8467f318cbff3f144db4a10335960c2",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
