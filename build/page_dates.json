@@ -745,7 +745,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "37947906a60906ca446c8aaeb49268a33bfbe36a2569b2ccde5bbda1aca3b99e",
+    "digest": "7ab1d7a32e650293084213d76a4b205907e82c86c86184d14eaec38ac4ee7cb9",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1253,6 +1253,11 @@
     "digest": "6609e0d44d4a443da3cf2a76f26cab2bcba744c8fb3f8c1cc91a20c5cb93130f",
     "modified": "2026-12-06",
     "published": "2026-12-06"
+  },
+  "blog/parental-leave-return-reassignment-pay-2026.html": {
+    "digest": "5810fe991d70830ca5dc5f329fd921680dfb1356f48b768e21b1703efe669bbc",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
   },
   "blog/parental-leave-six-plus-six-sequential-2026.html": {
     "digest": "09670798dc5b3e1e1cf717c8aec7b0dd95c33119573c4ba99d1e0d8140c83650",
@@ -1975,8 +1980,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "5ad0f4f421342b30abd98b928838c98d9e20d60711963b9467e97bbb78d74fcc",
-    "modified": "2026-12-20",
+    "digest": "4e3aaf6e22e98177d62107fcc10f4ef2f0469404d1323b8bcbde2681f050b84a",
+    "modified": "2026-12-21",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -1990,7 +1995,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "0b7bcfa6f2665a366e85ad9010af0ddba6720f3f449d9c72837bee6a64c034a9",
+    "digest": "c4392569f36e33e009a74a6b991149e8c0be370e1f6d99f4a370eff81d0b5a72",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
