@@ -444,6 +444,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/electronic-tax-invoice-issue-vs-transmit-2026.html": {
+    "digest": "59901d5e3245c6f028950a52c8a2bdfb84dc41b4747b12a3c0949edf4aa36ae4",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/elementary-arts-academy-tax-credit.html": {
     "digest": "58f8c53e0c47a2ccf6a58dda77b84637de60444016f03b1c63c1d0b3bf78a660",
     "modified": "2026-11-10",
@@ -750,7 +755,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "9a352acaf42090e688a6d765e09ab1c223922f3b0fa5b7e77c990836b7114e37",
+    "digest": "7034e1ac6351591956b7255485c00bacfa5e36ba960f1f1d2a0e05a4610cea27",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1995,12 +2000,12 @@
     "published": "2026-04-18"
   },
   "income/vat.html": {
-    "digest": "4d076cfac4e70a079940a2edcf46de3026794ce7cefd21237f5ae6fc23fefb38",
-    "modified": "2026-12-19",
+    "digest": "e956c5ad2400de78ff4faf2521795eeb8e73f4a668f3fd259fca34827bcabbfb",
+    "modified": "2026-12-21",
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c6a00b88b01288f7f6a7747bda99d5b97b45c6f30d8f3112c139074e90cdfe6f",
+    "digest": "a71e7b3f1ddfe04942e3cfaa6563093f8a220659c13bdd04d0d9b86e6e401d77",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },

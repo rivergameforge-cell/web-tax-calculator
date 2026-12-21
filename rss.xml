@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>전자세금계산서 발급기한, 월합계를 10일에 발급하면 전송도 그날까지일까?</title>
+      <link>https://taxcalc.co.kr/blog/electronic-tax-invoice-issue-vs-transmit-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/electronic-tax-invoice-issue-vs-transmit-2026.html</guid>
+      <description>2026년 6월분 월합계 전자세금계산서 발급기한은 7월 10일입니다. 8일과 10일에 발급할 때 국세청 전송기한이 어떻게 달라지는지 비교하고 홈택스 자동 전송과 휴일 예외를 살펴봅니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>장애인연금 신청, 10월 접수 후 11월에 승인되면 10월분도 받나요?</title>
       <link>https://taxcalc.co.kr/blog/disability-pension-application-month-payment-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/disability-pension-application-month-payment-2026.html</guid>
@@ -347,13 +354,6 @@
       <link>https://taxcalc.co.kr/blog/year-end-senior-deduction-employee-self-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/year-end-senior-deduction-employee-self-2026.html</guid>
       <description>2026년 귀속 연말정산에서 1956년생 근로자 본인의 기본공제와 경로우대 추가공제는 합계 250만 원입니다. 과세표준이 2천만 원에서 1,900만 원으로 낮아질 때 산출세액과 환급액을 구분해 봅니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>장애수당 월 6만 원과 3만 원, 보장시설 수급 여부가 기준입니다</title>
-      <link>https://taxcalc.co.kr/blog/disability-allowance-residential-facility-rates-2026.html</link>
-      <guid isPermaLink="true">https://taxcalc.co.kr/blog/disability-allowance-residential-facility-rates-2026.html</guid>
-      <description>2026년 장애수당은 재가 생계·의료급여 수급자에게 월 6만 원, 보장시설 생계·의료급여 수급자에게 월 3만 원을 지급합니다. 주거·교육급여 수급자와 차상위계층의 지급액, 퇴소 후 기준과 신청 첫 달의 지급 원칙을 살펴봅니다.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
