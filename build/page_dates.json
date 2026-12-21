@@ -454,6 +454,11 @@
     "modified": "2026-11-10",
     "published": "2026-11-05"
   },
+  "blog/emergency-housing-temporary-accommodation-2026.html": {
+    "digest": "f20f3629e1187561a9b46b34e1caca86f06f6460523d43e89492c740d06c6cf2",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/emergency-medical-support-before-discharge-2026.html": {
     "digest": "43b17eefc583f39b93bd56018c10bc173fd0e1f80dc9a4a96a1a4b2ba090b842",
     "modified": "2026-12-19",
@@ -755,7 +760,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "334f20d8e6934c95d7d6eccbf1e86c21f7f601e8990dc4fe1124a949ad258bc4",
+    "digest": "ca00fa33deea4769db145243dd322f8a989e5c7851682780821dcaa0330765bc",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -2010,7 +2015,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "1926a9ddc56b77d2b39a6bd7bf17d674c7846ac03ca72f6481feaa84c290dbdd",
+    "digest": "6e274667e87d1a6c4170dc42b25cd4daea1209d43befc8a3a489953409f61af4",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
