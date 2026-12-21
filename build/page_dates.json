@@ -654,6 +654,11 @@
     "modified": "2026-12-16",
     "published": "2026-12-16"
   },
+  "blog/home-sale-landlord-deposit-succession-2026.html": {
+    "digest": "6e6487a84d4fbe02e62e9dedcea39a293e3bfde0897471c167ea04bcdfa7eac0",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/hope-return-store-demolition-fee-eligibility-2026.html": {
     "digest": "7ac1c8db8478f8ade0262928a6f54d1eaafa01c3e1f3f82dfbc1ae39b31d7463",
     "modified": "2026-12-11",
@@ -720,7 +725,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "8597df31d67aad113930fde27a67812b22e62cf1695c93b6f91363d6a888adcf",
+    "digest": "5047eac39e29d5d0b47273baad15b6e988680b8c1f9d505fac9c1a85ddd22771",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1955,7 +1960,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9869bc8fe417239b9664af50d2ddcd07ed6a3a7e8c15f0e057c6a0497d2a6f44",
+    "digest": "4c5bf96d5dc2397a50e272ee5f91c869b59fea71dbf6de328728ab58b3779213",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
@@ -2045,8 +2050,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "aa6f4bbc4df63141867cffd55f9d5fa247533f5cced347f934d25898f5b9f076",
-    "modified": "2026-12-19",
+    "digest": "d7d3706460bc0165d2032f8fb9f7399a96c7c2b0a9187d151d2a56e55b80fa6d",
+    "modified": "2026-12-21",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
