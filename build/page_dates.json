@@ -730,7 +730,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "91f1264d6574c25a10ffd49a72abab2cad2a95440bb2dce3163c0d0977d3e575",
+    "digest": "c6b58ff833da746f5418e2e9223b63f48de5f1ed473870167d3cc79571080b5c",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -788,6 +788,11 @@
     "digest": "3b6179594fd76797f6022ff24aced6f7f3f38a6517cb94504d061e2a85b07b05",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/insurance-benefit-claim-vs-premium-limitation-2026.html": {
+    "digest": "41a62ba9482b1d4acead4bf9f29daa85b501749c351528386dc6bf740a06dfdb",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
   },
   "blog/insurance-policy-loan-interest-2026.html": {
     "digest": "81c5cd1d001d2d0c0c936c67e588eb426f62c5c28195147a8a7c17f31fdd95bc",
@@ -1965,7 +1970,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e72b6345b0963bab69b49e1b1a44a347571bd4270295ed694b28b672703f2e2a",
+    "digest": "8e32c89297c9a3d8f1a4748581c23b6ff328e7edfc67411e650228c8442678e3",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
