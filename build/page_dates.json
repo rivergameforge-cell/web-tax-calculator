@@ -294,6 +294,11 @@
     "modified": "2026-12-15",
     "published": "2026-12-15"
   },
+  "blog/disability-pension-application-month-payment-2026.html": {
+    "digest": "d262359c9170f6f94e8ee69774433a110f6fe6a5a09fb55aee6557fd8e463a52",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/disabled-assistance-copayment-2026.html": {
     "digest": "ecd97e2d4e9d46020df68a3fbac9d91ecaca6bcab0c8dd8dd6b8ccc357a023d5",
     "modified": "2026-12-07",
@@ -745,7 +750,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "7ab1d7a32e650293084213d76a4b205907e82c86c86184d14eaec38ac4ee7cb9",
+    "digest": "9a352acaf42090e688a6d765e09ab1c223922f3b0fa5b7e77c990836b7114e37",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1995,7 +2000,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c4392569f36e33e009a74a6b991149e8c0be370e1f6d99f4a370eff81d0b5a72",
+    "digest": "c6a00b88b01288f7f6a7747bda99d5b97b45c6f30d8f3112c139074e90cdfe6f",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
