@@ -149,6 +149,11 @@
     "modified": "2026-12-17",
     "published": "2026-12-17"
   },
+  "blog/closed-business-certificate-vs-suspension-2026.html": {
+    "digest": "f5133afda205049b69d83c185a82d15ccce7c69868eb31631a3e8a6b00012bac",
+    "modified": "2026-12-21",
+    "published": "2026-12-21"
+  },
   "blog/closed-merchant-card-fee-refund.html": {
     "digest": "c786960ddcab5d82fc5131734d209accad7b36e203bb122e4263fcc4c953fe4d",
     "modified": "2026-11-18",
@@ -715,7 +720,7 @@
     "published": "2026-07-12"
   },
   "blog/index.html": {
-    "digest": "33c80fb0ca6ad06a97d7a21404749e96f453e768f2d323507ed22b9e41944866",
+    "digest": "8597df31d67aad113930fde27a67812b22e62cf1695c93b6f91363d6a888adcf",
     "modified": "2026-12-21",
     "published": "2026-05-05"
   },
@@ -1950,7 +1955,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8e52879a2efe37c87511e0e79d079fc88a1f5e33d05faddbfa7fb612cc974989",
+    "digest": "9869bc8fe417239b9664af50d2ddcd07ed6a3a7e8c15f0e057c6a0497d2a6f44",
     "modified": "2026-12-21",
     "published": "2026-04-02"
   },
