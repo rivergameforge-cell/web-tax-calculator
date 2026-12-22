@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "cfef32da1a651a957bc42e0ab581207a48a21ef74216259fe81b49b93e9b53c0",
+    "digest": "8076c2cfce11f3bfe38a4b64ddcbf0664ae5710b5eacb10007b6691e31c2b859",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1439,6 +1439,11 @@
     "modified": "2026-12-05",
     "published": "2026-12-05"
   },
+  "blog/remote-account-opening-block-existing-transfers-2026.html": {
+    "digest": "2b28399518882cc8075c80ac629474174bafa441a9409cf4495c949734edba37",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/rent-tacit-renewal-tenant-notice-2026.html": {
     "digest": "7e170ee5abeafb7a439b82da906cacdc99dfa2227054225c7fdad23ba94265c7",
     "modified": "2026-12-09",
@@ -2045,7 +2050,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "35931f159d54a13355ff3cdcbfa9ce39c81cf26e7b66914a9d5c179111474ab7",
+    "digest": "a2297834362d3c96aba0fa1a94da56cdd082684f6053d32d34ab1676ef5764d9",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
