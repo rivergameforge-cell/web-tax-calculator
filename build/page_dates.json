@@ -604,6 +604,11 @@
     "modified": "2026-12-18",
     "published": "2026-12-18"
   },
+  "blog/gift-tax-installments-second-payment-2026.html": {
+    "digest": "acd4e1ace67ebdbca52223ea63c4c38bb91ec85e219264e0a57d060a62d5aafa",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/gift-vs-inheritance-tax.html": {
     "digest": "e1e8ff9db29f9cb91157128b28ac833f2b7ffe68d8d3283b64a8fad673cb9911",
     "modified": "2026-10-22",
@@ -770,7 +775,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "fb07c073358a860d9b2a764e537e813e1ea1e5b0ee110b3ae27d91d673aa2b6e",
+    "digest": "a786ef792b855d7fd8c6d77ab52e9561c70fcc7346f05e7f9289d8f2fb3cad01",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -2035,13 +2040,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "17e6631832342abed2430a57818d76c44b3cab56375713fc12ea4c3af5e3a8c5",
+    "digest": "e9b03690ebc6307483320e98bd25d1e8aa728f5f8b015790146122dfd18e603b",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "d3f71d5fd6f6afcd53f135363287ffb39fbd67c8d6cf738f22182dcca91017ba",
-    "modified": "2026-12-20",
+    "digest": "0e5d2ab8b6e8c2b040bf05594f4fcf0a85c1f02c526dacc2330ce1c152197010",
+    "modified": "2026-12-22",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
