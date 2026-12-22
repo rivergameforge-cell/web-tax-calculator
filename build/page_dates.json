@@ -114,6 +114,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/child-benefit-overseas-stay-90-days-2026.html": {
+    "digest": "f055d3264b16fc3382d3ffa94eefa55662a6889c47cddb8e9d48437852d4afde",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/child-gift-listed-shares-valuation-2026.html": {
     "digest": "462d4588ec41a89dc3e8f868773d3c24dc701afed5a671e52b207596eb12e23b",
     "modified": "2026-12-13",
@@ -765,7 +770,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "559cffa5e962bcbd1b5063ccf146ab8886bb3469ef693251aaed4db9e442162d",
+    "digest": "0cfa197fd37c73ee6fa46533f60864602c8c78dc3420d27c9d7bdbc9d09b6776",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -2025,7 +2030,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "3a00788247816fcf4a79704e2f59333b147b09346fb431ec8fb928a16a623494",
+    "digest": "889f2257b18b83ad26fe76610b9a390e168c1e0f664ba94e2490844eb6994c27",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
