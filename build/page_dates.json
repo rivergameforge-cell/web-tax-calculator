@@ -770,7 +770,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0cfa197fd37c73ee6fa46533f60864602c8c78dc3420d27c9d7bdbc9d09b6776",
+    "digest": "fb07c073358a860d9b2a764e537e813e1ea1e5b0ee110b3ae27d91d673aa2b6e",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1439,6 +1439,11 @@
     "modified": "2026-10-22",
     "published": "2026-07-24"
   },
+  "blog/resident-tax-payroll-monthly-average-threshold-2026.html": {
+    "digest": "5a04a015b9af9451999a40f4708cf485b6b8d2416d733e49b6fa5480c584c2b6",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/residential-rent-arrears-two-periods-2026.html": {
     "digest": "a0413b99b9ce53a1330a19a91c72d57f533b9328371ed490f1187b71594751a8",
     "modified": "2026-12-19",
@@ -2030,7 +2035,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "889f2257b18b83ad26fe76610b9a390e168c1e0f664ba94e2490844eb6994c27",
+    "digest": "17e6631832342abed2430a57818d76c44b3cab56375713fc12ea4c3af5e3a8c5",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
