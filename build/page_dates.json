@@ -14,6 +14,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/annual-leave-substitution-company-shutdown-2026.html": {
+    "digest": "bb43bd07b81fbe033ed4879daf09835fc4649d24429f65bfb01a4366843c7513",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/annual-scaling-insurance-calendar-year-2026.html": {
     "digest": "303169ca6207b885af9fcf1250177295a56f38e5f28edfacb97eb518b7c50fc0",
     "modified": "2026-12-15",
@@ -785,7 +790,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "dc1b37d389818984bf6b9b4dec6ffcc5f4ae1c25ae6ab505d43ed3becd08aed4",
+    "digest": "772cc90f718b2e8be0099da130f2e731d902c09c5bc5f7612c74627e48ccb0b8",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -2085,7 +2090,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "dc3e75f752c36174f015823ea4ca782746edabd66272bc8f35bea62708d2e9b2",
+    "digest": "6437ddcec3e4a13e438e78683c6970b6c1dd02f9101939082e7c75992c29a265",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
