@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "c0eb27aa4facf533361d0ec18264ea65013d3c1cfa56863e281dc47a2ef6ef49",
+    "digest": "feb678f7e9c793764333fe69a28f7001e6611c28ad65aa0e93066dd01ed017f6",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1859,6 +1859,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/workplace-harassment-paid-leave-investigation-2026.html": {
+    "digest": "043ffcbaf4a03cb85a01bdc52f921ab9f435ca647d6145daa28c4ae00e9a744e",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/year-end-senior-deduction-employee-self-2026.html": {
     "digest": "c24284233edcf91209348450cc948d944c289e8bdf323b409dfb0c6e842eaa7c",
     "modified": "2026-12-18",
@@ -2055,7 +2060,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "234fcfb9506f779260a28406aea316d1e3e986c9c5bcba321118451c1e81c392",
+    "digest": "4a3ab42325e2c96186a78c889d6b1e737ac97fd50648985afe334a7b1ad6d66b",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
