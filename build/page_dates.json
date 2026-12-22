@@ -169,6 +169,11 @@
     "modified": "2026-12-17",
     "published": "2026-12-17"
   },
+  "blog/civil-public-service-first-repeat-effect-2026.html": {
+    "digest": "08e990a5b0a8d3c1c6118eed597a8989e405aed6a8e6362301827e95ce64ccf5",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/closed-business-certificate-vs-suspension-2026.html": {
     "digest": "f5133afda205049b69d83c185a82d15ccce7c69868eb31631a3e8a6b00012bac",
     "modified": "2026-12-21",
@@ -780,7 +785,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "fef42186f42874cbc9ed39a5f19db8db3903e27333548a0a9a71d581992dc3ef",
+    "digest": "dc1b37d389818984bf6b9b4dec6ffcc5f4ae1c25ae6ab505d43ed3becd08aed4",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -2080,7 +2085,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d074d855f05cfbc64d8aba3b642dbbf59ff8c06fbe6d10b2c5616893b76a5541",
+    "digest": "dc3e75f752c36174f015823ea4ca782746edabd66272bc8f35bea62708d2e9b2",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
