@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "ba28f53f4ba3b013aa6ac460b1347d20dab538afa0ac16bd4c41b5fbfca279e5",
+    "digest": "5423ab737281571f282ad702f775b9ad49238ce1dd2250ab0d7fbee8bd651c42",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1168,6 +1168,11 @@
     "digest": "0bd084534841c3d4cf7226659cbd6ec282f4c532ff6fc0eaa5135d96312cd1cf",
     "modified": "2026-12-22",
     "published": "2026-12-18"
+  },
+  "blog/national-tax-refund-arrears-offset-2026.html": {
+    "digest": "624fae2da7bb2b3fe60cb9b0454f602ab17b0d6b95590356fa366986a41c2bd2",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
   },
   "blog/national-tax-refund-lookup-2026.html": {
     "digest": "494fc2c81dde7f09a830dce483b571374673034527fa4c486f4eb21d6c74af9b",
@@ -2070,7 +2075,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6d40c52124cb7ba5e07201c4d30659230d806a3d6074b7c1f91c8ad55eac7c11",
+    "digest": "a69bf2bfbdb5e099715a30edd268eeab49bf1f744fbe3fda21c4708449566181",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
