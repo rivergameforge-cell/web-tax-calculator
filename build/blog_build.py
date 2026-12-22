@@ -3329,6 +3329,22 @@ def md_to_html(md: str) -> str:
         line = lines[i]
         stripped = line.strip()
 
+        # 본문 삽화는 독립된 줄에 ![한국어 설명](/images/blog/slug-01.webp)로 작성한다.
+        if stripped.startswith("!["):
+            image = re.fullmatch(r"!\[([^\]]+)\]\((/images/blog/[a-z0-9][a-z0-9_-]*\.webp)\)", stripped)
+            if not image or not re.search(r"[가-힣]", image[1]):
+                raise ValueError(f"본문 이미지 경로 또는 한국어 대체 텍스트 확인: {stripped}")
+            alt, src = image.groups()
+            if not (ROOT / src.lstrip("/")).is_file():
+                raise FileNotFoundError(f"본문 이미지 파일 없음: {src}")
+            flush_para()
+            close_list()
+            out.append(f'<figure style="margin:24px 0"><img src="{src}" '
+                       f'alt="{html_escape(alt.strip())}" loading="lazy" decoding="async" '
+                       'style="display:block;max-width:100%;height:auto;margin:auto"></figure>')
+            i += 1
+            continue
+
         if stripped.startswith('|') and i + 1 < len(lines) and re.fullmatch(r'\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)+\|?\s*', lines[i + 1]):
             flush_para()
             close_list()
