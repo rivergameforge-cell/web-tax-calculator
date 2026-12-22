@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "feb678f7e9c793764333fe69a28f7001e6611c28ad65aa0e93066dd01ed017f6",
+    "digest": "c1631d7e2831e915bbfc4600d237474c7a7cb9a80c372ccfe27db377dea30bbd",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1589,6 +1589,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/small-claims-limit-split-claim-2026.html": {
+    "digest": "1e5e4bdcc01a97dd44954dd70c78baa697a0b9318f6d86ea91323eaa2d999c8c",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/small-tenant-auction-priority-limits-2026.html": {
     "digest": "32cd72e10c0cf0d4068ecd95aa58f3e1ab8893548991a3d25be667d1c854a55f",
     "modified": "2026-12-14",
@@ -2060,7 +2065,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4a3ab42325e2c96186a78c889d6b1e737ac97fd50648985afe334a7b1ad6d66b",
+    "digest": "b641cb109de872facdcf9a3aa49b3241457f4ad771c558c4bc370b71910b103e",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
