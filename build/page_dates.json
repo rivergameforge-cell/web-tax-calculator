@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "5423ab737281571f282ad702f775b9ad49238ce1dd2250ab0d7fbee8bd651c42",
+    "digest": "fef42186f42874cbc9ed39a5f19db8db3903e27333548a0a9a71d581992dc3ef",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1203,6 +1203,11 @@
     "digest": "27dafd70052d665a34ff599f8f30b725b0081edf438892c10dfe4a451564df21",
     "modified": "2026-12-15",
     "published": "2026-12-15"
+  },
+  "blog/no-tax-return-fact-certificate-vs-no-income-2026.html": {
+    "digest": "ba3ae6f2b05659bfa9745aca77727928e3e6fedda7a8ef75e3a129eb4315cd87",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
   },
   "blog/non-payroll-health-insurance-premium-2026.html": {
     "digest": "9f5eec1b66884e92e74eea247125bc09bd38e400076eec387f60815c5b9b096e",
@@ -2075,7 +2080,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a69bf2bfbdb5e099715a30edd268eeab49bf1f744fbe3fda21c4708449566181",
+    "digest": "d074d855f05cfbc64d8aba3b642dbbf59ff8c06fbe6d10b2c5616893b76a5541",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
