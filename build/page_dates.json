@@ -765,7 +765,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "2b85ec7902c40250011e88c1caa140d29c4f4f059cf4631f5936e534686cb969",
+    "digest": "559cffa5e962bcbd1b5063ccf146ab8886bb3469ef693251aaed4db9e442162d",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -948,6 +948,11 @@
     "digest": "260ccae3930b8b48f76448fa10ea8d02e28f114169bf77f6e269cc33538808c6",
     "modified": "2026-11-28",
     "published": "2026-10-06"
+  },
+  "blog/local-tax-clearance-vs-assessment-certificate-2026.html": {
+    "digest": "fa5020e0bde290e7dc171191288b054a1b9053942d470ba681bf3a082b127a7c",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
   },
   "blog/long-term-care-grade-assessment-application-2026.html": {
     "digest": "d7d4653f35b8d2d8369bbc0dbaafdf0a9f4477ff7a9f77f21e117ec891e9477d",
@@ -2020,7 +2025,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8c969fd89081c4d5986e061758106c8e644e9773b431f08724a4dcc8efdb2e3e",
+    "digest": "3a00788247816fcf4a79704e2f59333b147b09346fb431ec8fb928a16a623494",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
