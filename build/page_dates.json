@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "8076c2cfce11f3bfe38a4b64ddcbf0664ae5710b5eacb10007b6691e31c2b859",
+    "digest": "c0eb27aa4facf533361d0ec18264ea65013d3c1cfa56863e281dc47a2ef6ef49",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1659,6 +1659,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/tenant-sublease-consent-room-exception-2026.html": {
+    "digest": "b4327d93fc6d4b68ad1364e8acf4aa3e2ae52fdafa2ae11356546d30e17cfec0",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/two-child-car-tax-six-vs-seven-seats-2026.html": {
     "digest": "d7e614c89fd961bd1af17fdf9742f44f687872c5bab699f58d2dde51a3f7153b",
     "modified": "2026-12-18",
@@ -2050,7 +2055,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a2297834362d3c96aba0fa1a94da56cdd082684f6053d32d34ab1676ef5764d9",
+    "digest": "234fcfb9506f779260a28406aea316d1e3e986c9c5bcba321118451c1e81c392",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
