@@ -74,6 +74,11 @@
     "modified": "2026-12-04",
     "published": "2026-12-04"
   },
+  "blog/business-registration-office-relocation-correction-2026.html": {
+    "digest": "a89d7097ead0caa7ce65243f4eb76cfa7d113ecba9dbafec1716529d9a052936",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/business-registration-reissue-or-certificate-2026.html": {
     "digest": "8d6eaee2907391b37ae0c30b2606844c52b3e2e86295fe02b644608f584f0bea",
     "modified": "2026-12-13",
@@ -775,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "a786ef792b855d7fd8c6d77ab52e9561c70fcc7346f05e7f9289d8f2fb3cad01",
+    "digest": "cfef32da1a651a957bc42e0ab581207a48a21ef74216259fe81b49b93e9b53c0",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -2040,7 +2045,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e9b03690ebc6307483320e98bd25d1e8aa728f5f8b015790146122dfd18e603b",
+    "digest": "35931f159d54a13355ff3cdcbfa9ce39c81cf26e7b66914a9d5c179111474ab7",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
