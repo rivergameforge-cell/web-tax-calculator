@@ -780,7 +780,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "c1631d7e2831e915bbfc4600d237474c7a7cb9a80c372ccfe27db377dea30bbd",
+    "digest": "ba28f53f4ba3b013aa6ac460b1347d20dab538afa0ac16bd4c41b5fbfca279e5",
     "modified": "2026-12-22",
     "published": "2026-05-05"
   },
@@ -1514,6 +1514,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/seoul-child-meal-card-store-search-2026.html": {
+    "digest": "3fa1391d3159144726f6eb1046027d77afeec19a908201c10bfee3299431f4f9",
+    "modified": "2026-12-22",
+    "published": "2026-12-22"
+  },
   "blog/severance-calculator-last-working-day-2026.html": {
     "digest": "6dde1a4f1f949973828014943586e79fb1652eea1268c104cd20499e4df4e641",
     "modified": "2026-12-15",
@@ -2065,7 +2070,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b641cb109de872facdcf9a3aa49b3241457f4ad771c558c4bc370b71910b103e",
+    "digest": "6d40c52124cb7ba5e07201c4d30659230d806a3d6074b7c1f91c8ad55eac7c11",
     "modified": "2026-12-22",
     "published": "2026-04-02"
   },
