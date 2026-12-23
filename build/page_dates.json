@@ -795,7 +795,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "2a564bf3f4ffabdf77dffdd6af0a83fc0e7f8a86f923539ddd44998888f21525",
+    "digest": "b52427b74125ebc82da762a443fcec1cd2a18a89f157c30c4f8ae7c8912fff1e",
     "modified": "2026-12-23",
     "published": "2026-05-05"
   },
@@ -1423,6 +1423,11 @@
     "digest": "f37722e8af04c92e5701c8ebf5e2e93f9849a62102825b3e797a9e449d37345c",
     "modified": "2026-11-21",
     "published": "2026-11-21"
+  },
+  "blog/property-loss-preliminary-gains-return-2026.html": {
+    "digest": "56d443a31d86f2b9ee23182dca5d9551f45eb9f0194752b0f86c3b0dc3618103",
+    "modified": "2026-12-23",
+    "published": "2026-12-23"
   },
   "blog/property-tax-guide.html": {
     "digest": "ef5825c8084b476e1cd94b587bffb43bf9f7106f592486ca7ecbed0ddb0dea34",
@@ -2095,7 +2100,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7115007fe8302c95e2c6de724a2f40573ae6c3ec7d36a821cd10a3af2f216d38",
+    "digest": "85704a5016d376f59942c73cd66839f78f10c995f8c323062ea778cbaa3d3a88",
     "modified": "2026-12-23",
     "published": "2026-04-02"
   },
@@ -2180,8 +2185,8 @@
     "published": "2026-04-18"
   },
   "real-estate/capital-gains.html": {
-    "digest": "9b0ce1861d603014449c5bcc8d9485c022ef681463a098354785d90c9579c55e",
-    "modified": "2026-12-13",
+    "digest": "96510da988e100c74da01901519c6f40bc89ca11c0aa1cd5d345b5d9d22ed45d",
+    "modified": "2026-12-23",
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
