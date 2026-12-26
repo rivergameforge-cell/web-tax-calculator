@@ -634,6 +634,11 @@
     "modified": "2026-10-22",
     "published": "2026-05-20"
   },
+  "blog/gift-with-tenant-deposit-debt-proof-2026.html": {
+    "digest": "3a9e1f850efdc4b66d2ae2f9aef3ab0756e5c0469d414adc2b28ffdae35787a2",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/gohyang-donation-tax-credit.html": {
     "digest": "05a337178982b7423e29f3f1e86474b03cdff0aa6557e59ca131f35b873f9a8e",
     "modified": "2026-10-23",
@@ -795,7 +800,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "ea3e485369ac43e67a348b40b4fff0fe379250e26871b5f2e47fa6346e67987f",
+    "digest": "203c6be4cc18fbc062a2df9fcd14cf81319eb988b36cc8c6255ed63b19600f41",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -2110,13 +2115,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fdca3a633d2dec2e4d39e3f858df407f353c34080ff8517ef14ccfa139b02bf1",
+    "digest": "45000cbb59eb3cec91132ac74c8044e18e9b449467365a8264816e6c88d41833",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "0e5d2ab8b6e8c2b040bf05594f4fcf0a85c1f02c526dacc2330ce1c152197010",
-    "modified": "2026-12-22",
+    "digest": "9b2cd6f5bd86745be6886eedc70576f6e65b90973c89bb21d34b024cd8cf99b1",
+    "modified": "2026-12-26",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
