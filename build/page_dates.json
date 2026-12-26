@@ -810,7 +810,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "f539087b423e5c78cdeaf49435edc880d6bba9ec98724e426251dd0abdd19ceb",
+    "digest": "081858a182c38dade0504e83efe22adb26cbeb94b01749ed207a5764e9826bc6",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1949,6 +1949,11 @@
     "modified": "2026-12-22",
     "published": "2026-12-22"
   },
+  "blog/year-end-divorce-spouse-basic-deduction-2026.html": {
+    "digest": "f31a8da27de21fb9b705b212717031d67d8208a31373521f4450fb7d9ba57e39",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/year-end-senior-deduction-employee-self-2026.html": {
     "digest": "c24284233edcf91209348450cc948d944c289e8bdf323b409dfb0c6e842eaa7c",
     "modified": "2026-12-18",
@@ -2145,7 +2150,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "75306b6b926dc446426387d60c2270e5795943ab1835a1aae8d541605a69a0ee",
+    "digest": "9bc4c93c6a0184511b5d26706a7ed08216d7bcc8300cdd4c2889a662c52a45c6",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
