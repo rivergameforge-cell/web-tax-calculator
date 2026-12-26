@@ -795,7 +795,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "e4fa1de8ecca91ab2da2a4636f2f7345e0d6c4b50625444bd05ed7df6228702e",
+    "digest": "ea3e485369ac43e67a348b40b4fff0fe379250e26871b5f2e47fa6346e67987f",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1348,6 +1348,11 @@
     "digest": "972e9958a25bd76318ad0007a22e33117b9a32b52541d4d294c967d8ffa52292",
     "modified": "2026-12-16",
     "published": "2026-12-16"
+  },
+  "blog/payment-order-debtor-address-correction-2026.html": {
+    "digest": "524df0998a7c86cdd60314b0347f5e85191e78fe6ec7108727c5f5e8cf287f0a",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
   },
   "blog/payment-order-debtor-objection-service-2026.html": {
     "digest": "bace10142433201df3cdb468e9b9f4f9423d7436fe68a305107d783af7244f56",
@@ -2105,7 +2110,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "5dbffeea304bd7bc2d7eaba9de83f0f92670c37cbed57b816d715cf2d69e0dd6",
+    "digest": "fdca3a633d2dec2e4d39e3f858df407f353c34080ff8517ef14ccfa139b02bf1",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
