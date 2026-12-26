@@ -810,7 +810,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "081858a182c38dade0504e83efe22adb26cbeb94b01749ed207a5764e9826bc6",
+    "digest": "3fdbac1acaece00c6b70ba278221ce51adcef1f4ec79b8ade0cad1fc50dd8f3c",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1468,6 +1468,11 @@
     "digest": "ef5825c8084b476e1cd94b587bffb43bf9f7106f592486ca7ecbed0ddb0dea34",
     "modified": "2026-11-10",
     "published": "2026-05-19"
+  },
+  "blog/property-tax-installment-amount-limit-2026.html": {
+    "digest": "d62e4fa920fdebc0cf33bfd6d75e042f9ae7f222164f08c55e8d217dd408d2d0",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
   },
   "blog/protected-living-expense-account-monthly-cap-2026.html": {
     "digest": "6b9fa9a702fb44fc0dcb5ed87a2a474de6eb88ae7d12427514e6cd74fb669d88",
@@ -2150,7 +2155,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9bc4c93c6a0184511b5d26706a7ed08216d7bcc8300cdd4c2889a662c52a45c6",
+    "digest": "ce46876771cccf240f86aab784aff3718631513564dc7c7267c810b6bb294050",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
@@ -2255,8 +2260,8 @@
     "published": "2026-04-18"
   },
   "real-estate/property-tax.html": {
-    "digest": "91b4706a7db6ff2f468cf4611b36cb2bdc35920a67a616c2a5a3f10b870e98a4",
-    "modified": "2026-12-13",
+    "digest": "faddf6aa01cdf26a3908f3afa9a6b42bc11e14f4af165a0a6e9ab3f3ba9fa2d0",
+    "modified": "2026-12-26",
     "published": "2026-04-18"
   },
   "real-estate/registration.html": {
