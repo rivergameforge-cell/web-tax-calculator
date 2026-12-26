@@ -805,7 +805,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "7f9ab0ca6f890669aeb2a92f3dc823b5b519cd38ed0414beb5fae8c41ecd6ec3",
+    "digest": "240cea89288251921d68ef4c67e28a2673d04985e05b42c7a63faa08ea986f74",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1283,6 +1283,11 @@
     "digest": "366b18fbd38d609ff58d503cc161d5828613dca37d9b9a82249f629fc3b1ff06",
     "modified": "2026-10-22",
     "published": "2026-05-05"
+  },
+  "blog/online-sales-report-domain-change-2026.html": {
+    "digest": "ab71ad3dd5be03153871e07ca1b2502eefc53ef2144a4fb8bda7d6affb8c1799",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
   },
   "blog/onnuri-gift-card-income-deduction-2026.html": {
     "digest": "f505d31c5c0e4a1fa7b089e1ecc4f532f1cb7a1f8327e97518f4f9610bdd85f2",
@@ -2125,7 +2130,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e27d90c63d6ea5a91f190c19603aae1a5aeef824f0a7d710e0a80cffe8b3e2de",
+    "digest": "6f89fed567813d88227e5d7d9f1373cf6900e0cec9279f910304d7e990fa7ca7",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
