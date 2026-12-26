@@ -805,7 +805,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "240cea89288251921d68ef4c67e28a2673d04985e05b42c7a63faa08ea986f74",
+    "digest": "2bdd7d5a2c370df21c7a8c9346d86f807d423d97645de2b3955a557d9f456591",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -838,6 +838,11 @@
     "digest": "eea819e5ad41faba5537125f9904d1ad05e522420f5badf0cf70307f907acccc",
     "modified": "2026-12-20",
     "published": "2026-12-20"
+  },
+  "blog/inheritance-spouse-zero-share-deduction-2026.html": {
+    "digest": "b91a1e9067d2b95eb79b90593b19e65242a7f34bd0363eeb7dfdbbe92e3242e8",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
   },
   "blog/inheritance-tax-extended-installments-eligibility-2026.html": {
     "digest": "29e82932d272b1ea805d411f26599dcfe9429b47958c89779df2fe51306fc7c3",
@@ -2130,7 +2135,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6f89fed567813d88227e5d7d9f1373cf6900e0cec9279f910304d7e990fa7ca7",
+    "digest": "d5c85828d40101c6079ad40f0d3ab669365c368acce909fc1afa7198a0d49fa0",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
@@ -2140,8 +2145,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "97bb19be54f3422c0e796912cb783e7b47e6d5798f8cd117ec9efca3faa49d0a",
-    "modified": "2026-12-20",
+    "digest": "9e71f2eefdd1c05482d2432b8c72317923bcea0cde7aca80e30bf6d7f1c9b932",
+    "modified": "2026-12-26",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
