@@ -805,7 +805,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "22aee49a3b3e3972580f1cf858fb67682d7e84c73c13e0d4dda7d52facc38a87",
+    "digest": "7f9ab0ca6f890669aeb2a92f3dc823b5b519cd38ed0414beb5fae8c41ecd6ec3",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1899,6 +1899,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/welfare-membership-notice-vs-application-2026.html": {
+    "digest": "046f80b5d094ebb30734298b1dc33a2f538c9836f61fdf8e88e4c572091dfd3d",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/welfare-points-income-tax.html": {
     "digest": "553fa8724c42f7eea24df4f51893da8d3e1238ffcaa33280d9a872cfea28bf44",
     "modified": "2026-11-15",
@@ -2120,7 +2125,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8d4734db198c7bb3875198c4ca5d01fc3a905d86230aa8e529979aebd257ff65",
+    "digest": "e27d90c63d6ea5a91f190c19603aae1a5aeef824f0a7d710e0a80cffe8b3e2de",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
