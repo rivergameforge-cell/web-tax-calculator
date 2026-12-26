@@ -584,6 +584,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/fixed-term-contract-two-years-exception-2026.html": {
+    "digest": "a443e941fa8ad8673bd23b5539e1c1b77fccaf365efbad4e41b5e3925f242fa8",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/foreign-stock-capital-gains-deduction.html": {
     "digest": "0cbfca367c193c8898cea59cd061f4f3d17279b6acd3c2b72a6f1d713d9d1fe1",
     "modified": "2026-10-22",
@@ -800,7 +805,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "203c6be4cc18fbc062a2df9fcd14cf81319eb988b36cc8c6255ed63b19600f41",
+    "digest": "22aee49a3b3e3972580f1cf858fb67682d7e84c73c13e0d4dda7d52facc38a87",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -2115,7 +2120,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "45000cbb59eb3cec91132ac74c8044e18e9b449467365a8264816e6c88d41833",
+    "digest": "8d4734db198c7bb3875198c4ca5d01fc3a905d86230aa8e529979aebd257ff65",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
