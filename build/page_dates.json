@@ -795,8 +795,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "b52427b74125ebc82da762a443fcec1cd2a18a89f157c30c4f8ae7c8912fff1e",
-    "modified": "2026-12-23",
+    "digest": "e4fa1de8ecca91ab2da2a4636f2f7345e0d6c4b50625444bd05ed7df6228702e",
+    "modified": "2026-12-26",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1408,6 +1408,11 @@
     "digest": "89a49db341b82469c3a91fb25f4c200b5353490fd4cfeddb71063db0a5e4d8c1",
     "modified": "2026-12-20",
     "published": "2026-12-20"
+  },
+  "blog/preterm-birth-leave-extension-documents-2026.html": {
+    "digest": "219f6cbc532e829d28c0bd6720f4cc1978d059986d4b69042bb45f6761f97ffd",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
   },
   "blog/probation-dismissal-written-notice-2026.html": {
     "digest": "c2ed49ce884fc8a238b7ae11b0643ba48c37970f9c0f9c36fe20d07608534bc2",
@@ -2085,8 +2090,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "4e3aaf6e22e98177d62107fcc10f4ef2f0469404d1323b8bcbde2681f050b84a",
-    "modified": "2026-12-21",
+    "digest": "14c23974b64529e71bcd7bd39373496704794dfec9afdfb3fcb1c8edc1c7417f",
+    "modified": "2026-12-26",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -2100,8 +2105,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "85704a5016d376f59942c73cd66839f78f10c995f8c323062ea778cbaa3d3a88",
-    "modified": "2026-12-23",
+    "digest": "5dbffeea304bd7bc2d7eaba9de83f0f92670c37cbed57b816d715cf2d69e0dd6",
+    "modified": "2026-12-26",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
