@@ -49,6 +49,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/basic-pension-spouse-consent-under-65-2026.html": {
+    "digest": "3b96103c5e1fd728c22d4505449ca3a1c9c3a0dccf76d2781d4b3e79349cca5c",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/birth-adoption-tax-credit-2026.html": {
     "digest": "a944c684faf80017159fc3f1747b8a33325590b3226fcf62198b01ae1909914b",
     "modified": "2026-11-29",
@@ -805,7 +810,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "2bdd7d5a2c370df21c7a8c9346d86f807d423d97645de2b3955a557d9f456591",
+    "digest": "662d61a41bb13994929b85146f1dfea3ba7c78de3c22fb47169dc87777d7e85b",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -2135,7 +2140,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d5c85828d40101c6079ad40f0d3ab669365c368acce909fc1afa7198a0d49fa0",
+    "digest": "434b7f7a29b2c39c56029d11207e7df26e6a54dd732a0f6a9e016f7bcac74043",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
