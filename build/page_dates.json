@@ -810,7 +810,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "662d61a41bb13994929b85146f1dfea3ba7c78de3c22fb47169dc87777d7e85b",
+    "digest": "f539087b423e5c78cdeaf49435edc880d6bba9ec98724e426251dd0abdd19ceb",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1789,6 +1789,11 @@
     "modified": "2026-12-11",
     "published": "2026-12-11"
   },
+  "blog/unemployment-spouse-relocation-commute-2026.html": {
+    "digest": "64a91f4b826d7dcba61e5f5fc749841bac2ddf5f6a51f655c2b884f5d9415de5",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/unfair-dismissal-relief-deadline-2026.html": {
     "digest": "e20cb8a246f7b2fb6a52bafe20c8fb584e1ed04e5f7df1bb0b920ef66f731090",
     "modified": "2026-12-22",
@@ -2140,7 +2145,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "434b7f7a29b2c39c56029d11207e7df26e6a54dd732a0f6a9e016f7bcac74043",
+    "digest": "75306b6b926dc446426387d60c2270e5795943ab1835a1aae8d541605a69a0ee",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
