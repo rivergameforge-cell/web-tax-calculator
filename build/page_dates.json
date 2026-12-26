@@ -319,6 +319,11 @@
     "modified": "2026-12-17",
     "published": "2026-12-17"
   },
+  "blog/disability-insurance-premium-receipt-label-2026.html": {
+    "digest": "8c7390e1af04b746f718795356265e6e6bace1ede920b5f87c02fedb2c08a586",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/disability-pension-age-65-transition-2026.html": {
     "digest": "41653a4d68d200f7f2004c9957293cf0ac5a5565c3b6ee81454c2cb2c82820d0",
     "modified": "2026-12-15",
@@ -810,7 +815,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "cd62e97c5f1d858cc9126bcb991cda847271563612a983d4c7c3ee82097097a4",
+    "digest": "c3e97e36913a0b948b99b855310eea46d28ea28a9ffab98445fb01293b0243e0",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -2160,7 +2165,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9c58ab483fcad5cd4b5ef6a1b76487b100719a8be85b524ad38099b5a3130b64",
+    "digest": "712f54df9ec89d7edef7bb5d610b0b15fc34b6a42bc06f93bac07effa8571ee6",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
