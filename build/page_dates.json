@@ -810,7 +810,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "3fdbac1acaece00c6b70ba278221ce51adcef1f4ec79b8ade0cad1fc50dd8f3c",
+    "digest": "cd62e97c5f1d858cc9126bcb991cda847271563612a983d4c7c3ee82097097a4",
     "modified": "2026-12-26",
     "published": "2026-05-05"
   },
@@ -1589,6 +1589,11 @@
     "modified": "2026-12-22",
     "published": "2026-12-22"
   },
+  "blog/separate-households-parent-deduction-2026.html": {
+    "digest": "17c961397f1d2acddcabb72ace32e243b75d41da9024bc31688ba866b4ac6a36",
+    "modified": "2026-12-26",
+    "published": "2026-12-26"
+  },
   "blog/severance-calculator-last-working-day-2026.html": {
     "digest": "6dde1a4f1f949973828014943586e79fb1652eea1268c104cd20499e4df4e641",
     "modified": "2026-12-15",
@@ -2155,7 +2160,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "ce46876771cccf240f86aab784aff3718631513564dc7c7267c810b6bb294050",
+    "digest": "9c58ab483fcad5cd4b5ef6a1b76487b100719a8be85b524ad38099b5a3130b64",
     "modified": "2026-12-26",
     "published": "2026-04-02"
   },
