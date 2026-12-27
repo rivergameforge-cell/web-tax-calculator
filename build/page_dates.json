@@ -639,6 +639,11 @@
     "modified": "2026-12-26",
     "published": "2026-12-18"
   },
+  "blog/gift-property-return-filing-deadline-2026.html": {
+    "digest": "63ca2ce007016adc4ce54d78764e1cd873ae8fca1a593624b3cd336fa0b477d5",
+    "modified": "2026-12-27",
+    "published": "2026-12-27"
+  },
   "blog/gift-tax-installments-second-payment-2026.html": {
     "digest": "acd4e1ace67ebdbca52223ea63c4c38bb91ec85e219264e0a57d060a62d5aafa",
     "modified": "2026-12-22",
@@ -815,7 +820,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "ea8dd9d461832b7dc66ad33ec094ebc04d15dea494a5da795ae7c41ddb2ab6f8",
+    "digest": "ff51608ac1d497468054f14d9b1b02408dc3e70c86c676c49a32660afe97c411",
     "modified": "2026-12-27",
     "published": "2026-05-05"
   },
@@ -2185,13 +2190,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b147def97955210a8d24fa8602a89d1e0751bb53f8b68532940b68ec11dfdae8",
+    "digest": "a0d2b42b283504662a5fa9e43ed9cdc44a0fcff6a0f02048367db7ff0c574ee9",
     "modified": "2026-12-27",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "9b2cd6f5bd86745be6886eedc70576f6e65b90973c89bb21d34b024cd8cf99b1",
-    "modified": "2026-12-26",
+    "digest": "3804a1501fbceed2be8f2a41d30381f44d5787ce6812a6da822175e570fc8e7f",
+    "modified": "2026-12-27",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
