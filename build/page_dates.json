@@ -815,7 +815,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "637d413d3246e95e0e8f2864fc3ac4655e8b19061128143cf9cbd4b22fd0e8da",
+    "digest": "ea8dd9d461832b7dc66ad33ec094ebc04d15dea494a5da795ae7c41ddb2ab6f8",
     "modified": "2026-12-27",
     "published": "2026-05-05"
   },
@@ -1446,6 +1446,11 @@
   },
   "blog/pregnancy-hours-seven-hour-day-2026.html": {
     "digest": "c516484ed54a5dc9dcefa0b6c06f9fbf1422d2a571145658021f725d6a5f04ac",
+    "modified": "2026-12-27",
+    "published": "2026-12-27"
+  },
+  "blog/prenatal-exam-paid-time-2026.html": {
+    "digest": "22c42930ae6d398f4d02e91ddaf49ce5f7c30144f85a269e6a0c3cfdfe0fb54e",
     "modified": "2026-12-27",
     "published": "2026-12-27"
   },
@@ -2165,7 +2170,7 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "e871e7145bfdd545eeeb6e4d05ff4a12323bb9c226549c171a2dad625385b6dd",
+    "digest": "75e1ad277fe39d3446370b49314a1acc9e08cd79650ff51ed9f6498ec34b57ea",
     "modified": "2026-12-27",
     "published": "2026-04-18"
   },
@@ -2180,7 +2185,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b0004766a98aba8ce903333602a608aa987c22111b0bbf59880969e9d1b1a711",
+    "digest": "b147def97955210a8d24fa8602a89d1e0751bb53f8b68532940b68ec11dfdae8",
     "modified": "2026-12-27",
     "published": "2026-04-02"
   },
