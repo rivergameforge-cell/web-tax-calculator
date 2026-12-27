@@ -825,8 +825,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "556d78f5c3df6b503ec730627c95c61a1b04cd32689ef6cc15fb9f54ebab3d9f",
-    "modified": "2026-12-27",
+    "digest": "c7e9add14f4ff4a8ff5eb7c4bdd3f8f2051dd127012fe7e3403efc7b23034564",
+    "modified": "2026-12-28",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -2009,6 +2009,11 @@
     "modified": "2026-12-26",
     "published": "2026-12-26"
   },
+  "blog/year-end-job-change-prior-employer-2026.html": {
+    "digest": "00e23a553c725a8a20bdeacc2b8d74430e4f01006ba4fb3e2ca7703ad8118f2a",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/year-end-senior-deduction-employee-self-2026.html": {
     "digest": "c24284233edcf91209348450cc948d944c289e8bdf323b409dfb0c6e842eaa7c",
     "modified": "2026-12-18",
@@ -2205,8 +2210,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "831f391a36cb0eec013cb6ad9a24d49d9073894c669d9018798b4181445c9845",
-    "modified": "2026-12-27",
+    "digest": "9db5d375b03e979f96ef993923376e584ebf289e9e088dd40b25f2b9e781daea",
+    "modified": "2026-12-28",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
