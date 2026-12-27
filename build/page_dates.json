@@ -825,7 +825,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "27fd3c34d0bade737d78e2c033e0ec42bd1dc97d25f6ccd10254298954e888b2",
+    "digest": "2fa57f23f75c2c50af6a6dd99e1239790e9ec8058c54e75b0db790dda92230c4",
     "modified": "2026-12-27",
     "published": "2026-05-05"
   },
@@ -1308,6 +1308,11 @@
     "digest": "366b18fbd38d609ff58d503cc161d5828613dca37d9b9a82249f629fc3b1ff06",
     "modified": "2026-10-22",
     "published": "2026-05-05"
+  },
+  "blog/online-return-refund-business-days-2026.html": {
+    "digest": "036dbab5d5e74d8c797c73d19c209f4715854590acd0febefbe94a696ffc2136",
+    "modified": "2026-12-27",
+    "published": "2026-12-27"
   },
   "blog/online-sales-report-domain-change-2026.html": {
     "digest": "ab71ad3dd5be03153871e07ca1b2502eefc53ef2144a4fb8bda7d6affb8c1799",
@@ -2195,7 +2200,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f18dc92afad5af60f31dfbfbc712a37d8d8d64851ee9ee40a3f00b54da298875",
+    "digest": "d921d04f56f48ada4371ddb0c335e940123d2e26748dee5f9a8623f0e1d89bdf",
     "modified": "2026-12-27",
     "published": "2026-04-02"
   },
