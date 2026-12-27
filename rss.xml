@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>퇴직금 계산, 승인받은 무급 병가 10일은 평균임금에서 어떻게 뺄까?</title>
+      <link>https://taxcalc.co.kr/blog/severance-approved-sick-leave-average-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/severance-approved-sick-leave-average-2026.html</guid>
+      <description>퇴직 전 석 달 동안 회사가 승인한 무급 병가가 10일이라면 평균임금을 계산할 때 며칠로 나눌까요? 임금 820만 원을 92일과 82일로 나눈 결과와 통상임금 적용 기준을 비교합니다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>이직 연말정산, 퇴사 때 환급받아도 전 직장 원천징수영수증을 내야 할까?</title>
       <link>https://taxcalc.co.kr/blog/year-end-job-change-prior-employer-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/year-end-job-change-prior-employer-2026.html</guid>
@@ -347,13 +354,6 @@
       <link>https://taxcalc.co.kr/blog/insurance-benefit-claim-vs-premium-limitation-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/insurance-benefit-claim-vs-premium-limitation-2026.html</guid>
       <description>병원비를 보장받을 때, 낸 보험료를 돌려받을 때, 보험사가 밀린 보험료를 받을 때의 소멸시효를 비교합니다. 같은 3년이라도 계산을 시작하는 날에 따라 경과 기간이 어떻게 달라지는지 사례로 살펴봅니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>자동이체 해지 당일에도 요금이 빠져나갈 수 있나요?</title>
-      <link>https://taxcalc.co.kr/blog/autopay-cancellation-withdrawal-day-2026.html</link>
-      <guid isPermaLink="true">https://taxcalc.co.kr/blog/autopay-cancellation-withdrawal-day-2026.html</guid>
-      <description>자동이체 해지 당일에도 출금 시간에 따라 요금이 빠져나갈 수 있습니다. 25일 통신비 5만 원을 예로 들어 페이인포의 해지 신청 권장 시점과 다시 송금하기 전 확인할 내역을 설명합니다.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
