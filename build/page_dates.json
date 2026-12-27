@@ -815,8 +815,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "c3e97e36913a0b948b99b855310eea46d28ea28a9ffab98445fb01293b0243e0",
-    "modified": "2026-12-26",
+    "digest": "348140509c263c5bcaf1a472a195ccba4e06a9a42e9ff78b1f7dbb9eb238e465",
+    "modified": "2026-12-27",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1363,6 +1363,11 @@
     "digest": "13741a13e6170d7e81d15e6f0f7d915586440d68831e3522d362f24c6659ac50",
     "modified": "2026-10-28",
     "published": "2026-10-28"
+  },
+  "blog/parental-leave-three-splits-four-periods-2026.html": {
+    "digest": "b31e12db9e9c17b456bcc8bfb744280b063d7e7ec0a518a79a384be15ee9dffd",
+    "modified": "2026-12-27",
+    "published": "2026-12-27"
   },
   "blog/parental-reduced-hours-benefit-2026.html": {
     "digest": "1c32bb5129e28a50d3f802da7b7f904c568e58dcff4942a172163ff65bd443d5",
@@ -2150,8 +2155,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "14c23974b64529e71bcd7bd39373496704794dfec9afdfb3fcb1c8edc1c7417f",
-    "modified": "2026-12-26",
+    "digest": "46f1b5fd85083a6692eaa25fe10bde450f5dfccd18a9b4555684d23d9801cd51",
+    "modified": "2026-12-27",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -2165,8 +2170,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "712f54df9ec89d7edef7bb5d610b0b15fc34b6a42bc06f93bac07effa8571ee6",
-    "modified": "2026-12-26",
+    "digest": "da72fcbb6938d624c3f0382c69f994f2725d4a903c14f8ad2d1362d426db9d1a",
+    "modified": "2026-12-27",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
