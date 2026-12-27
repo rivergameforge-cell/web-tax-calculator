@@ -19,6 +19,11 @@
     "modified": "2026-12-22",
     "published": "2026-12-22"
   },
+  "blog/annual-leave-timing-change-2026.html": {
+    "digest": "a15b850bc0817e5e54f11d7f897739308992732819fd033d0a13c492f042c7aa",
+    "modified": "2026-12-27",
+    "published": "2026-12-27"
+  },
   "blog/annual-scaling-insurance-calendar-year-2026.html": {
     "digest": "303169ca6207b885af9fcf1250177295a56f38e5f28edfacb97eb518b7c50fc0",
     "modified": "2026-12-15",
@@ -820,7 +825,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "ff51608ac1d497468054f14d9b1b02408dc3e70c86c676c49a32660afe97c411",
+    "digest": "27fd3c34d0bade737d78e2c033e0ec42bd1dc97d25f6ccd10254298954e888b2",
     "modified": "2026-12-27",
     "published": "2026-05-05"
   },
@@ -2130,8 +2135,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "2864419a4eb3912a51cb5f1ad06a60662e6c904be808924d4ed82aedf7b54c47",
-    "modified": "2026-12-20",
+    "digest": "974f743052416670eb1f23dda20a0a227b6d22c0fa0d1bdba99a61935ee7c2e7",
+    "modified": "2026-12-27",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -2190,7 +2195,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a0d2b42b283504662a5fa9e43ed9cdc44a0fcff6a0f02048367db7ff0c574ee9",
+    "digest": "f18dc92afad5af60f31dfbfbc712a37d8d8d64851ee9ee40a3f00b54da298875",
     "modified": "2026-12-27",
     "published": "2026-04-02"
   },
