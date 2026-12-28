@@ -824,6 +824,11 @@
     "modified": "2026-12-10",
     "published": "2026-12-10"
   },
+  "blog/implicit-renewal-request-right-unused-2026.html": {
+    "digest": "e7c92856e33904fc507eda279608aaea95861872c0b30d21f189a1b9f30cd9ef",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/income-certificate-receipts-vs-income-2026.html": {
     "digest": "749a4fe7f73748bd195aac142a08279c1d6b236aff6de7db7d1d7442916156db",
     "modified": "2026-12-22",
@@ -840,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "c3376a339148cf1ce4891a22f547ec79228dfe7936bf22205aa48f5b80740226",
+    "digest": "a31541efffcc01f6421027167cd4c584a546d07a48bdcdc7765542d164d07c2f",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -2235,7 +2240,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "dc26ffc3d3872ef27aca4432a9f25eb534f563542ebb099483b3e67508e21069",
+    "digest": "b200c957aa06f7181986c5b8212f650a9ce645dc572827a486dae8597232149c",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
@@ -2325,8 +2330,8 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "d7d3706460bc0165d2032f8fb9f7399a96c7c2b0a9187d151d2a56e55b80fa6d",
-    "modified": "2026-12-21",
+    "digest": "ae359736387b2f9466e82e1dd8570a99ab3b7725f08ba372ff0b3a21dd3a8f84",
+    "modified": "2026-12-28",
     "published": "2026-04-18"
   },
   "real-estate/comprehensive.html": {
