@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "2442ef21ce2907b9c7646de736346088103518d73a78fe6307ac3dd132ed65aa",
+    "digest": "3c7d7f50cefbed3f437c7c8034c4a79a3f930a5ddeace6e0236dd637aac387b5",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -913,6 +913,11 @@
     "digest": "3b6179594fd76797f6022ff24aced6f7f3f38a6517cb94504d061e2a85b07b05",
     "modified": "2026-12-03",
     "published": "2026-12-03"
+  },
+  "blog/installment-withdrawal-delivery-date-2026.html": {
+    "digest": "b82ad4224634aa683c28cf6efcf9373eb2eae84581a5a56637e5209c7627a357",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/insurance-benefit-claim-vs-premium-limitation-2026.html": {
     "digest": "41a62ba9482b1d4acead4bf9f29daa85b501749c351528386dc6bf740a06dfdb",
@@ -2245,7 +2250,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "82f5e8eaacff1251d27ebd091869484bf7b6e045231cd8831b4819fb2e91e6ac",
+    "digest": "8010f56097e6360e09ca63fbafff5af6eb0c95bfee121493ac65e9931b9c3252",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
