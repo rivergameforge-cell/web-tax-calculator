@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "1179cc57e1f12a5a0a5cfdc598314f301f4d7962ca1bdce3fbd6a4452f963f67",
+    "digest": "0c6af0eaccc154735673474d6ac2d0b9dca0058a5a72c09017817208c86f164a",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1003,6 +1003,11 @@
     "digest": "2cc94df1e4b5912e5a2c484c322a4625f2f84055dbf4337d5f64dddd4cea6901",
     "modified": "2026-12-08",
     "published": "2026-12-08"
+  },
+  "blog/lease-deposit-creditor-refusal-tender-2026.html": {
+    "digest": "f6998a08bfb2a08f060ee849e903a785e3e7b26511a4a580ed46ead6fbce4df0",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/lease-deposit-payment-order-objection-2026.html": {
     "digest": "816e0d0238a2a926773fe0c6225be4757117b40f2ef561949bd710e37fb107a7",
@@ -2275,7 +2280,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "58dff916a99689046418318b3d77e8cd60e4436d1af010418bdea5c8aa0fdd27",
+    "digest": "387af66f854d4c990ac0365c26cd10bd8bf359c742eb3ec880cb63e0f705e0a0",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
