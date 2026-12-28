@@ -144,6 +144,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/child-medical-credit-age-at-year-start-2026.html": {
+    "digest": "c960b3f3ddee887ee7aa033ff17b64a832f8b60bdaf6071bcc66c69314f491a6",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/child-support-advance-partial-payment-2026.html": {
     "digest": "eda9734d4444c5e8a91e2f3762382f6299c9477d9a923448485841936068577d",
     "modified": "2026-12-21",
@@ -825,7 +830,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "03a40ea7f06a98cc0d7cb2f6a66c87a0879948cc0687f2491048d129457d6b4c",
+    "digest": "2219a39268f8450d142bce8b2d096272eb696dc52c984bae97d2bbcd23ec1cac",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -2215,7 +2220,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "80cfc574168db04801ff8afb328163260e44ce3f2d59cfd7af1173cc8a867a0e",
+    "digest": "eabb810674d75c610a16da4d8a932f163f839d5610e8406b961fa31c36ad0556",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
