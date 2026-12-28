@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "3c7d7f50cefbed3f437c7c8034c4a79a3f930a5ddeace6e0236dd637aac387b5",
+    "digest": "63f310b96c9a90d525183524e2a0d4c552041f87e254cb5f9dee116c677eb9a1",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1543,6 +1543,11 @@
     "digest": "d62e4fa920fdebc0cf33bfd6d75e042f9ae7f222164f08c55e8d217dd408d2d0",
     "modified": "2026-12-26",
     "published": "2026-12-26"
+  },
+  "blog/property-tax-june-ownership-sale-2026.html": {
+    "digest": "f8d36e6475d512e4fe0414a15cc71ecdcc2cbd1ade8323310235cc93cf9f7db1",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/protected-living-expense-account-monthly-cap-2026.html": {
     "digest": "6b9fa9a702fb44fc0dcb5ed87a2a474de6eb88ae7d12427514e6cd74fb669d88",
@@ -2250,7 +2255,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8010f56097e6360e09ca63fbafff5af6eb0c95bfee121493ac65e9931b9c3252",
+    "digest": "fac607b1ea9c171e478ef2e91515f5a478c447f07850192c4d786f87ab98198d",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
@@ -2355,8 +2360,8 @@
     "published": "2026-04-18"
   },
   "real-estate/property-tax.html": {
-    "digest": "faddf6aa01cdf26a3908f3afa9a6b42bc11e14f4af165a0a6e9ab3f3ba9fa2d0",
-    "modified": "2026-12-26",
+    "digest": "bc3662159b6ddc60d642bb64081708896b450136edfe72dd00aae805746dee56",
+    "modified": "2026-12-28",
     "published": "2026-04-18"
   },
   "real-estate/registration.html": {
