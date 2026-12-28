@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "bbaa1703ae8bcef3506ac9f6e5fbeb6955e1cd1fd4d2a494fe3497217b559129",
+    "digest": "1179cc57e1f12a5a0a5cfdc598314f301f4d7962ca1bdce3fbd6a4452f963f67",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1614,6 +1614,11 @@
     "modified": "2026-12-22",
     "published": "2026-12-22"
   },
+  "blog/residential-excess-rent-paid-return-2026.html": {
+    "digest": "a125d62814952b4f2824ca58e752a90b809b9456e2b8eacc9104ae84e9fee2ef",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/residential-rent-arrears-two-periods-2026.html": {
     "digest": "a0413b99b9ce53a1330a19a91c72d57f533b9328371ed490f1187b71594751a8",
     "modified": "2026-12-19",
@@ -2270,7 +2275,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "e32d43058bea438f38adc1ff9167807a28c762da9ccd0c6c56706d6f6eb571d6",
+    "digest": "58dff916a99689046418318b3d77e8cd60e4436d1af010418bdea5c8aa0fdd27",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
