@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "988a165e7d8bcf01511fed08af88dc3e93db60b18a0d5e088368d442591cdd8b",
+    "digest": "bbaa1703ae8bcef3506ac9f6e5fbeb6955e1cd1fd4d2a494fe3497217b559129",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1108,6 +1108,11 @@
     "digest": "88697e2fe3a76c0979c670f8f7c1e7d04b356de9b9ed3aa2e8353088f2fed355",
     "modified": "2026-12-27",
     "published": "2026-12-16"
+  },
+  "blog/maturity-insurance-premium-parent-gift-2026.html": {
+    "digest": "3d634babd623df0735736739447e58d84c754a5ca8925f1f8055f8ccd3dbf9f5",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/medical-expense-tax-credit-3-percent.html": {
     "digest": "7dac7e0417a0b948c8ed8e4e2a639b1ffa76d31b3c80cc4009ba309384a1e776",
@@ -2265,13 +2270,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c8eed8c4f31a0a87fa217a9c2fae240ac1521abd5dff911916454ace5124d29d",
+    "digest": "e32d43058bea438f38adc1ff9167807a28c762da9ccd0c6c56706d6f6eb571d6",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "3804a1501fbceed2be8f2a41d30381f44d5787ce6812a6da822175e570fc8e7f",
-    "modified": "2026-12-27",
+    "digest": "dc06c4f0fd1724480130427f37d260ab179a2bbf04a32bb9df15e0289d2e1f62",
+    "modified": "2026-12-28",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
