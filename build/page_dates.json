@@ -835,7 +835,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "08e02a1d48f1b519baf97f5a6a840b35af970294bbb6342e05b62c0c4f5db598",
+    "digest": "9978db4a006b528c175d89418d25526f606e00e3ed54bb3f33f91db5182831d3",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -2034,6 +2034,11 @@
     "modified": "2026-12-18",
     "published": "2026-12-18"
   },
+  "blog/year-end-standard-credit-special-deductions-2026.html": {
+    "digest": "2d593da20f561a7815ca501644218346eda63bdec2eb00141d2f7b6a97cd4d03",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/year-end-tax-bulk-data-consent-2026.html": {
     "digest": "7a79a033974d42852609c9608fd86275a57f09c7571bf8d0407a8f028cdad398",
     "modified": "2026-12-09",
@@ -2225,7 +2230,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "cec8cabd2096501117d78e5cb98154a83c110ecd71e170ec42a9ddcfcbadf00d",
+    "digest": "f1f976f007887441b0ffa1d0085e565f353b7b008d1704fb97d82a5391b611e6",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
