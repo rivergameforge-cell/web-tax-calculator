@@ -845,8 +845,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0c6af0eaccc154735673474d6ac2d0b9dca0058a5a72c09017817208c86f164a",
-    "modified": "2026-12-28",
+    "digest": "0ea32a5293662a1ef94bc9292eca4d896fe89de8a56d50e36b504f42fe117e4c",
+    "modified": "2026-12-29",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -1118,6 +1118,11 @@
     "digest": "3d634babd623df0735736739447e58d84c754a5ca8925f1f8055f8ccd3dbf9f5",
     "modified": "2026-12-28",
     "published": "2026-12-28"
+  },
+  "blog/medical-deduction-drugstore-mixed-receipt-2026.html": {
+    "digest": "f1c17fe069790bf4f852f66c8c13dc2eddaafe83b14d92fe74828060a8c1ec7a",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
   },
   "blog/medical-expense-tax-credit-3-percent.html": {
     "digest": "7dac7e0417a0b948c8ed8e4e2a639b1ffa76d31b3c80cc4009ba309384a1e776",
@@ -2280,8 +2285,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "387af66f854d4c990ac0365c26cd10bd8bf359c742eb3ec880cb63e0f705e0a0",
-    "modified": "2026-12-28",
+    "digest": "a46203ae1ea714c081de1f636ad32763aff07b843bb4aeae8be49f9a301cd716",
+    "modified": "2026-12-29",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
