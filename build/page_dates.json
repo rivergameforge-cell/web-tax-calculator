@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "63f310b96c9a90d525183524e2a0d4c552041f87e254cb5f9dee116c677eb9a1",
+    "digest": "f922a258c88b3561fd96a401bf3c4ab215aaf179552873ad8976619bf16b8d49",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1373,6 +1373,11 @@
     "digest": "5b14a5b12d4fbe68d818335789f65257685e3d58b32dab56b11e175997dfd878",
     "modified": "2026-12-18",
     "published": "2026-12-18"
+  },
+  "blog/paid-nursing-breaks-at-work-2026.html": {
+    "digest": "2e61500d61ed1ad10234e795e9e291ecb9d00d31ed676a313caf58364196b489",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/parent-benefit-daycare-difference-2026.html": {
     "digest": "74bf51af2629536bb8af86dde6447c330d6bd9fdd5fd6086665eb24b90053886",
@@ -2240,8 +2245,8 @@
     "published": "2026-04-18"
   },
   "income/salary.html": {
-    "digest": "75e1ad277fe39d3446370b49314a1acc9e08cd79650ff51ed9f6498ec34b57ea",
-    "modified": "2026-12-27",
+    "digest": "d05f89cefbc44ce31765b94eddfda4766928f6c5f6cd2a5e1a5c087a2014f559",
+    "modified": "2026-12-28",
     "published": "2026-04-18"
   },
   "income/severance.html": {
@@ -2255,7 +2260,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fac607b1ea9c171e478ef2e91515f5a478c447f07850192c4d786f87ab98198d",
+    "digest": "fc60bf9232804513fc5bd99a740f6cc2773ccebf76b8ebed4e06b0fc079528f5",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
