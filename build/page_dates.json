@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "f922a258c88b3561fd96a401bf3c4ab215aaf179552873ad8976619bf16b8d49",
+    "digest": "988a165e7d8bcf01511fed08af88dc3e93db60b18a0d5e088368d442591cdd8b",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -1809,6 +1809,11 @@
     "modified": "2026-11-12",
     "published": "2026-11-12"
   },
+  "blog/store-rent-cap-converted-deposit-2026.html": {
+    "digest": "3833e26a05d1d82313887c1d3213cf077c72851befe41e26b4b18e1486123066",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/student-loan-repayment-tax-credit-2026.html": {
     "digest": "c581acbc86874e15c9c391a339aa6159fbd137bce220be15dbda957901dba1cb",
     "modified": "2026-10-06",
@@ -2260,7 +2265,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fc60bf9232804513fc5bd99a740f6cc2773ccebf76b8ebed4e06b0fc079528f5",
+    "digest": "c8eed8c4f31a0a87fa217a9c2fae240ac1521abd5dff911916454ace5124d29d",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
@@ -2350,7 +2355,7 @@
     "published": "2026-04-18"
   },
   "real-estate/commission.html": {
-    "digest": "ae359736387b2f9466e82e1dd8570a99ab3b7725f08ba372ff0b3a21dd3a8f84",
+    "digest": "7fd82d8e6f61430bc13b0c5116d01f1b74e03bd0d36c2e2a973482178a9c3987",
     "modified": "2026-12-28",
     "published": "2026-04-18"
   },
