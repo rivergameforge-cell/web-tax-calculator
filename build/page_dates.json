@@ -845,7 +845,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "a31541efffcc01f6421027167cd4c584a546d07a48bdcdc7765542d164d07c2f",
+    "digest": "2442ef21ce2907b9c7646de736346088103518d73a78fe6307ac3dd132ed65aa",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -868,6 +868,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-presumption-cash-withdrawals-2026.html": {
+    "digest": "ed2f81761f2569fe860de43f07e4578ebdb4be3cf900baefca30f384a60833c9",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
   },
   "blog/inheritance-renunciation-limited-acceptance-period-2026.html": {
     "digest": "1d129faf5ff002dbca6ac8ed6eddb3047396abf413bc2f712e62398d6033c112",
@@ -2240,7 +2245,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b200c957aa06f7181986c5b8212f650a9ce645dc572827a486dae8597232149c",
+    "digest": "82f5e8eaacff1251d27ebd091869484bf7b6e045231cd8831b4819fb2e91e6ac",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
@@ -2250,8 +2255,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "9e71f2eefdd1c05482d2432b8c72317923bcea0cde7aca80e30bf6d7f1c9b932",
-    "modified": "2026-12-26",
+    "digest": "a839ff8eb48e8b97ef594562a22b98f7c8e1a2dc5249089f258cda2c8b29d5f8",
+    "modified": "2026-12-28",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
