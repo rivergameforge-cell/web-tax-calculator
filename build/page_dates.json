@@ -104,6 +104,11 @@
     "modified": "2026-12-18",
     "published": "2026-12-18"
   },
+  "blog/card-deduction-sibling-basic-dependent-2026.html": {
+    "digest": "06695f712bfa067fa93db3f395b7bf3aa0bb942db048fa49d335239597a32fdc",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/card-sales-vat-credit-2026.html": {
     "digest": "a694ce77286fe983b579609fb18610dd34d8a08921d47d1b42bf1de0c76bf470",
     "modified": "2026-12-04",
@@ -845,7 +850,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0ea32a5293662a1ef94bc9292eca4d896fe89de8a56d50e36b504f42fe117e4c",
+    "digest": "81bf986845aa37557d59a77c45c321f17fd47a7ea5b551c62cfa2208f6710cae",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -2285,7 +2290,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a46203ae1ea714c081de1f636ad32763aff07b843bb4aeae8be49f9a301cd716",
+    "digest": "67dc0456fffd4eae7ca8a789d4a836e37e1a0ec83cb678d36dbc4a92907c289b",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
