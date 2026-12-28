@@ -284,6 +284,11 @@
     "modified": "2026-12-23",
     "published": "2026-12-23"
   },
+  "blog/dc-pension-unpaid-after-exit-2026.html": {
+    "digest": "6409995d95d47c81e8a24f750c37f62f8a031f59af582d73821685a09a61ec36",
+    "modified": "2026-12-28",
+    "published": "2026-12-28"
+  },
   "blog/deceased-parent-dependent-deduction-2026.html": {
     "digest": "4a5ce71111a08cf3cdb8714d7951a47e626df444cf686b2e43dcaee5c3096a1c",
     "modified": "2026-12-05",
@@ -835,7 +840,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "9978db4a006b528c175d89418d25526f606e00e3ed54bb3f33f91db5182831d3",
+    "digest": "c3376a339148cf1ce4891a22f547ec79228dfe7936bf22205aa48f5b80740226",
     "modified": "2026-12-28",
     "published": "2026-05-05"
   },
@@ -2220,7 +2225,7 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "0e28b815ae8edfde5754851cdb2dfa3a3548165b50a3b2ce227ec628de3babd5",
+    "digest": "6106682c9f81b3736cc6e4fcb7e5fe0edb21837d77b59ddead7e5abb1384ceba",
     "modified": "2026-12-28",
     "published": "2026-04-18"
   },
@@ -2230,7 +2235,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f1f976f007887441b0ffa1d0085e565f353b7b008d1704fb97d82a5391b611e6",
+    "digest": "dc26ffc3d3872ef27aca4432a9f25eb534f563542ebb099483b3e67508e21069",
     "modified": "2026-12-28",
     "published": "2026-04-02"
   },
