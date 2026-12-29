@@ -880,8 +880,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "b4334812c83a6a80d0df91fb551b9bd99bc981e54f5e289bcda9f30ca91d9f44",
-    "modified": "2026-12-29",
+    "digest": "e9cb204e93280e5ba2a6f6492e37e05de3f19fe21b15704c9f746102a926cf89",
+    "modified": "2026-12-30",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -988,6 +988,11 @@
     "digest": "64c0d2391e299e5d4520d19f0c928b4f5ac95b526a2b22e6c0578b343ae88e5b",
     "modified": "2026-10-22",
     "published": "2026-06-09"
+  },
+  "blog/isa-maturity-pension-extra-limit-2026.html": {
+    "digest": "e81f0099bc98f70139f55284a8e0c092822abea4b0fb45cfd6e6048d3a9f2fbf",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
   },
   "blog/isa-maturity-renewal-rejoin.html": {
     "digest": "9e6592762332bf340a7537985e54b0191fb53b01b987227d21d28141b32d77e8",
@@ -2355,8 +2360,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6a4db7e0f2224f96cef92d32d8509102163fd81622e75d0102bebd28913f9445",
-    "modified": "2026-12-29",
+    "digest": "fdb227b47098a426ada04ce13a6ce554ccf7a4212468b005af20cb1896f3d76b",
+    "modified": "2026-12-30",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
