@@ -860,7 +860,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "e800cba27e5155eae82f32751ef5951593ad8deade0c07b71cd87eb258f70f9e",
+    "digest": "5099de6f530db3e1f90a830af772d27b5a5a33d47236c8319f858bcd57d3db0c",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -883,6 +883,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-order-predeceased-child-2026.html": {
+    "digest": "a0370e74bfa5524199b1ac5c8ae308e065815c890f5625067448c92b2b616c99",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
   },
   "blog/inheritance-presumption-cash-withdrawals-2026.html": {
     "digest": "ed2f81761f2569fe860de43f07e4578ebdb4be3cf900baefca30f384a60833c9",
@@ -2310,7 +2315,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "a27274bb3277186ef8ce51dab5e1b3caad2b1da91749475f0a27920eb0b68630",
+    "digest": "8b163459a312ba144b493737d7379e58b21f74e98fba45af441826114ce5bb40",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
@@ -2320,8 +2325,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "a839ff8eb48e8b97ef594562a22b98f7c8e1a2dc5249089f258cda2c8b29d5f8",
-    "modified": "2026-12-28",
+    "digest": "96e69f38f7e04fa747432137f2ad6a70d2c365144ae873a3899f13841a15a424",
+    "modified": "2026-12-29",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
