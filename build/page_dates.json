@@ -880,7 +880,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "b6083a7dbdd2bafb24c8ca30fe8499a15ce49462c041fe8de16022b864fe5c67",
+    "digest": "b4334812c83a6a80d0df91fb551b9bd99bc981e54f5e289bcda9f30ca91d9f44",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1924,6 +1924,11 @@
     "modified": "2026-12-12",
     "published": "2026-12-12"
   },
+  "blog/tenant-emergency-repair-expense-2026.html": {
+    "digest": "4c0219f16085920f53ab1b6780889f1b8ebce35caebdc2e49103bfa6ef0a78e2",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/tenant-sublease-consent-room-exception-2026.html": {
     "digest": "3f2817570db68d079ed34630bf165f32b435992e0e218944e2da6f56e49d6975",
     "modified": "2026-12-29",
@@ -2350,7 +2355,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "4b1db87fab1858470bd108f07b1565cf945281b41c9e77cb78558dc89cba52ac",
+    "digest": "6a4db7e0f2224f96cef92d32d8509102163fd81622e75d0102bebd28913f9445",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
