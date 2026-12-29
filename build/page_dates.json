@@ -865,7 +865,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "b6d24aa9f9ecfeba88359ca1bb1ab2bfff14ced810507fbf99d15cbbf4d44f39",
+    "digest": "29e9f1fde93863fff6c0e8a408b492d3fe942aed020595b809fc32fc4e2d39b0",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1543,6 +1543,11 @@
     "digest": "c516484ed54a5dc9dcefa0b6c06f9fbf1422d2a571145658021f725d6a5f04ac",
     "modified": "2026-12-27",
     "published": "2026-12-27"
+  },
+  "blog/pregnant-night-shift-approval-2026.html": {
+    "digest": "9928007b09068e75c6113424f3ef74e3b3c04195a0ffef307e7b8756a76e5365",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
   },
   "blog/prenatal-exam-paid-time-2026.html": {
     "digest": "22c42930ae6d398f4d02e91ddaf49ce5f7c30144f85a269e6a0c3cfdfe0fb54e",
@@ -2260,7 +2265,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "27b3a39e4f2c10d7115ade19837ee31c44ba513c7028e71604cfaf8ebbd5b806",
+    "digest": "7a0318d8c539324ae585b522ceccecd8612f21f6699ab9239cd2cdb7746ac7a5",
     "modified": "2026-12-29",
     "published": "2026-04-18"
   },
@@ -2320,7 +2325,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "9fbd1bb628d099446e2de821b7a314cdf56cab98fa587a7ea0c10d4d40027100",
+    "digest": "75253853558bb0d88d966bc914e92b43fa0f083458bb9ce0ed7483b2fbd02806",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
