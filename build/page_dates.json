@@ -870,7 +870,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "85a76b973fdd7b1113806a37b35f6bcda9ed4aa6525a3a09a870a8c963cec209",
+    "digest": "114a07254e0d4098a93eb150ffb8c4c635593ab8de32a98e389cc83a787988ce",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1393,6 +1393,11 @@
     "digest": "ab71ad3dd5be03153871e07ca1b2502eefc53ef2144a4fb8bda7d6affb8c1799",
     "modified": "2026-12-26",
     "published": "2026-12-26"
+  },
+  "blog/online-withdrawal-opened-package-2026.html": {
+    "digest": "f3d30471d94f211b7b7f99222b47a7efb48b1e69473767fbfa9f6e3ca6568625",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
   },
   "blog/onnuri-gift-card-income-deduction-2026.html": {
     "digest": "f505d31c5c0e4a1fa7b089e1ecc4f532f1cb7a1f8327e97518f4f9610bdd85f2",
@@ -2330,7 +2335,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "81c4075a9c805bad10caa083fabcda3b8e21fec3ad3b406ee68a104e559cfa9c",
+    "digest": "298009e8530cba3c1fa264e64541a2e2d41b665af701c7b361048cd91386a7a0",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
