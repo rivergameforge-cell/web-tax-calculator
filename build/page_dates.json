@@ -855,7 +855,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "cc93ce06407285909af2ca3f680393ae3fb8c5f434428e1131b61db69266d146",
+    "digest": "2517231a9e189aba7e083ba6beff146b309dc084282228ae294af565e5037445",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1864,6 +1864,11 @@
     "modified": "2026-12-11",
     "published": "2026-12-11"
   },
+  "blog/teen-part-time-wage-claim-parent-2026.html": {
+    "digest": "6c64b1c1e3f4b0daa1bc8bb7866864815b8fe6e3be967ec392ca5702db81109c",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/telecom-unclaimed-refund-2026.html": {
     "digest": "56cb10a8d2e1f1844c97a56667809b1d6c44d6ef8b616395c813c314a8962260",
     "modified": "2026-12-02",
@@ -2240,8 +2245,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "974f743052416670eb1f23dda20a0a227b6d22c0fa0d1bdba99a61935ee7c2e7",
-    "modified": "2026-12-27",
+    "digest": "27b3a39e4f2c10d7115ade19837ee31c44ba513c7028e71604cfaf8ebbd5b806",
+    "modified": "2026-12-29",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -2300,7 +2305,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7ffab1fcece65089d8a7a108025070e7a5c13c39ee6f786af7dea331927e2f6c",
+    "digest": "4a996ab99029a633b577a051f8534a27618cb399f3c887b418284eb5039c7ba4",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
