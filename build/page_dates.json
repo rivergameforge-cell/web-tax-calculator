@@ -855,7 +855,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "4dfa7f5302ab33a2688cedf9300267fcbba07635795822a0690c6703a50b4107",
+    "digest": "cc93ce06407285909af2ca3f680393ae3fb8c5f434428e1131b61db69266d146",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1468,6 +1468,11 @@
     "digest": "bace10142433201df3cdb468e9b9f4f9423d7436fe68a305107d783af7244f56",
     "modified": "2026-12-21",
     "published": "2026-12-21"
+  },
+  "blog/pension-collateral-rental-deposit-half-2026.html": {
+    "digest": "87e35fef4aa7398cedcf1458cbf1732dc8f7b0e07efaab0114f4ad77db0b4f5d",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
   },
   "blog/pension-early-claim-reduction-2026.html": {
     "digest": "47309a22093398182c425bd359d5b83b3e46bee63309354a8e8546aa90585aa5",
@@ -2295,7 +2300,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "432d64492951cc353961ebe973b9bf82f815e59e9dceacaec219b799ac3817e2",
+    "digest": "7ffab1fcece65089d8a7a108025070e7a5c13c39ee6f786af7dea331927e2f6c",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
@@ -2310,8 +2315,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "83c6ea9d0b9ca6e05104998c89b604ce6a02fd5f442a85eff699d9a6a681ec84",
-    "modified": "2026-12-27",
+    "digest": "c863803fe536fe35f02905853e58da73124b4ab552f61496ce4a883a404289e7",
+    "modified": "2026-12-29",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
