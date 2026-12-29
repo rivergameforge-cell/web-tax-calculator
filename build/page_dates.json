@@ -334,6 +334,11 @@
     "modified": "2026-12-21",
     "published": "2026-12-18"
   },
+  "blog/disability-deduction-recovery-date-2026.html": {
+    "digest": "66c59554122f3202d261b65a8243d339c86f50cdbf2ad11a9db2b14411efd18d",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/disability-highpass-prepaid-discount-timing-2026.html": {
     "digest": "ee24fe684bdf585ffd1140677263e99b96e3958f840a7cabdeb52f3eca1c417a",
     "modified": "2026-12-17",
@@ -850,7 +855,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "81bf986845aa37557d59a77c45c321f17fd47a7ea5b551c62cfa2208f6710cae",
+    "digest": "4dfa7f5302ab33a2688cedf9300267fcbba07635795822a0690c6703a50b4107",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -2290,7 +2295,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "67dc0456fffd4eae7ca8a789d4a836e37e1a0ec83cb678d36dbc4a92907c289b",
+    "digest": "432d64492951cc353961ebe973b9bf82f815e59e9dceacaec219b799ac3817e2",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
