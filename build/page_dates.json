@@ -569,6 +569,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/estate-redistribution-after-registration-2026.html": {
+    "digest": "397ba71bf3196694babc598d270b50d4c77b5cea692d15bb0fd5b899124023ed",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/eyeglasses-tax-credit-2026.html": {
     "digest": "f57931b3dba717758f38efb57e01a9674a5aa0f9bd21c9d59e3c8f0e624e3e08",
     "modified": "2026-11-29",
@@ -865,7 +870,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "29e9f1fde93863fff6c0e8a408b492d3fe942aed020595b809fc32fc4e2d39b0",
+    "digest": "85a76b973fdd7b1113806a37b35f6bcda9ed4aa6525a3a09a870a8c963cec209",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -2325,12 +2330,12 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "75253853558bb0d88d966bc914e92b43fa0f083458bb9ce0ed7483b2fbd02806",
+    "digest": "81c4075a9c805bad10caa083fabcda3b8e21fec3ad3b406ee68a104e559cfa9c",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "53485f420853bbd80661b3af5f83440d2b1932dc330e84fd3132befe231d3c42",
+    "digest": "206323c3e171caef8bd7a6f300e96391e195e66ea8b92dc4c72912e916594a72",
     "modified": "2026-12-29",
     "published": "2026-04-18"
   },
