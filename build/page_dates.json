@@ -714,6 +714,11 @@
     "modified": "2026-12-13",
     "published": "2026-12-13"
   },
+  "blog/guarantee-chat-message-written-form-2026.html": {
+    "digest": "81c822420c7aa69296902f80f832475aa4c63ac660d64786a7e30d122cc2cd9e",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/gym-membership-cancellation-days-used-2026.html": {
     "digest": "c078d6c538b54562725bf76802f8743859a9ccea216391ab50ea5749185d8b6a",
     "modified": "2026-12-20",
@@ -870,7 +875,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "ef4c4b46651d3e8ace322c790fdf62b93d73130b1b4a9317cb62db5234db03d3",
+    "digest": "426e84c22911bf3ea3c35cf0dd21f547f1b40ddd7ff1817cb5cfa5cc249bab04",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -2340,7 +2345,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "bbbda7c4cb31fee2193b3ff052e71b1d109f04373692d0b6964441630390970d",
+    "digest": "1c463fe70fa3b9627f5b0c07c2083387a51c5d76231ba14c3c5e774233e9b27b",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
