@@ -870,7 +870,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "114a07254e0d4098a93eb150ffb8c4c635593ab8de32a98e389cc83a787988ce",
+    "digest": "ef4c4b46651d3e8ace322c790fdf62b93d73130b1b4a9317cb62db5234db03d3",
     "modified": "2026-12-29",
     "published": "2026-05-05"
   },
@@ -1884,6 +1884,11 @@
     "modified": "2026-10-06",
     "published": "2026-10-06"
   },
+  "blog/sublease-rent-direct-landlord-obligation-2026.html": {
+    "digest": "2cf7e6ea041fa4b9226af0b2b6f24b04f636f48967261b7d45a4bbfff09ba800",
+    "modified": "2026-12-29",
+    "published": "2026-12-29"
+  },
   "blog/tax-exempt-meal-allowance-2026.html": {
     "digest": "8c30b8a989c5a743c4d648b7ca6639518b23b8ac5f195f62f9e42a2ade9abf0e",
     "modified": "2026-12-07",
@@ -2335,7 +2340,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "298009e8530cba3c1fa264e64541a2e2d41b665af701c7b361048cd91386a7a0",
+    "digest": "bbbda7c4cb31fee2193b3ff052e71b1d109f04373692d0b6964441630390970d",
     "modified": "2026-12-29",
     "published": "2026-04-02"
   },
