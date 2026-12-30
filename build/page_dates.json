@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "2211adad6dc7979e1d8788ee848d48ef76e9726d1f96bb2dae5aa0c2e8e7040a",
+    "digest": "8c8a508ba35332f57a11fbed953c99056ce949b623705c09e1db861f361f00ba",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -2139,6 +2139,11 @@
     "modified": "2026-12-14",
     "published": "2026-12-14"
   },
+  "blog/weekly-hours-supervised-wait-2026.html": {
+    "digest": "3b38f44e98eb4aa6d61129b0e0c789a35dc1e2fad94a1b99059651b7888950e9",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
+  },
   "blog/welfare-membership-notice-vs-application-2026.html": {
     "digest": "046f80b5d094ebb30734298b1dc33a2f538c9836f61fdf8e88e4c572091dfd3d",
     "modified": "2026-12-26",
@@ -2320,7 +2325,7 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "70ab86646b368d3b6dcf63ff8445b1910df530435ebf4e7971ab255ef9c89e97",
+    "digest": "16a65602f5130c70235e0d75a6ab38ec45736ce10d4621938979ab9efc945eef",
     "modified": "2026-12-30",
     "published": "2026-04-18"
   },
@@ -2380,7 +2385,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d337a744a8c9b7e4bab685de3b073e564540babb43319a59f9d051bbfd5156a7",
+    "digest": "7d6e5c69c49a218009254950ffb1233d3b3b5a28df8eff7979d54e13826ead05",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
