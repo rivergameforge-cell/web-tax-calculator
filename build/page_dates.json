@@ -689,6 +689,11 @@
     "modified": "2026-12-29",
     "published": "2026-12-27"
   },
+  "blog/gift-skip-generation-surcharge-base-2026.html": {
+    "digest": "613738cf842e9ef077c35fd926fad93f77945ca8cfc756a58e3f067496b09f7a",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
+  },
   "blog/gift-tax-installments-second-payment-2026.html": {
     "digest": "acd4e1ace67ebdbca52223ea63c4c38bb91ec85e219264e0a57d060a62d5aafa",
     "modified": "2026-12-22",
@@ -885,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "41803167ba4c1dc6faef4d7f45167744651f627ab2e2467d0d0b4405105301be",
+    "digest": "2211adad6dc7979e1d8788ee848d48ef76e9726d1f96bb2dae5aa0c2e8e7040a",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -2375,13 +2380,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "88405769abdbb75a167bb8e988359f50266ff8cc89175f5f1e4769ecd897318f",
+    "digest": "d337a744a8c9b7e4bab685de3b073e564540babb43319a59f9d051bbfd5156a7",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "206323c3e171caef8bd7a6f300e96391e195e66ea8b92dc4c72912e916594a72",
-    "modified": "2026-12-29",
+    "digest": "09aca98600903a6fe1ff9f9bfd0a68801b443835540fc9372dc405e27679f098",
+    "modified": "2026-12-30",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
