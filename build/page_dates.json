@@ -464,6 +464,11 @@
     "modified": "2026-12-19",
     "published": "2026-12-19"
   },
+  "blog/earned-income-deduction-dual-payroll-2026.html": {
+    "digest": "4ad7509527ba19dd0c1bc8530d687d5b03f15b9609a3a2a74eeb2ba1861b1936",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
+  },
   "blog/earned-income-tax-credit-2026-payment.html": {
     "digest": "a734917d8ad6501e805a12c8fff2af7ff77f9f6776400c570026b805fe15a5bd",
     "modified": "2026-10-22",
@@ -880,7 +885,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0e5e448f743a1aa2930aec13ff41ebed98aa99cf1a8c669d7200aed6b711f038",
+    "digest": "41803167ba4c1dc6faef4d7f45167744651f627ab2e2467d0d0b4405105301be",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -2370,7 +2375,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "f6b85123505fe419060bf35c928225b694347ad80e8be05d53a7dfacc4be7ffd",
+    "digest": "88405769abdbb75a167bb8e988359f50266ff8cc89175f5f1e4769ecd897318f",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
