@@ -880,7 +880,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "e9cb204e93280e5ba2a6f6492e37e05de3f19fe21b15704c9f746102a926cf89",
+    "digest": "e2dc6278ab6230425a82be38807413d7c01b6cc8f9f089300cc5e27faf848bfe",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -1724,6 +1724,11 @@
     "modified": "2026-11-10",
     "published": "2026-06-30"
   },
+  "blog/school-field-trip-student-limit-2026.html": {
+    "digest": "111ad5368d5431d4cb286eda4069ebedbc016d7b400db3533e04e1ac024f6cb2",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
+  },
   "blog/school-uniform-tax-credit-2026.html": {
     "digest": "19d022dbf1508522657a17d1cae68978315697f5c8f64278c61212b17119d1d8",
     "modified": "2026-12-01",
@@ -2360,7 +2365,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "fdb227b47098a426ada04ce13a6ce554ccf7a4212468b005af20cb1896f3d76b",
+    "digest": "56cf31e9a60e80e99aa0b39d13e546f3feaaac3da45b2106ddd6c065ac7e1838",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
