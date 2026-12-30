@@ -880,7 +880,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0827bbd9f52a2063dabe568cda12c85fd368180aa7f39a02c909a0bdca09db0f",
+    "digest": "0e5e448f743a1aa2930aec13ff41ebed98aa99cf1a8c669d7200aed6b711f038",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -1188,6 +1188,11 @@
     "digest": "e35e9a46436e29914f5d65d13a9a2b7ec5802f9f9145bc7c901295b62163bf58",
     "modified": "2026-12-05",
     "published": "2026-12-05"
+  },
+  "blog/minimum-wage-meal-cash-kind-2026.html": {
+    "digest": "ac547939692b1668fd4d17d6fb217d75a9525e2eaf0d10e9129810a0127ef5ed",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
   },
   "blog/minimum-wage-monthly-pay-2027.html": {
     "digest": "9d701c5995c574597c466ecd72d32cc7b82c90ab6aaa0847e4b14a17dfae4230",
@@ -2305,8 +2310,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "7a0318d8c539324ae585b522ceccecd8612f21f6699ab9239cd2cdb7746ac7a5",
-    "modified": "2026-12-29",
+    "digest": "70ab86646b368d3b6dcf63ff8445b1910df530435ebf4e7971ab255ef9c89e97",
+    "modified": "2026-12-30",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -2365,7 +2370,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "efece73d0f11b1f8390515dd374be250f49a0bcc47ccf0a3258106627bbb464c",
+    "digest": "f6b85123505fe419060bf35c928225b694347ad80e8be05d53a7dfacc4be7ffd",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
