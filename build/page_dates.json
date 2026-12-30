@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "8c8a508ba35332f57a11fbed953c99056ce949b623705c09e1db861f361f00ba",
+    "digest": "80decdd3968b01b04c9e1412570d3db86c76acb1b26453d3662141d6a71c7729",
     "modified": "2026-12-30",
     "published": "2026-05-05"
   },
@@ -1508,6 +1508,11 @@
     "digest": "0e5841d8f28403ce29a3b00bc0b9c657c90ab622558bd0755c41aa88cacde5c3",
     "modified": "2026-11-10",
     "published": "2026-05-19"
+  },
+  "blog/partial-repayment-expense-interest-principal-2026.html": {
+    "digest": "ebf92645cdf1309544ddf85e85d9d50633154100862794c73927a385a86062e1",
+    "modified": "2026-12-30",
+    "published": "2026-12-30"
   },
   "blog/passport-fee-adult-child-pages-2026.html": {
     "digest": "972e9958a25bd76318ad0007a22e33117b9a32b52541d4d294c967d8ffa52292",
@@ -2385,7 +2390,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7d6e5c69c49a218009254950ffb1233d3b3b5a28df8eff7979d54e13826ead05",
+    "digest": "5762e59936a4aa7dc46ce36d4364c22f8b42f25b825170c0139b39b7b9e6bfa5",
     "modified": "2026-12-30",
     "published": "2026-04-02"
   },
@@ -2400,8 +2405,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "c863803fe536fe35f02905853e58da73124b4ab552f61496ce4a883a404289e7",
-    "modified": "2026-12-29",
+    "digest": "dc6c8e029ad242fc5652dee62a36e494a845e9ba22190315d602a3879492c0c9",
+    "modified": "2026-12-30",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
