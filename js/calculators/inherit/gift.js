@@ -94,6 +94,10 @@ const CalcGift = (() => {
     };
   }
 
+  const TAX_LABEL = '예상 납부세액(세대생략 할증 제외)';
+  const GUIDE_LABEL = '손주 증여세 할증 계산 예시와 예외';
+  const GUIDE_URL = 'https://taxcalc.co.kr/blog/gift-skip-generation-surcharge-base-2026.html';
+
   function renderResult(result, container) {
     if (!result) {
       container.innerHTML = `
@@ -158,9 +162,10 @@ const CalcGift = (() => {
         <span class="br-label" style="color:var(--success)">자진신고 세액공제 (3%)</span>
         <span class="br-value" style="color:var(--success)">- ${UI.fmtWon(discountAmount)}</span>
       </div>` : ''}
-      <div class="breakdown-row total">
-        <span class="br-label">최종 납부세액</span>
-        <span class="br-value">${UI.fmtWon(finalTax)}</span>
+      <div class="breakdown-row total" style="flex-wrap:wrap;gap:6px 12px">
+        <span class="br-label" style="word-break:keep-all">${TAX_LABEL}</span>
+        <span class="br-value" style="margin-left:auto">${UI.fmtWon(finalTax)}</span>
+        <a href="${GUIDE_URL}" style="flex-basis:100%;color:var(--accent);text-decoration:underline">${GUIDE_LABEL}</a>
       </div>
     `;
   }
@@ -210,13 +215,17 @@ const CalcGift = (() => {
           { label: '혼인·출산 공제', value: UI.fmtWon(result.specialDeduction) },
           { label: '과세표준',     value: UI.fmtWon(result.taxBase) },
           { label: '증여세 산출세액', value: UI.fmtWon(result.giftTax) },
-          { label: '최종 납부세액', value: UI.fmtWon(result.finalTax) },
+          { label: TAX_LABEL, value: UI.fmtWon(result.finalTax) },
+          { label: GUIDE_LABEL, value: GUIDE_URL },
         ];
         await UI.copyText(UI.formatResultForCopy('증여세 계산', rows));
         UI.toast('복사되었습니다', 'success');
       });
     }
-    if (btnPrint) btnPrint.addEventListener('click', () => UI.printCalc());
+    if (btnPrint) btnPrint.addEventListener('click', () => {
+      renderResult(calculate(getParams()), resultContainer);
+      UI.printCalc();
+    });
     if (btnReset) {
       btnReset.addEventListener('click', () => {
         view.querySelector('#gift-year').selectedIndex = 0;
