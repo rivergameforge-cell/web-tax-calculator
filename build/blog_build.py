@@ -748,16 +748,28 @@ POSTS = [
         "category": "labor",
         "categoryLabel": "근로 세금",
         "date": "2026-10-14",
-        "readMin": 7,
+        "modified": "2026-12-30",
+        "readMin": 5,
+        "showThumbnail": True,
         "ctaHref": "https://taxcalc.co.kr/#income/daily-worker",
-        "ctaLabel": "일용직 소득세 지급 방식별 계산",
-        "ctaHeading": "일당과 지급 단위로 예상 징수액 비교",
-        "ctaDescription": "일당·근무일수와 매일 지급 또는 일괄 지급을 선택하세요. 같은 고용주·같은 일당의 추정치이며, 사회보험료와 일용근로자 분류는 실제 자료로 확인합니다.",
+        "ctaLabel": "일용직 소득세 계산기 열기",
+        "ctaHeading": "같은 일당으로 매일 지급과 일괄 지급을 비교해 보세요",
+        "ctaDescription": "비과세 급여를 뺀 일당과 근무일수를 입력한 뒤 지급 방식을 선택해 예상 소득세와 지방소득세를 확인하세요.",
         "related": [
-            ("/income/daily-worker.html", "일용직 소득세 계산기"),
-            ("/income/freelancer.html", "프리랜서 3.3% 계산기"),
-            ("/blog/mid-year-resignation-tax-settlement.html", "일반 근로소득의 퇴사 후 정산"),
+            [
+                "/blog/variable-pay-wage-statement-calculation-2026.html",
+                "일당에서 빠진 돈이 세금인지 보험료인지 구분하려면 임금명세서에서 공제 항목과 금액을 찾는 법을 살펴보세요."
+            ],
+            [
+                "/blog/employment-insurance-history-vs-daily-record-2026.html",
+                "일한 날짜를 대조할 때 고용보험 자격이력에 일용직 기록이 보이지 않으면 일용근로내역서 확인 방법을 알아보세요."
+            ]
         ],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "relatedImageAlt": {
+            "/blog/variable-pay-wage-statement-calculation-2026.html": "왼쪽에 ‘임금명세서’와 ‘입금액만?’이 두 줄로 적혀 있고 오른쪽에 급여 내역이 적힌 종이와 돋보기, 작은 시계가 있는 입체 그림",
+            "/blog/employment-insurance-history-vs-daily-record-2026.html": "왼쪽에 ‘일용직 기록’과 ‘왜 없지?’가 두 줄로 적혀 있고 오른쪽에 노란 안전모와 흰 서류, 돋보기가 놓인 그림"
+        },
         "customHtml": False,
     },
     {
