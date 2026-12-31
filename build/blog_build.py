@@ -844,15 +844,34 @@ POSTS = [
         "category": "labor",
         "categoryLabel": "근로 세금",
         "date": "2026-10-13",
-        "readMin": 9,
+        "modified": "2026-12-31",
+        "readMin": 5,
+        "showThumbnail": True,
+        "normalizeRelatedAmounts": True,
         "ctaHref": "https://taxcalc.co.kr/#income/employment",
-        "ctaLabel": "전세대출 공제 영향 간이 비교",
+        "ctaLabel": "근로소득세 연말정산 계산기 열기",
+        "ctaHeading": "전세대출과 청약 공제액을 넣어 예상 세금을 비교해 보세요",
+        "ctaDescription": "총급여와 이미 낸 세금을 같게 두고 주택자금 소득공제액을 3,600,000원에서 4,000,000원으로 바꿔 보세요. 두 결과의 차이가 이번 예시에서 100만 원을 더 갚았을 때의 예상 세금 차이입니다.",
         "related": [
-            ("/blog/housing-subscription-income-deduction.html", "청약저축 소득공제와 합산 한도"),
-            ("/blog/mortgage-interest-income-deduction.html", "주담대 이자 공제와의 차이"),
-            ("/blog/monthly-rent-tax-credit-8m-refund.html", "월세 세액공제 조건과 계산"),
-            ("/income/employment.html", "근로소득세 계산기"),
+            [
+                "/blog/housing-subscription-income-deduction.html",
+                "본인과 배우자가 각각 청약통장에 납입했다면 누가 공제를 받을 수 있는지 확인해 보세요."
+            ],
+            [
+                "/blog/mortgage-interest-income-deduction.html",
+                "전셋집을 나와 집을 샀다면 주택담보대출 이자에 적용되는 요건과 한도를 살펴보세요."
+            ],
+            [
+                "/blog/monthly-rent-tax-credit-8m-refund.html",
+                "보증금 외에 월세도 낸다면 월세 세액공제액과 실제 환급액이 어떻게 다른지 비교해 보세요."
+            ]
         ],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "relatedImageAlt": {
+            "/blog/housing-subscription-income-deduction.html": "주택청약 소득공제 문구 옆에 주택 모형과 40%를 표시한 그림",
+            "/blog/mortgage-interest-income-deduction.html": "주택담보대출 이자 소득공제 문구와 원금 및 이자를 구분한 상환 서류",
+            "/blog/monthly-rent-tax-credit-8m-refund.html": "월세 세액공제 계산 문구와 임대차계약서, 계산기 그림"
+        },
         "customHtml": False,
     },
     {
