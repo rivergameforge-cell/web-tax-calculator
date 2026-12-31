@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "aa15b6689a7a3bed01a56cf0f817a591c5519e32a2c951382d4bbc99b42d1d22",
+    "digest": "789c9fc4ace987bcb9b3d16ae69c91a3cc17001bcf0a78be4294927713b83a11",
     "modified": "2026-12-31",
     "published": "2026-05-05"
   },
@@ -1699,6 +1699,11 @@
     "modified": "2026-12-28",
     "published": "2026-12-09"
   },
+  "blog/repeat-gift-prior-tax-credit-2026.html": {
+    "digest": "2918b7bbf724e9a927537385365792a3de2fcd02da7ff13351466217ab32a919",
+    "modified": "2026-12-31",
+    "published": "2026-12-31"
+  },
   "blog/resident-tax-august-guide.html": {
     "digest": "464412066fba56bd0677affc0f8f001a9efb08afc91b99b9c44769cbcb3f4002",
     "modified": "2026-10-22",
@@ -2395,13 +2400,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "83f3a561d182f68d632da0ef1d84a4814911c93fc2d0d1f3632381ccaf2f9f41",
+    "digest": "8f40e86e9503042d05e8afd7f5b09e49882d9d2e56c611c436dbb8a69cb0034d",
     "modified": "2026-12-31",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "d8ab9cd211be8906c0bf6c70d9411fd757dfe159a9f1c182112132dd682d7685",
-    "modified": "2026-12-30",
+    "digest": "f741a7200cbce4260817dcafd77c47c5616baa041ee649655092e42b7f78466e",
+    "modified": "2026-12-31",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {

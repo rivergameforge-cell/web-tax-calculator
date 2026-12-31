@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>증여세 신고, 부모님께 두 번 받은 돈과 납부세액공제 계산</title>
+      <link>https://taxcalc.co.kr/blog/repeat-gift-prior-tax-credit-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/repeat-gift-prior-tax-credit-2026.html</guid>
+      <description>증여세 신고 때 아버지와 어머니에게 받은 현금 1억 원씩을 합산하는 사례로, 먼저 낸 세금 485만 원과 납부세액공제액 500만 원이 다른 이유를 계산합니다.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>연말정산 보험료 계산, 건강보험료는 보장성보험 연 100만 원 한도와 별개입니다</title>
       <link>https://taxcalc.co.kr/blog/payroll-premium-separate-deductions-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/payroll-premium-separate-deductions-2026.html</guid>
@@ -347,13 +354,6 @@
       <link>https://taxcalc.co.kr/blog/property-tax-installment-amount-limit-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/property-tax-installment-amount-limit-2026.html</guid>
       <description>이번 납기에 낼 재산세를 기준으로 분납 한도를 계산하고 신청 기한과 수정 고지서 읽는 법을 살펴봅니다.</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>이혼한 해 연말정산, 배우자 기본공제는 12월 31일이 기준입니다</title>
-      <link>https://taxcalc.co.kr/blog/year-end-divorce-spouse-basic-deduction-2026.html</link>
-      <guid isPermaLink="true">https://taxcalc.co.kr/blog/year-end-divorce-spouse-basic-deduction-2026.html</guid>
-      <description>연말까지 이혼이 성립했다면 11개월간 부부였어도 전 배우자 기본공제를 받을 수 없습니다.</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
