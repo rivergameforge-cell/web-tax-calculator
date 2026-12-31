@@ -7,6 +7,13 @@
     <language>ko</language>
     <atom:link href="https://taxcalc.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>상속세, 같은 재산을 10년 안에 다시 상속받으면 얼마나 공제될까?</title>
+      <link>https://taxcalc.co.kr/blog/short-term-reinheritance-previous-tax-2026.html</link>
+      <guid isPermaLink="true">https://taxcalc.co.kr/blog/short-term-reinheritance-previous-tax-2026.html</guid>
+      <description>아버지가 물려받은 집을 2년 4개월 뒤 다시 상속받은 사례로 단기재상속 세액공제 계산법을 설명합니다. 공제율 80%로 계산한 6,720만 원이 한도 적용 후 5,000만 원이 되는 과정을 확인하세요.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>증여세 신고, 부모님께 두 번 받은 돈과 납부세액공제 계산</title>
       <link>https://taxcalc.co.kr/blog/repeat-gift-prior-tax-credit-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/repeat-gift-prior-tax-credit-2026.html</guid>
@@ -347,13 +354,6 @@
       <link>https://taxcalc.co.kr/blog/separate-households-parent-deduction-2026.html</link>
       <guid isPermaLink="true">https://taxcalc.co.kr/blog/separate-households-parent-deduction-2026.html</guid>
       <description>주거 형편으로 따로 사는 부모님의 기본공제 요건과 형제자매 중복 신청 여부를 확인하세요.</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>재산세 분납, 400만 원이면 최대 150만 원을 나중에 내는 이유</title>
-      <link>https://taxcalc.co.kr/blog/property-tax-installment-amount-limit-2026.html</link>
-      <guid isPermaLink="true">https://taxcalc.co.kr/blog/property-tax-installment-amount-limit-2026.html</guid>
-      <description>이번 납기에 낼 재산세를 기준으로 분납 한도를 계산하고 신청 기한과 수정 고지서 읽는 법을 살펴봅니다.</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
