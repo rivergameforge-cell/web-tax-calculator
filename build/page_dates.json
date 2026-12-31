@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "9148843a1a50dafeb66a768475523fe4f59d9ce7e5a2f9e0dcfcbad876754baf",
+    "digest": "fc4a200320cd85b51fe6fb4087b6803133218a829cea8a3896e2c007a411cc93",
     "modified": "2026-12-31",
     "published": "2026-05-05"
   },
@@ -1729,6 +1729,11 @@
     "modified": "2026-12-28",
     "published": "2026-12-18"
   },
+  "blog/retirement-pension-collateral-housing-2026.html": {
+    "digest": "4295de1e1eec63f6f451ba80953049c850497fcbbe9d9bb31a86e82dad375d36",
+    "modified": "2026-12-31",
+    "published": "2026-12-31"
+  },
   "blog/retirement-pension-default-option-maturity-notice-2026.html": {
     "digest": "144bb335c092358ddc3b56e7c5a1b9d47bd660326e36d919729fe134d6c46a6f",
     "modified": "2026-12-23",
@@ -2405,7 +2410,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "82fb936d0de4430ddabd4cc4b8f291ef465cb7dda52731cb9740802aeb8d2cba",
+    "digest": "b4a4e7994fe11d4701e4a63a31d4aeda77f74154c363f8a3b1678c4d4618057f",
     "modified": "2026-12-31",
     "published": "2026-04-02"
   },
@@ -2420,8 +2425,8 @@
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
-    "digest": "dc6c8e029ad242fc5652dee62a36e494a845e9ba22190315d602a3879492c0c9",
-    "modified": "2026-12-30",
+    "digest": "47f3743ae8af6548e74938e76ae19ea8aa32c4707e4f0a96cff4252a5d372ece",
+    "modified": "2026-12-31",
     "published": "2026-04-18"
   },
   "loan/dsr.html": {
