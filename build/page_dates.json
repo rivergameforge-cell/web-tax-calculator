@@ -255,8 +255,8 @@
     "published": "2026-12-20"
   },
   "blog/credit-card-deduction-25-percent.html": {
-    "digest": "9daae2ceb0b595dcffafad55cc7cbce14624b34aa565bb664b32da9a8d680f9c",
-    "modified": "2026-12-29",
+    "digest": "743f431e42c53f1e8f8746e4cd644ad256e0d0e3897286e112f826e1d16e3504",
+    "modified": "2026-12-31",
     "published": "2026-07-19"
   },
   "blog/credit-card-installment-payment-dispute-2026.html": {
@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "789c9fc4ace987bcb9b3d16ae69c91a3cc17001bcf0a78be4294927713b83a11",
+    "digest": "e8859bd781a08f447fc7d8dde82a06a4a96f1f66330189ecfb51e43d095ae4ed",
     "modified": "2026-12-31",
     "published": "2026-05-05"
   },
@@ -2330,8 +2330,8 @@
     "published": "2026-04-18"
   },
   "income/employment.html": {
-    "digest": "b496e14268d3efb007abc0fbb2b1d44b693bc5b527fedd89d88da4f249db8fdd",
-    "modified": "2026-12-13",
+    "digest": "d7816995ea5d25d6c8a36b7c624bb06cb376bd58d888918d5ae8ec3e7a187df3",
+    "modified": "2026-12-31",
     "published": "2026-04-18"
   },
   "income/freelancer.html": {
@@ -2400,7 +2400,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "8f40e86e9503042d05e8afd7f5b09e49882d9d2e56c611c436dbb8a69cb0034d",
+    "digest": "ca039138dc23a40e9db63ad45f6db757062e4c081c14592c9778bd3beec81f6b",
     "modified": "2026-12-31",
     "published": "2026-04-02"
   },

@@ -29,7 +29,8 @@ RELATED_POSTS_PATH = ROOT / "build" / "blog_related_posts.json"
 GENERATED_RELATED = re.compile(
     r'^    <div class="related-articles related-posts">\n'
     r'      <h2>함께 읽으면 좋은 글</h2>\n'
-    r'(?:      <a href="/blog/[a-z0-9-]+\.html">[^<]+</a>\n'
+    r'(?:      <a class="related-card" href="/blog/[a-z0-9-]+\.html">[^\n]+</a>\n|'
+    r'      <a href="/blog/[a-z0-9-]+\.html">[^<]+</a>\n'
     r'      <p>[^<]+</p>\n){1,3}    </div>\n', re.MULTILINE
 )
 
@@ -68,7 +69,9 @@ def add_related_posts(html: str, slug: str) -> str:
     if re.search(r'<h2\b[^>]*>\s*함께 읽으면 좋은 글\s*</h2>', html):
         return html
     related = json.loads(RELATED_POSTS_PATH.read_text(encoding="utf-8"))
-    targets = related["links"].get(slug, [])
+    meta = next((post for post in POSTS if post["slug"] == slug), {})
+    cards = meta.get("generatedCards", [])
+    targets = [Path(href).stem for href, _ in cards] if cards else related["links"].get(slug, [])
     if not targets:
         return html
     if not 1 <= len(targets) <= 3 or len(set(targets)) != len(targets):
@@ -79,6 +82,11 @@ def add_related_posts(html: str, slug: str) -> str:
             raise ValueError(f"관련 글 경로 오류: {slug} -> {target}")
         if not (OUT_DIR / f"{target}.html").is_file():
             raise ValueError(f"관련 글 HTML 누락: {target}")
+        if cards:
+            href, reason = cards[len(entries)]
+            alt = meta.get("relatedImageAlt", {}).get(href, "")
+            entries.append("      " + render_related_link(href, reason, alt))
+            continue
         label, reason = related["posts"][target]
         entries.append(
             f'      <a href="/blog/{target}.html">{html_escape(label)}</a>\n'
@@ -521,15 +529,33 @@ POSTS = [
         "category": "labor",
         "categoryLabel": "근로 세금",
         "date": "2026-07-19",
-        "readMin": 6,
-        "ctaHref": "/income/comprehensive.html",
-        "ctaLabel": "종합소득세 계산기",
+        "modified": "2026-12-31",
+        "readMin": 5,
+        "showThumbnail": True,
+        "ctaHref": "https://taxcalc.co.kr/#income/employment",
+        "ctaLabel": "근로소득세 연말정산 계산기 열기",
+        "ctaHeading": "총급여 4,800만 원을 넣어 연말정산 결과를 가늠해 보세요",
+        "ctaDescription": "총급여와 이미 낸 세금을 본인 자료에 맞춰 입력해 보세요. 계산기는 카드별 사용액을 나눠 공제액을 자동 계산하지 않으므로 카드 공제액은 위 표와 회사 정산 자료에서 따로 확인하세요.",
         "related": [
-            ("/income/comprehensive.html", "종합소득세 계산기"),
             ("/income/salary.html", "연봉 실수령액 계산기"),
             ("/income/rent-credit.html", "월세 세액공제 계산기"),
-            ("/income/pension-saving.html", "연금저축 세액공제 계산기"),
         ],
+        "generatedCards": [
+            [
+                "/blog/card-deduction-sibling-basic-dependent-2026.html",
+                "기본공제를 받는 동생의 카드값까지 더했다면 가족 중 누구의 지출을 합산할 수 있는지 확인해 보세요."
+            ],
+            [
+                "/blog/monthly-rent-cash-receipt-deduction-2026.html",
+                "월세 현금영수증을 받았다면 카드 사용액과 월세 세액공제 여부에 따라 공제 효과가 어떻게 달라지는지 계산해 보세요."
+            ],
+            ["/blog/gym-pt-culture-tax-deduction.html", "시설 이용권과 PT를 함께 결제했을 때 인정되는 금액을 비교합니다."],
+        ],
+        "relatedImageAlt": {
+            "/blog/gym-pt-culture-tax-deduction.html": "헬스장 공제 문구와 케틀벨, 영수증이 놓인 그림",
+            "/blog/card-deduction-sibling-basic-dependent-2026.html": "‘동생 카드도 공제?’ 문구와 신용카드 두 장을 담은 그림",
+            "/blog/monthly-rent-cash-receipt-deduction-2026.html": "월세 현금영수증 공제액 계산 문구와 아파트, 영수증, 계산기"
+        },
         "customHtml": False,
     },
     {
