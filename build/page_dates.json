@@ -890,7 +890,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "313be340615bfa37b5458d75c95ba5343a90d362acc307ed902bbce10c04446b",
+    "digest": "aa15b6689a7a3bed01a56cf0f817a591c5519e32a2c951382d4bbc99b42d1d22",
     "modified": "2026-12-31",
     "published": "2026-05-05"
   },
@@ -1550,9 +1550,9 @@
     "published": "2026-10-24"
   },
   "blog/pension-saving-irp-credit.html": {
-    "digest": "79291fc0050b8aaca3a8f15fe1328ec1732cbf0c19cbf4b887ebd70d5698ec90",
-    "modified": "2026-11-16",
-    "published": "2026-05-31"
+    "digest": "92d3f17e0e1a2cca7103ff34e7be2cfc111fd2420a98ad58689c465a7e488263",
+    "modified": "2026-12-31",
+    "published": "2026-05-22"
   },
   "blog/pension-savings-withdrawal-tax.html": {
     "digest": "9351b283574893cfb8d46fe8d12ea0e96ad6e34d632ef6df43ef1449dfcf3928",
@@ -2365,8 +2365,8 @@
     "published": "2026-04-18"
   },
   "income/pension-saving.html": {
-    "digest": "c7d47f04b61016b569c4b2288353b1d3718f95c14af8510e941394c67015e8fe",
-    "modified": "2026-12-13",
+    "digest": "1c6e77cedec6b7e99d758a507801fe02eec8cb779560e575bda629824c6dede2",
+    "modified": "2026-12-31",
     "published": "2026-04-18"
   },
   "income/rent-credit.html": {

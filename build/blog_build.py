@@ -189,9 +189,30 @@ POSTS = [
         "slug": "pension-saving-irp-credit",
         "category": "finance",
         "categoryLabel": "금융 세금",
-        "date": "2026-05-31",
-        "readMin": 4,
-        "customHtml": True,
+        "date": "2026-05-22",
+        "modified": "2026-12-31",
+        "readMin": 5,
+        "showThumbnail": True,
+        "ctaHref": "https://taxcalc.co.kr/#income/pension-saving",
+        "ctaLabel": "연금저축·IRP 공제 계산기 열기",
+        "ctaHeading": "300만 원을 어느 계좌에 넣을지 비교해 보세요",
+        "ctaDescription": "2026년을 선택하고 총급여와 연금저축·IRP 납입액을 각각 입력하세요. 계산 결과는 예상 세액공제액이며 실제 환급액은 별도로 확인해야 합니다.",
+        "related": [
+            [
+                "/blog/pension-loss-tax-credit.html",
+                "연금계좌에서 손실이 났다면 납입액과 평가잔액 중 어떤 금액으로 세액공제를 계산하는지 확인해 보세요."
+            ],
+            [
+                "/blog/isa-maturity-pension-extra-limit-2026.html",
+                "ISA 만기금을 연금계좌로 옮겼다면 전환금액에 따라 공제 한도가 얼마나 늘어나는지 계산해 보세요."
+            ]
+        ],
+        "relatedHeading": "함께 읽으면 좋은 글",
+        "relatedImageAlt": {
+            "/blog/pension-loss-tax-credit.html": "연금저축·IRP 손실 시 세액공제 계산, 납입액과 평가잔액 기준",
+            "/blog/isa-maturity-pension-extra-limit-2026.html": "남색 바탕에 ISA 통장에서 돼지저금통으로 금화가 옮겨가고 ‘ISA 전환 한도 +200만 원’이라고 적힌 그림"
+        },
+        "customHtml": False,
     },
     {
         "file": "사회초년생_IRP_이유_블로그_포스팅",
