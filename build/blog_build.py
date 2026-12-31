@@ -1043,17 +1043,34 @@ POSTS = [
         "category": "labor",
         "categoryLabel": "근로 세금",
         "date": "2026-10-24",
-        "readMin": 8,
+        "modified": "2026-12-31",
+        "readMin": 5,
+        "showThumbnail": True,
+        "normalizeRelatedAmounts": True,
         "ctaHref": "https://taxcalc.co.kr/#income/pension-saving",
-        "ctaLabel": "적격 납입액으로 연금 공제 계산",
-        "ctaHeading": "평가잔액 대신 올해 납입액을 입력하세요",
-        "ctaDescription": "근로소득만 있는 경우의 일반 한도와 비율로 계산합니다. 실제 적용 세액과 최종 환급액, 인출·해지 세금, ISA 만기 전환 등 특별한 추가 한도는 반영하지 않으므로 금융회사·회사 정산 자료를 함께 확인하세요.",
+        "ctaLabel": "연금저축·IRP 세액공제 계산하기",
+        "ctaHeading": "100만 원을 더 넣으면 공제액이 얼마나 늘까요?",
+        "ctaDescription": "총급여와 올해 본인 납입액을 입력하고 연금저축과 IRP에 각각 100만 원을 더 넣을 때의 예상액을 비교해 보세요. 지방소득세 포함 여부에 따라 본문의 국세 계산액과 차이가 납니다.",
         "related": [
-            ["/blog/isa-maturity-renewal-rejoin.html", "ISA 만기와 손실 계좌의 해지·연장 확인"],
-            ["/blog/mid-year-resignation-tax-settlement.html", "중도퇴사 연말정산 — 결정세액과 추가 환급 구분"],
-            ["/blog/pension-savings-withdrawal-tax.html", "계좌를 해지할 때는 공제받은 납입액과 공제받지 않은 원금의 과세 차이를 확인하세요."]
+            [
+                "/blog/pension-saving-irp-credit.html",
+                "연금저축과 IRP에 나누어 납입했다면 두 계좌의 공제 한도와 소득 구간별 예상액을 비교해 보세요."
+            ],
+            [
+                "/blog/pension-savings-withdrawal-tax.html",
+                "손실이 난 계좌를 해지할 계획이라면 공제받은 원금과 미공제 납입액에 따라 세금이 어떻게 달라지는지 확인하세요."
+            ],
+            [
+                "/blog/isa-maturity-pension-extra-limit-2026.html",
+                "ISA 만기금을 연금계좌로 옮겼다면 일반 납입 한도에 얼마가 추가되는지 계산해 보세요."
+            ]
         ],
         "relatedHeading": "함께 읽으면 좋은 글",
+        "relatedImageAlt": {
+            "/blog/pension-saving-irp-credit.html": "‘연금저축 600만 원’과 ‘IRP 합산 900만 원’ 문구 옆에 연금저축과 IRP로 표시한 저금통 두 개와 금화가 놓인 입체 그림",
+            "/blog/pension-savings-withdrawal-tax.html": "연금저축 해지 세금 계산: 공제받은 원금과 미공제 납입액의 차이",
+            "/blog/isa-maturity-pension-extra-limit-2026.html": "남색 바탕에 ISA 통장에서 돼지저금통으로 금화가 옮겨가고 ‘ISA 전환 한도 +200만 원’이라고 적힌 그림"
+        },
         "customHtml": False
     },
     {
