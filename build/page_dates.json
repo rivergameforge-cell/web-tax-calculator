@@ -704,6 +704,11 @@
     "modified": "2026-12-29",
     "published": "2026-12-29"
   },
+  "blog/gift-tax-paid-by-parent-2026.html": {
+    "digest": "8834ab6dfb6748e0492b4d6174c54cad9051bb4a3139b699a9f2bdf7d69a7708",
+    "modified": "2026-12-31",
+    "published": "2026-12-31"
+  },
   "blog/gift-vs-inheritance-tax.html": {
     "digest": "e1e8ff9db29f9cb91157128b28ac833f2b7ffe68d8d3283b64a8fad673cb9911",
     "modified": "2026-10-22",
@@ -890,7 +895,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "970f1d15a15e8005e2648beded0cc9321e7bb3fd77855245eceb274397ad6fa2",
+    "digest": "8f8f964b0aa38d0fb583ab71bfa1a24cfe146d4fc570008ef9186aa869eca493",
     "modified": "2026-12-31",
     "published": "2026-05-05"
   },
@@ -2410,12 +2415,12 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "b4a4e7994fe11d4701e4a63a31d4aeda77f74154c363f8a3b1678c4d4618057f",
+    "digest": "ec858b715ecade10711430aeddaed88a575bead8a5e5b67f41e001404b56d8bb",
     "modified": "2026-12-31",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "0a20025c2648bc936d375ea68659b338febd8f870548658b4e5020d565ea7896",
+    "digest": "f0eb2925adb142496ecfc706f1ff05c2e2a6709ae0a50f860dd074f834ab68af",
     "modified": "2026-12-31",
     "published": "2026-04-18"
   },
