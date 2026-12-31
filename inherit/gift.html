@@ -57,7 +57,7 @@
       "name": "증여 후 얼마 지나면 합산되지 않나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "\u003cp>같은 수증자에 대한 증여는 \u003cstrong>10년간 누적 합산\u003c/strong>됩니다. 10년을 초과한 증여는 별도 건으로 계산되며 공제한도가 다시 적용됩니다. 상속 시에도 10년 내 증여는 상속재산에 합산됩니다.\u003c/p>"
+        "text": "\u003cp>일반 증여는 이번 증여일 전 10년 이내 동일인(직계존속은 그 배우자 포함)에게 받은 합산 대상 증여재산가액의 합계가 \u003cstrong>1천만 원 이상\u003c/strong>일 때 해당 금액을 합산합니다. 10년이 지났거나 이전 증여액의 합계가 1천만 원 미만이면 이 기준에 따라 합산하지 않습니다. 단, 이미 사용한 증여재산공제와 상속세 사전증여 합산 여부는 각각 별도 기준을 확인해야 합니다.\u003c/p>"
       }
     },
     {
@@ -213,11 +213,12 @@
                     <div class="form-hint">수증자 기준 누적 한도는 2026년 5억 원, 2027년부터 10억 원입니다. 아래 기증여액에는 불산입분을 제외하세요.</div>
                   </div>
                   <div class="form-group">
-                    <label class="form-label" for="gift-prior">10년 내 동일인 기증여액 <span style="font-weight:400;color:var(--text-muted)">(동일인으로부터 10년 내 증여 합산)</span></label>
+                    <label class="form-label" for="gift-prior">10년 내 동일인 기증여액 <span style="font-weight:400;color:var(--text-muted)">(합산 대상만 입력)</span></label>
                     <div class="num-input-wrap">
-                      <input type="text" id="gift-prior" class="input" placeholder="0" inputmode="numeric" data-korean>
+                      <input type="text" id="gift-prior" class="input" placeholder="0" inputmode="numeric" data-korean aria-describedby="gift-prior-hint">
                       <span class="num-input-unit">원</span>
                     </div>
+                    <div class="form-hint" id="gift-prior-hint">일반 증여는 이번 증여일 전 10년 내 동일인(직계존속은 그 배우자 포함)에게 받은 이전 증여재산가액 합계가 <strong>1천만 원 이상</strong>일 때 합산 대상 금액을 입력하세요. 1천만 원 미만이면 비워 두세요. 이 계산기는 입력액을 전부 합산합니다.<br>합산하지 않는 증여에 이미 사용한 증여재산공제는 자동 반영되지 않으므로 별도 확인이 필요합니다.<br><a href="/blog/repeat-gift-prior-tax-credit-2026.html" style="color:var(--accent);text-decoration:underline">기증여액 합산·납부세액공제 계산 예시</a></div>
                   </div>
 
                   <!-- 자진신고 세액공제 -->
@@ -288,7 +289,7 @@
 <p>2027년부터 적격 장애인 신탁에 대한 증여세 과세가액 불산입 한도가 5억 원에서 10억 원으로 늘어납니다. 수증자가 기존에 적용받은 금액을 빼고 남은 한도를 사용합니다. 단순 현금 증여나 일반 신탁에는 적용하지 않습니다.</p>
 
 <h2>증여세란?</h2>
-<p>증여세는 <strong>살아 있는 사람이 타인에게 무상으로 재산을 이전</strong>할 때 받은 사람(수증자)이 내는 국세입니다. 증여일이 속한 달의 말일로부터 <strong>3개월 이내 신고·납부</strong>해야 하며, 동일 수증자에게 10년간 누적된 증여재산이 합산되어 과세됩니다. 상속세와 세율 체계는 같지만 공제 체계가 달라 사전증여·분할증여 전략이 중요합니다.</p>
+<p>증여세는 <strong>살아 있는 사람이 타인에게 무상으로 재산을 이전</strong>할 때 받은 사람(수증자)이 내는 국세입니다. 증여일이 속한 달의 말일로부터 <strong>3개월 이내 신고·납부</strong>해야 하며, 이번 증여일 전 10년 내 동일인에게 받은 일반 증여재산가액의 합계가 1천만 원 이상이면 해당 금액을 합산하여 과세합니다. 상속세와 세율 체계는 같지만 공제 체계가 달라 사전증여·분할증여 전략이 중요합니다.</p>
 
 <h2>2026년 증여재산 공제 한도 (10년 누적)</h2>
 <table>
@@ -327,7 +328,7 @@
 </details>
 <details open>
   <summary>증여 후 얼마 지나면 합산되지 않나요?</summary>
-  <p>같은 수증자에 대한 증여는 <strong>10년간 누적 합산</strong>됩니다. 10년을 초과한 증여는 별도 건으로 계산되며 공제한도가 다시 적용됩니다. 상속 시에도 10년 내 증여는 상속재산에 합산됩니다.</p>
+  <p>일반 증여는 이번 증여일 전 10년 이내 동일인(직계존속은 그 배우자 포함)에게 받은 합산 대상 증여재산가액의 합계가 <strong>1천만 원 이상</strong>일 때 해당 금액을 합산합니다. 10년이 지났거나 이전 증여액의 합계가 1천만 원 미만이면 이 기준에 따라 합산하지 않습니다. 단, 이미 사용한 증여재산공제와 상속세 사전증여 합산 여부는 각각 별도 기준을 확인해야 합니다.</p>
 </details>
 <details open>
   <summary>부부간 증여는 언제 활용하나요?</summary>
