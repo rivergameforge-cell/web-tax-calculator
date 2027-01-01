@@ -1,0 +1,79 @@
+<section id="financial-deduction" aria-labelledby="financial-heading" hidden style="margin:24px 0;padding:18px;border:1px solid #b6cfe9;border-radius:16px;background:#f0f7ff;color:#152f4e;scroll-margin-top:96px">
+  <strong id="financial-heading" style="font-size:1.12em">금융재산 상속공제 계산기</strong>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0">
+    <label style="flex:1 1 190px;min-width:0">공제 대상 금융재산(원)
+      <input type="text" inputmode="numeric" autocomplete="off" value="100,000,000" style="display:block;box-sizing:border-box;width:100%;margin-top:4px;padding:10px;border:1px solid #647b92;border-radius:7px;background:white;color:#122e4a;font-size:17px">
+    </label>
+    <label style="flex:1 1 190px;min-width:0">입증한 금융채무(원)
+      <input type="text" inputmode="numeric" autocomplete="off" value="40,000,000" style="display:block;box-sizing:border-box;width:100%;margin-top:4px;padding:10px;border:1px solid #647b92;border-radius:7px;background:white;color:#122e4a;font-size:17px">
+    </label>
+  </div>
+  <div role="group" aria-label="금융채무 예시" style="display:flex;flex-wrap:wrap;gap:6px">
+    <button type="button" data-loan="0" style="background:white;color:#1b528a;padding:9px 12px;border-radius:20px;border:1px solid #87aacf;cursor:pointer;font:inherit;font-size:14px">대출 없음</button>
+    <button type="button" data-loan="40000000" style="background:white;color:#1b528a;padding:9px 12px;border-radius:20px;border:1px solid #87aacf;cursor:pointer;font:inherit;font-size:14px">4천만 원</button>
+    <button type="button" data-loan="85000000" style="background:white;color:#1b528a;padding:9px 12px;border-radius:20px;border:1px solid #87aacf;cursor:pointer;font:inherit;font-size:14px">8,500만 원</button>
+  </div>
+  <div aria-live="polite" aria-atomic="true" style="margin-top:16px;border-top:1px solid #bfdbfe;padding-top:12px;overflow-wrap:anywhere">
+    <div data-error hidden style="color:#9f1239">두 금액 모두 0 이상의 정수로 15자리까지 입력해 주세요. 대출이 없으면 0을 입력하세요.</div>
+    <div data-summary>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 8px">순금융재산<span data-net></span></div>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;color:#155393;font-weight:700">금융재산 상속공제액<span data-amount></span></div>
+      <div data-rule style="font-size:0.93em;margin-top:10px"></div>
+    </div>
+  </div>
+  <div style="margin-top:10px;font-size:0.9em;color:#415b73">거주자인 피상속인을 기준으로 상속세 과세가액에서 공제할 금액을 계산합니다. 원 미만은 표시하지 않으며 상속공제 종합한도는 별도로 적용합니다.</div>
+</section>
+<script data-financial-tool>
+(() => {
+  const box = document.getElementById('financial-deduction');
+  const inputs = Array.from(box.querySelectorAll('input'));
+  const won = n => n.toLocaleString('ko-KR') + '원';
+  function readAmount(text) {
+    const value = text.trim();
+    if (!/^(?:\d{1,15}|\d{1,3}(?:,\d{3}){1,4})$/.test(value)) return NaN;
+    return Number(value.replaceAll(',', ''));
+  }
+  function calculate(assets, debt) {
+    const net = Math.max(0, assets - debt);
+    const fifth = Math.floor(net / 5);
+    const amount = Math.min(net, Math.max(20000000, fifth), 200000000);
+    return { net, amount, fifth };
+  }
+  function update() {
+    const values = inputs.map(input => readAmount(input.value));
+    const valid = values.every(Number.isFinite);
+    inputs.forEach((input, i) => input.setAttribute('aria-invalid', String(!Number.isFinite(values[i]))));
+    box.querySelector('[data-error]').hidden = valid;
+    box.querySelector('[data-summary]').hidden = !valid;
+    if (!valid) return;
+    const { net, amount, fifth } = calculate(...values);
+    box.querySelector('[data-net]').textContent = won(net);
+    box.querySelector('[data-amount]').textContent = won(amount);
+    box.querySelector('[data-rule]').textContent =
+      net === 0 ? '금융채무를 빼고 남은 금융재산이 없어 공제액은 0원입니다.' :
+      net <= 20000000 ? '순금융재산이 2천만 원 이하라 전액을 공제합니다.' :
+      net <= 100000000 ? '순금융재산의 20%인 ' + won(fifth) + '과 2천만 원 중 큰 금액을 적용합니다.' :
+      net <= 1000000000 ? '순금융재산의 20%를 공제합니다.' :
+      '순금융재산의 20%가 한도를 넘어 2억 원까지 공제합니다.';
+  }
+  inputs.forEach(input => {
+    input.addEventListener('focus', () => {
+      const value = readAmount(input.value);
+      if (Number.isFinite(value)) input.value = String(value);
+    });
+    input.addEventListener('input', update);
+    input.addEventListener('blur', () => {
+      const value = readAmount(input.value);
+      if (Number.isFinite(value)) input.value = value.toLocaleString('ko-KR');
+    });
+  });
+  box.querySelectorAll('[data-loan]').forEach(button => {
+    button.addEventListener('click', () => {
+      inputs[1].value = Number(button.dataset.loan).toLocaleString('ko-KR');
+      update();
+    });
+  });
+  update();
+  box.hidden = false;
+})();
+</script>

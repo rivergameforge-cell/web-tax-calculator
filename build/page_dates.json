@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "0b7c67e4e079f979d4bb3175f1c7a0608d4a025d180cbd55822f4e16575e12f2",
+    "digest": "e8df2b10e0f05294886938dcb481db8cdbee1d0e97d936b4b27c4c567cb364d0",
     "modified": "2027-01-01",
     "published": "2026-05-05"
   },
@@ -923,6 +923,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-net-financial-assets-debt-2027.html": {
+    "digest": "e3a8cfabf045b6605936469caa1967412e66f64ad0e7454f140aad1673652dab",
+    "modified": "2027-01-01",
+    "published": "2027-01-01"
   },
   "blog/inheritance-order-predeceased-child-2026.html": {
     "digest": "f62796ac44a568632cf5bfebb5b0d2cbdf642729169eb1ec82be1c72ea0ef6e3",
@@ -2435,7 +2440,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "7bbb6d1ce67c6e970f219dca286f2d43bce94d6952b7f5bec1137858d866997a",
+    "digest": "2b49803f03f6862ef8e94f8adaa6a545c02f36c637942b13817ad0fdc40b3e51",
     "modified": "2027-01-01",
     "published": "2026-04-02"
   },
