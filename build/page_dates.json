@@ -900,8 +900,8 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "4d02c9e665496a8d58855a45a420edcd197823d1a02c414a45996597ed6e07f4",
-    "modified": "2027-01-01",
+    "digest": "6d7305ba5f688903e54029e157b6451299a446a5e4f33a8b4fc89607a13b1194",
+    "modified": "2027-01-02",
     "published": "2026-05-05"
   },
   "blog/individual-workout-overdue-ninety-days-2026.html": {
@@ -2024,6 +2024,11 @@
     "modified": "2027-01-01",
     "published": "2026-12-16"
   },
+  "blog/unemployment-benefit-age-fifty-at-separation-2027.html": {
+    "digest": "4c9400190970c84a08237ebbf9e40c274774a883da91564963f92e97270897cd",
+    "modified": "2027-01-02",
+    "published": "2027-01-02"
+  },
   "blog/unemployment-benefit-birth-extension-2027.html": {
     "digest": "6f1239fb6a217abaa46fbf199ebc6994c371db470432fd69d545b9f7f677db8a",
     "modified": "2027-01-01",
@@ -2430,8 +2435,8 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "bbcc51fd9602a6c20b1bbc797dba6c5b81dce6d53073999f171087005ef0287c",
-    "modified": "2027-01-01",
+    "digest": "0ef73813c61be8bb8e3b49f392dc139a01638de35df1035134197738279bdf63",
+    "modified": "2027-01-02",
     "published": "2026-04-18"
   },
   "income/vat.html": {
@@ -2440,8 +2445,8 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "2b49803f03f6862ef8e94f8adaa6a545c02f36c637942b13817ad0fdc40b3e51",
-    "modified": "2027-01-01",
+    "digest": "c67de66523b234d6b2e26fc767b99d750972e08123316b1832ace5b7f8e7c076",
+    "modified": "2027-01-02",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
