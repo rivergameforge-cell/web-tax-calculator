@@ -9,6 +9,11 @@
     "modified": "2026-12-20",
     "published": "2026-12-20"
   },
+  "blog/annual-leave-long-service-extra-days-2027.html": {
+    "digest": "8051a4929b33b6b2777c26467f0ff6d529f1780dd19c9c150ade5c87b4c13cc7",
+    "modified": "2027-01-01",
+    "published": "2027-01-01"
+  },
   "blog/annual-leave-monthly-accrual-under-one-year-2026.html": {
     "digest": "1c18c2887e76accde45787fd16dfe46ea3b1421d2dbe3d1e0496ba5c025f45bb",
     "modified": "2026-12-10",
@@ -895,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "3c8f9b51ee030c9f4f15b9e042a36427d6b208856265afb0e327907455a8afc7",
+    "digest": "505427903a4b2a5b7acca78114dbe999c6f6c7fcf90a162d3a5e7f6b64d9918a",
     "modified": "2027-01-01",
     "published": "2026-05-05"
   },
@@ -2410,7 +2415,7 @@
     "published": "2026-04-18"
   },
   "income/severance.html": {
-    "digest": "ac5228d5f48ea48ea041e668f7dea99cff4f9215dd13c402934f013d3c10b1ef",
+    "digest": "bbcc51fd9602a6c20b1bbc797dba6c5b81dce6d53073999f171087005ef0287c",
     "modified": "2027-01-01",
     "published": "2026-04-18"
   },
@@ -2420,7 +2425,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "299e5f5a8f584ba8051b6acf5dee3964fe72a893c5b52212b619290796321c36",
+    "digest": "99d938ced02eba1f8e3397e3d2456a536295866b2cd08e621815db5fd0c60ab2",
     "modified": "2027-01-01",
     "published": "2026-04-02"
   },
