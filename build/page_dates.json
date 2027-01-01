@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "452f2642b02b7efd0af42e6a3041c84b17c672f593a69df9ff24175f59546d3e",
+    "digest": "5a4523525b4ee08a4bbf829f716ccbfe6d57214ef3132337cf656ff26e28a8f3",
     "modified": "2027-01-01",
     "published": "2026-05-05"
   },
@@ -1929,6 +1929,11 @@
     "modified": "2026-11-10",
     "published": "2026-05-19"
   },
+  "blog/spouse-cash-gift-second-transfer-2027.html": {
+    "digest": "a3906f065d8951382f99b0b00f350d9f248121684cab078cfc85e7cc0cd15189",
+    "modified": "2027-01-01",
+    "published": "2027-01-01"
+  },
   "blog/spouse-childbirth-leave-2026.html": {
     "digest": "6464e5a3aa4e193b7c6948b795ddb9b04257ba42a05004c6aef4d01a963f2e07",
     "modified": "2026-11-30",
@@ -2430,13 +2435,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "d3974451bcfe27e85cfaf2ff8be22e5fcf0ec2e45197968ffc9f9c8dc47a69bc",
+    "digest": "7bbb6d1ce67c6e970f219dca286f2d43bce94d6952b7f5bec1137858d866997a",
     "modified": "2027-01-01",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "f0eb2925adb142496ecfc706f1ff05c2e2a6709ae0a50f860dd074f834ab68af",
-    "modified": "2026-12-31",
+    "digest": "37888d139a5a1cc5cc234f41928835595383a03953d80c290d616cf79c4df09b",
+    "modified": "2027-01-01",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
