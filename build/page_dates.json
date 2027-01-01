@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "f3d8438ffba1e2c125c793d9a6b7c6b025a01c108dbb1acb5328158878e2f3f5",
+    "digest": "a68a74002561456f95bc145872cc22fdd5098fde9a8028ff376ed1a57ed63e02",
     "modified": "2027-01-01",
     "published": "2026-05-05"
   },
@@ -943,6 +943,11 @@
     "digest": "00314a69f6f3b2d546553a064e37e4ee99539adcb3da2390cd47426a4b56bee8",
     "modified": "2026-12-29",
     "published": "2026-12-20"
+  },
+  "blog/inheritance-sole-spouse-lump-sum-2027.html": {
+    "digest": "1b952bc5e84d51854bb92e572a3c3b51e1e0f5cda69c991c3a4171ccf6c83608",
+    "modified": "2027-01-01",
+    "published": "2027-01-01"
   },
   "blog/inheritance-spouse-zero-share-deduction-2026.html": {
     "digest": "b91a1e9067d2b95eb79b90593b19e65242a7f34bd0363eeb7dfdbbe92e3242e8",
@@ -2425,7 +2430,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "99d938ced02eba1f8e3397e3d2456a536295866b2cd08e621815db5fd0c60ab2",
+    "digest": "d3974451bcfe27e85cfaf2ff8be22e5fcf0ec2e45197968ffc9f9c8dc47a69bc",
     "modified": "2027-01-01",
     "published": "2026-04-02"
   },
@@ -2435,8 +2440,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "76d29330261feeab8a007e84f70576dd8f6f115a8c9d950ace8b4f99fea6187a",
-    "modified": "2026-12-31",
+    "digest": "077b01020baf632fbdd0ffb88cb5b15fbcb663250202909a8d3b40ae62d78f8a",
+    "modified": "2027-01-01",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
