@@ -2666,6 +2666,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://taxcalc.co.kr/blog/weekly-pay-four-week-scheduled-hours-2027.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taxcalc.co.kr/blog/welfare-membership-notice-vs-application-2026.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -2996,7 +3002,7 @@
   </url>
   <url>
     <loc>https://taxcalc.co.kr/income/hourly-wage.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

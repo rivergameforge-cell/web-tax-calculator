@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "f29faefae6f0aab2df3fff38f1ccfe2ab8fe3c05ebddffb8d41cd92aec822b9f",
+    "digest": "1cc7b18310b18fe9c5ed5592f082620d2a77a67434671d1e64a44194e1ea88d4",
     "modified": "2027-01-02",
     "published": "2026-05-05"
   },
@@ -2204,6 +2204,11 @@
     "modified": "2026-12-30",
     "published": "2026-12-30"
   },
+  "blog/weekly-pay-four-week-scheduled-hours-2027.html": {
+    "digest": "d3b57516fe4ece9ffd79f93c9cb22d9717db9b1cd38256b4753a3b327c43e77e",
+    "modified": "2027-01-02",
+    "published": "2027-01-02"
+  },
   "blog/welfare-membership-notice-vs-application-2026.html": {
     "digest": "046f80b5d094ebb30734298b1dc33a2f538c9836f61fdf8e88e4c572091dfd3d",
     "modified": "2026-12-26",
@@ -2390,8 +2395,8 @@
     "published": "2026-04-18"
   },
   "income/hourly-wage.html": {
-    "digest": "85232700895d1bfbc08eb9a84394ed3fa463527b8f570a6c09f3ca7f851df01b",
-    "modified": "2027-01-01",
+    "digest": "770f8a66294a31705952663260d2749e4231997db292746d21e91c0f86c2b5ee",
+    "modified": "2027-01-02",
     "published": "2026-04-18"
   },
   "income/insurance.html": {
@@ -2450,7 +2455,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c2f6310cd9563f0193eb02fee52066d01d959d7ba647c22d57cb7863064f8b2e",
+    "digest": "6bc0380cd6d5eb713c4395dc6518f3456abb8b09f1ff79de2127c69465a50b38",
     "modified": "2027-01-02",
     "published": "2026-04-02"
   },
