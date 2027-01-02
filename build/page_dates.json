@@ -690,7 +690,7 @@
     "published": "2026-12-18"
   },
   "blog/gift-deduction-minor-to-adult-2027.html": {
-    "digest": "fb9306a045bea71ca31e6ea2087db7a968de03c4ebbcab60e928451477b2bceb",
+    "digest": "67c1be02c09ef558eb0b2339c9a3136ae9a44f837d62c5305510805c1fd96da6",
     "modified": "2027-01-02",
     "published": "2027-01-02"
   },
@@ -905,7 +905,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "cdc8e5cb9a725e43b5f65d15a7ed23dcca63bc6f024d81a2df01a9af66c5d0b6",
+    "digest": "e7664d5486a9fcf298f89754f24e603d3fb56a2a6d1a4fd6543a016f6850a0f2",
     "modified": "2027-01-02",
     "published": "2026-05-05"
   },
@@ -2465,7 +2465,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "652f426c093e3fb31530c3ce23dbd4eb3d4c7e14cc8b469e6b41862c88ea4f95",
+    "digest": "5fba86fca563c70cffa350c69212be77dd478d2c83fcf1824d2cdf6f30ce3ef8",
     "modified": "2027-01-02",
     "published": "2026-04-02"
   },
