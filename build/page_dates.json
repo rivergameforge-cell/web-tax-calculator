@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "eb300dc7f3be407d0b572e0506ba597889974ab74b7480c17541c2ac2ffa19a9",
+    "digest": "8972b7e307bcfdb7ea7ed35c527ef1c04d7c2146e99e852f0cc8bc688272c10f",
     "modified": "2027-01-02",
     "published": "2026-05-05"
   },
@@ -923,6 +923,11 @@
     "digest": "9aa61b72077c2e8a934bc39dbc03c4d499c33681fb8710d74b918cca11e6382b",
     "modified": "2026-12-07",
     "published": "2026-12-07"
+  },
+  "blog/inheritance-home-cohabitation-minor-years-2027.html": {
+    "digest": "1a46950ed546f617a55105b46eecb9852de87395990b5d8f134c163b86524af4",
+    "modified": "2027-01-02",
+    "published": "2027-01-02"
   },
   "blog/inheritance-net-financial-assets-debt-2027.html": {
     "digest": "e3a8cfabf045b6605936469caa1967412e66f64ad0e7454f140aad1673652dab",
@@ -2455,7 +2460,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "6bc0380cd6d5eb713c4395dc6518f3456abb8b09f1ff79de2127c69465a50b38",
+    "digest": "c86a2dc6dab7ded425a5edd6dc2af007eac9461dc22e40c82e10b8c0f1fdad03",
     "modified": "2027-01-02",
     "published": "2026-04-02"
   },
@@ -2465,8 +2470,8 @@
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
-    "digest": "077b01020baf632fbdd0ffb88cb5b15fbcb663250202909a8d3b40ae62d78f8a",
-    "modified": "2027-01-01",
+    "digest": "dc25fa49e3e65430b167f34d38712165ec99cf62983369829b5a02f7901cc15e",
+    "modified": "2027-01-02",
     "published": "2026-04-18"
   },
   "loan/calculator.html": {
