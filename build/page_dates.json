@@ -900,7 +900,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "1529b49fe0d53ea2f78d37f720a0a3e8cbd28c3e31495795485d1589106f8f44",
+    "digest": "1ce60c81b26f104ae1354396b1f4dd3710a1002c69c662fd95f2d026c45372fd",
     "modified": "2027-01-02",
     "published": "2026-05-05"
   },
@@ -2234,6 +2234,11 @@
     "modified": "2026-12-22",
     "published": "2026-12-22"
   },
+  "blog/year-end-credit-card-job-gap-2027.html": {
+    "digest": "d7068a2c48c4a0288f2af200690ab442d35d3098115612552ecad0e1cef322c1",
+    "modified": "2027-01-02",
+    "published": "2027-01-02"
+  },
   "blog/year-end-divorce-spouse-basic-deduction-2026.html": {
     "digest": "f31a8da27de21fb9b705b212717031d67d8208a31373521f4450fb7d9ba57e39",
     "modified": "2026-12-26",
@@ -2445,7 +2450,7 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c67de66523b234d6b2e26fc767b99d750972e08123316b1832ace5b7f8e7c076",
+    "digest": "c2f6310cd9563f0193eb02fee52066d01d959d7ba647c22d57cb7863064f8b2e",
     "modified": "2027-01-02",
     "published": "2026-04-02"
   },
