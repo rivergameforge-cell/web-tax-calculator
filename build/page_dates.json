@@ -689,6 +689,11 @@
     "modified": "2026-12-31",
     "published": "2026-12-18"
   },
+  "blog/gift-deduction-minor-to-adult-2027.html": {
+    "digest": "fb9306a045bea71ca31e6ea2087db7a968de03c4ebbcab60e928451477b2bceb",
+    "modified": "2027-01-02",
+    "published": "2027-01-02"
+  },
   "blog/gift-property-return-filing-deadline-2026.html": {
     "digest": "454afa7390884cc9f92f2da9e33f7f08b0cc51990a115ca60026a6f6ac42ba4f",
     "modified": "2026-12-29",
@@ -900,7 +905,7 @@
     "published": "2026-12-22"
   },
   "blog/index.html": {
-    "digest": "e3194e52c414203da423c92ff7ba384efa33353fa4bf463d748147fa67ba7961",
+    "digest": "cdc8e5cb9a725e43b5f65d15a7ed23dcca63bc6f024d81a2df01a9af66c5d0b6",
     "modified": "2027-01-02",
     "published": "2026-05-05"
   },
@@ -2460,13 +2465,13 @@
     "published": "2026-04-18"
   },
   "index.html": {
-    "digest": "c86a2dc6dab7ded425a5edd6dc2af007eac9461dc22e40c82e10b8c0f1fdad03",
+    "digest": "652f426c093e3fb31530c3ce23dbd4eb3d4c7e14cc8b469e6b41862c88ea4f95",
     "modified": "2027-01-02",
     "published": "2026-04-02"
   },
   "inherit/gift.html": {
-    "digest": "37888d139a5a1cc5cc234f41928835595383a03953d80c290d616cf79c4df09b",
-    "modified": "2027-01-01",
+    "digest": "20c00f08a412ea5319dec08e11bd64948ff296c607805e9dd2347819cb360d14",
+    "modified": "2027-01-02",
     "published": "2026-04-18"
   },
   "inherit/inheritance.html": {
